@@ -172,3 +172,9 @@ your question about tracking improvement.
 - 2026-11-27T20:11:07.869Z — live run · 9 stories (4 JP) · EDITION No.565 · SYNCED 05:10 JST · engine claude-code · store file
 - 2026-11-28T20:12:48.717Z — live run · 9 stories (4 JP) · EDITION No.566 · SYNCED 05:15 JST · engine claude-code · store file
 - 2026-11-29T20:12:57.413Z — live run · 9 stories (4 JP) · EDITION No.567 · SYNCED 05:15 JST · engine claude-code · store file
+
+## 2026-11-30 — feedback review
+- Store: file · signals (30d): 0 (★0 👍0 👎0)
+- Recommendations:
+  - Not enough feedback yet to steer — keep collecting signals.
+- Action: wrote preferences.proposed.md for review.
