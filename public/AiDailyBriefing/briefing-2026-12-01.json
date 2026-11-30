@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30T20:10:52Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Tue · Dec 1 2026",
+    "editionLine": "EDITION No.568 · SYNCED 05:15 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "Anthropic is slowing its own next training run, Nvidia is making buyers track their GPUs, and new money is going to the layers that sit between AI agents.",
+    "briefingTitle": "Brakes and Glue",
+    "summary": "Today's theme is control layers. At the top, Anthropic is delaying its next pretraining run and asking for a legal wait before models help build their successors, and Nvidia is making overseas clouds report where its chips are. Below that, investors are paying for the glue between agents: $2.2B for a CPU startup betting agents bring the CPU back, $5.5M for shared memory across rival coding agents, and Cognition's coding model built on a Chinese open-weight base. In Japan, the strongest position is still in physical parts like Ibiden's substrates, while the software opportunities are in governance: AI 'employees' run like staff, and recall law that reaches AI developers. Many numbers today are vendor claims or reported plans, so treat them as early readings.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 5 global, 4 Japan · 26 sources"
+  },
+  "gaps": [
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 31,
+      "frontier": 97,
+      "note": "Unchanged. Japan's draft security documents aim for an 'AI nation behind only the US and China' but name no budget. On the US side, Anthropic is delaying its next pretraining run to January, which is a self-imposed pause rather than a capability limit."
+    },
+    {
+      "label": "Depth of private risk capital for AI infrastructure",
+      "jp": 12,
+      "frontier": 94,
+      "note": "Japan up 1. Ibiden plans about ¥2T of substrate plants and Sumitomo Chemical ¥50B+ for photoresists, but that is corporate capex, not risk capital. In the US, Coatue paid $2.2B for a CPU startup that has no chip yet."
+    },
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 22,
+      "frontier": 96,
+      "note": "Unchanged, but the picture is split. Japan's lead in packaging is widening: Ibiden holds over half of high-end AI substrates. In logic, Rapidus's reported 2nm SRAM delay is unresolved and its president now says mass production starts in 'late 2027 or early 2028'."
+    },
+    {
+      "label": "Early-stage AI venture formation and exits",
+      "jp": 30,
+      "frontier": 95,
+      "note": "Unchanged. Nikkei's Nov 23-27 funding roundup is mostly rounds of ¥170M-¥1.84B. SF's Hustle Fund and Techstars backing O-ID, a humanoid startup in Tokyo, is a small sign foreign seed money is arriving. US seeds this week ran from $5M to $277M."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "research",
+      "source": "Dario Amodei (essay)",
+      "time": "Nov 30",
+      "headline": "Anthropic Pushes Its Next Frontier Pretraining Run From November to January and Asks Congress for a 60-90 Day Wait Before a New Model Helps Build Its Successor",
+      "dek": "In 'We Must Pace the Frontier, Part 2', Amodei pairs a voluntary slowdown with five proposed principles for AI law, including government evaluators placed inside labs.",
+      "analysis": {
+        "happening": "Anthropic delayed its next frontier pretraining run by at least six weeks. It says it fixed 18,000+ internal security issues, is moving 100+ staff, including senior capabilities leads, into safety work, and will wait 14 days after training before using a frontier model for capabilities research. Amodei wants a legal 60-90 day wait.",
+        "now": "This is the first top lab to publicly slow its own training schedule and ask for limits on AI building AI. Caveat: Amodei says US labs are rarely more than 6-12 months ahead of Chinese models, so one lab's pause mainly helps rivals. For builders, the next Claude generation likely ships later than expected.",
+        "future": "Watch whether OpenAI or Google DeepMind adopt a similar wait, whether the principles reach defense-bill (NDAA) language next to the chip-security bills Amodei names, and whether Claude release timing slips into Q2 2027."
+      },
+      "sources": [
+        {
+          "name": "Dario Amodei",
+          "title": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "name": "Investing.com",
+          "title": "Anthropic to adopt waiting period before using frontier AI to improve future AI models",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-to-adopt-waiting-period-before-using-frontier-ai-to-improve-future-ai-models-5056133"
+        },
+        {
+          "name": "NDTV Profit",
+          "title": "A 90-day wait before AI can build better AI: inside Dario Amodei's 5 principles for AI laws",
+          "url": "https://www.ndtvprofit.com/technology/a-90-day-wait-before-ai-can-build-better-ai-inside-dario-amodeis-5-principles-for-ai-laws-12397771"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "AI Safety",
+        "Policy"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "hardware",
+      "source": "CNBC",
+      "time": "Nov 30",
+      "headline": "Nvidia Will Require Non-US Neoclouds to Run Its 'Fleet Intelligence' GPU-Location Tracker and Hires a Chief Compliance Officer, a Day Before Huang's First Congressional Testimony",
+      "dek": "Nvidia is turning US export rules into conditions of sale, and Taiwan's server makers say the wider know-your-customer checks are already slowing shipments.",
+      "analysis": {
+        "happening": "Cloud providers outside the US must run Fleet Intelligence, which verifies each GPU's identity and location and already covers 100,000+ GPUs. Nvidia adds post-shipment site inspections, a chief compliance officer, a CSO and a VP of national security. Huang has a closed-door House interview Dec 1 and a Senate Banking hearing Dec 3.",
+        "now": "Compliance is now part of the price of buying GPUs. DIGITIMES reports the BIS rules in force since Nov 19 are already delaying shipments through Taiwan's AI-server supply chain. Caveat: Nvidia hasn't said what Fleet Intelligence costs or how audits work, and the hearings could add stricter terms.",
+        "future": "Watch the Dec 3 hearing for any figure on diverted chips. Opportunity: neoclouds now need audit, attestation and KYC tooling, a small, buildable services market that suits an AWS-fluent engineer."
+      },
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "title": "Nvidia adds AI chip tracking, security chiefs ahead of Jensen Huang's hearings",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376344/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-jensen-huangs-hearings"
+        },
+        {
+          "name": "DIGITIMES",
+          "title": "Exclusive: AI supply chain faces shipment delays as KYC expands",
+          "url": "https://www.digitimes.com/news/a20261126PD214/supply-chain-gpu-data-center-gtc-data.html"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Export controls",
+        "Neoclouds"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "funding",
+      "source": "Axios / Reuters",
+      "time": "Nov 30",
+      "headline": "Nuvia's Founders Raise $200M+ for Nuvacore at $2.2B, Led by Coatue With Arm Investing, on the Bet That AI Agents Make the Server CPU a Bottleneck Again",
+      "dek": "An eight-month-old, ~140-person startup with no chip yet took a lower price than the ~$2.5B Reuters reported in October.",
+      "analysis": {
+        "happening": "Gerard Williams, John Bruno and Ram Srinivasan, whose Nuvia sold to Qualcomm for $1.4B, founded Nuvacore in April. Coatue leads a $200M+ Series A at about $2.2B, with Arm as a strategic investor; Sequoia led the seed. The chip is due within about two years.",
+        "now": "The thesis: agents need fast single-thread CPUs next to GPUs for orchestration, tool calls and sandboxes. The drop from ~$2.5B shows investors pricing harder even for star chip teams. Caveat: the round is still closing, there's no tape-out, customer or foundry, and reports disagree on whether it is Arm-based.",
+        "future": "Watch the foundry pick (Intel, Samsung or TSMC) and any hyperscaler design-in. Arm, a public stock, gains either way. Builder angle: profile where your own agent stacks wait on the CPU, not the GPU."
+      },
+      "sources": [
+        {
+          "name": "Axios",
+          "title": "Ex-Apple chip vets hit $2.2 billion valuation in new venture",
+          "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm"
+        },
+        {
+          "name": "Chip Dispatch",
+          "title": "Nuvacore Raises Over $200 Million at $2.2 Billion for Arm Data Center CPU",
+          "url": "https://chipdispatch.com/articles/nuvacore-raises-over-200-million-at-2-2-billion-for-arm-data-center-cpu"
+        },
+        {
+          "name": "Devdiscourse (Reuters)",
+          "title": "EXCLUSIVE-Sequoia-backed chip startup Nuvacore raising funds at about a $2.5 billion valuation, sources say",
+          "url": "https://www.devdiscourse.com/article/international/3990032-exclusive-sequoia-backed-chip-startup-nuvacore-raising-funds-at-about-a-25-billion-valuation-sources-say"
+        }
+      ],
+      "tags": [
+        "Nuvacore",
+        "CPU",
+        "Arm",
+        "Coatue",
+        "Series A"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "funding",
+      "source": "Business Insider / 9to5Mac",
+      "time": "Nov 30",
+      "headline": "a16z Speedrun Backs Alike's $5.5M Round for Shared Memory Across Claude Code, Codex and Cursor, the Same Day SpaceX Renames Cursor 'Grok Build' and Lets It Resume Rival Agents' Sessions",
+      "dek": "A coordination layer between the several coding agents one team now runs is becoming a product category, and the harness owners are moving into it too.",
+      "analysis": {
+        "happening": "Alike (SF/London, founded 2025 by Oxford and MIT researchers) raised $5.5M from a16z Speedrun and Heartcore. It syncs each agent's execution trace (what it decided, why, how) and has 100+ alpha testers, with GA in Q1 2027. Separately, SpaceX renamed Cursor 'Grok Build', whose terminal agent can now resume Claude Code or Codex sessions.",
+        "now": "Switching costs between coding agents are falling toward zero, so value moves to layers that work across agents: memory, audit, coordination. Caveat: Alike has no metrics, coverage disagrees on pre-seed vs seed, and Grok Build's session import shows the harness owners can ship this feature themselves.",
+        "future": "Watch YC Demo Day on Dec 2 (Agent Relay, open-source agent-to-agent messaging, is in the batch) and whether Anthropic or OpenAI lock down or open up their session formats. Cheap wedge for a solo builder: an open trace format between agents."
+      },
+      "sources": [
+        {
+          "name": "Business Insider",
+          "title": "Alike startup funding: AI coding agents work together (a16z)",
+          "url": "https://www.businessinsider.com/alike-startup-funding-ai-coding-agents-work-together-a16z-2026-11"
+        },
+        {
+          "name": "HR Briefing",
+          "title": "Alike secures $5.5M for shared context across software agents",
+          "url": "https://hrbriefing.com/articles/alike-secures-5-5m-for-shared-context-across-software-agents"
+        },
+        {
+          "name": "9to5Mac",
+          "title": "SpaceX gives Cursor a new name and faster interface",
+          "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+        },
+        {
+          "name": "IBTimes",
+          "title": "Agent Relay Is Building the Missing Communication Layer for AI Agents",
+          "url": "https://www.ibtimes.com/agent-relay-building-missing-communication-layer-ai-agents-3808082"
+        }
+      ],
+      "tags": [
+        "a16z Speedrun",
+        "Coding agents",
+        "Cursor",
+        "Interoperability"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "launches",
+      "source": "Cognition",
+      "time": "Nov 24",
+      "headline": "Cognition's SWE-2.1 Is Post-Trained on Moonshot's Chinese Open-Weight Kimi K3 and Doubles Its Terminal-Bench Score to 50.0, but Still Trails Claude Opus 5.5 on Every Coding Test Shown",
+      "dek": "A top US coding-agent startup now builds its own model on a Chinese base, with a Cerebras version that runs about 10x faster.",
+      "analysis": {
+        "happening": "SWE-2.1 is trained with reinforcement learning on top of Kimi K3. Terminal-Bench 4.1 went from 24.2 to 50.0 (Opus 5.5: 65.8; Kimi K3.1: 59.7). FrontierCode 2.0: 41.3 vs Opus 47.3. The Cerebras version runs ~600 tokens/s vs ~60. It's free in Devin Desktop/CLI through Dec 8.",
+        "now": "US agent companies increasingly start from Chinese open weights because no US base of similar size is open. The bet is cost and speed, not topping benchmarks. Caveat: the scores are Cognition's own, and a reported US license rule could push Kimi K4 into 2027, so the approach depends on Moonshot's release timing.",
+        "future": "Watch whether Cursor or Factory disclose Chinese base models, whether US policy targets fine-tuning on Chinese weights, and whether very fast Cerebras-style tiers become the way agent companies stand out."
+      },
+      "sources": [
+        {
+          "name": "Cognition",
+          "title": "Introducing SWE-2.1",
+          "url": "https://cognition.com/blog/swe-2-1"
+        },
+        {
+          "name": "Ultrathink",
+          "title": "Cognition reports 41.3 on FrontierCode 2.0 and 50.0 on Terminal-Bench 4.1",
+          "url": "https://ultrathink.ai/news/cognition-releases-swe-2-1-kimi-k3"
+        },
+        {
+          "name": "AlphaSignal",
+          "title": "Cognition's SWE-2.1 Doubles Coding Scores and Adds 10x Faster Lightning Variant",
+          "url": "https://alphasignal.ai/news/cognition-s-swe-2-1-doubles-coding-scores-and-adds-10x-faster-lightning-variant"
+        }
+      ],
+      "tags": [
+        "Cognition",
+        "Kimi",
+        "Coding agents",
+        "Open weights"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "Nikkei Asia",
+      "time": "Nov 30",
+      "headline": "Ibiden Plans About ¥2T ($12.5B) for Four New AI-Chip Substrate Plants in Gifu, Roughly ¥500B Each, Starting in 2030",
+      "dek": "Nikkei says the Nvidia and Intel supplier holds more than half the market for high-end AI package substrates; it signed for a 165,000 m² site and its shares rose as much as 9.7%.",
+      "analysis": {
+        "happening": "On Nov 30 Ibiden said it will build four IC-substrate buildings in Gifu from 2030, about ¥2T in total, roughly ¥500B each. It signed a land deal with Ono town for 165,000 m². This follows a ¥151B 'Cell6' expansion announced Oct 29.",
+        "now": "This is a layer of the AI stack where Japan leads the US rather than trails it: US hyperscalers' chips depend on Ibiden's substrates. Caveat: these are plans for 2030 and later, and at ¥500B a building the spending depends on GPU demand holding up.",
+        "future": "Watch the Ono building plans due in FY2026 and whether Ibiden moves to glass-core substrates. The same day Sumitomo Chemical committed ¥50B+ to photoresists. Opportunity: yield, inspection and scheduling AI for Japan's packaging fabs, where the customers already exist."
+      },
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "title": "Nvidia supplier Ibiden bets $12.5bn on AI chip substrate capacity",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity"
+        },
+        {
+          "name": "Nikkei",
+          "title": "イビデン、AI半導体部品で2兆円投資構想 岐阜県内に工場用地取得",
+          "url": "https://www.nikkei.com/article/DGXZQOFD302D90Q6A131C2000000/"
+        },
+        {
+          "name": "TradingView (Traders Web)",
+          "title": "イビデン－大幅に3日続伸 AI半導体部品で2兆円投資計画 岐阜県内に工場用地取得＝日経",
+          "url": "https://www.tradingview.com/news/dzh_financial:cd75922a38457:0/"
+        }
+      ],
+      "tags": [
+        "Ibiden",
+        "Substrates",
+        "Packaging",
+        "Semiconductors"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "launches",
+      "source": "ITmedia AI+",
+      "time": "Nov 20-24",
+      "headline": "DeNA Starts Selling 'AI Employees' to Other Companies, Counting Token Use as Working Hours With an Overtime Cap, After 30 Worked Inside DeNA",
+      "dek": "A Japanese internet company is selling AI agents as team members, managed in the familiar terms of Japanese labor rules.",
+      "analysis": {
+        "happening": "DeNA announced 'AI社員 by DeNA' on Nov 20 and opened pre-registration. Each agent gets its own Slack or Teams account, a human mentor, minimum permissions and separate logs. Token use counts as 'working hours', and an 'overtime cap' is the spending limit. Inside DeNA, 30 such agents work in purchasing, IT and sales.",
+        "now": "US vendors like Sierra and Decagon charge per outcome or per conversation. DeNA's pitch is that Japanese companies already know how to manage headcount. Caveat: pricing is quote-only, the model isn't disclosed, there are no outside customers yet, and productivity figures (52.6 hours of work in 8 days) are DeNA's own.",
+        "future": "Watch the first customers and the price per 'AI employee'. Opportunity: the governance layer — agent identity, approval flows and labor-style budgets — packaged for Japanese ringi approval and audit processes, which US agent platforms don't localize."
+      },
+      "sources": [
+        {
+          "name": "ITmedia AI+",
+          "title": "DeNA、「AI社員」を外販 使い過ぎを“残業時間”で管理",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2611/24/2000003406/"
+        },
+        {
+          "name": "Mynavi TECH+",
+          "title": "DeNA、AIが同僚として働く「AI社員」提供開始",
+          "url": "https://news.mynavi.jp/techplus/article/20261120-5368670/"
+        },
+        {
+          "name": "Impress AI Watch",
+          "title": "DeNA、「AI社員」を外部企業向けに提供へ SlackやTeamsで業務を依頼",
+          "url": "https://ai.watch.impress.co.jp/docs/news/2158218.html"
+        }
+      ],
+      "tags": [
+        "DeNA",
+        "AI agents",
+        "Enterprise",
+        "Pricing"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "launches",
+      "source": "Nikkei Asia",
+      "time": "Nov 30",
+      "headline": "Japan Plans to Let Regulators Order Recalls From Self-Driving Software Developers, Not Only Carmakers, Ahead of Toyota-Waymo Robotaxis in 2027",
+      "dek": "A planned transport-ministry change would make AI developers, possibly including foreign ones, directly answerable when their software causes crashes.",
+      "analysis": {
+        "happening": "Nikkei reports Japan plans to extend recall orders for autonomous vehicles to software and AI developers; today they cover only vehicle and parts makers. A bill could reach the Diet next year, starting with commercial and high-level autonomy. Which firms are covered and how liability is split are undecided.",
+        "now": "In the US, NHTSA can recall only the 'manufacturer', and Waymo and Tesla carry recalls because they build the whole stack. Japan's rule would reach suppliers like Tier IV and Turing, plus foreign stacks used in Toyota-Waymo robotaxis. Caveat: this is reported, not drafted law.",
+        "future": "Watch the bill text for source-code access and coverage of foreign developers. If it passes, AV startups need recall-grade logging, simulation evidence and safety cases: a compliance-tooling market a team that knows NHTSA's process could sell into Japan."
+      },
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "title": "Japan to extend autonomous vehicle recalls to AI developers",
+          "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers"
+        },
+        {
+          "name": "Inside AI",
+          "title": "Japan to Extend Autonomous Vehicle Recalls to AI Developers",
+          "url": "https://insideai.news/news/ai-policy-and-regulation/japan-autonomous-vehicle-recalls-ai-developers/16289/"
+        }
+      ],
+      "tags": [
+        "Autonomous driving",
+        "Regulation",
+        "MLIT",
+        "Liability"
+      ]
+    },
+    {
+      "id": "j4",
+      "region": "japan",
+      "cat": "funding",
+      "source": "Nikkei",
+      "time": "Nov 23",
+      "headline": "Sumitomo and Buyout Firm REVA Raise About ¥45B to Buy 30-40 Small Japanese Firms and Add AI to Their Operations",
+      "dek": "Japan's version of the US 'AI roll-up' strategy is coming from a trading house and a buyout fund, not from venture capital.",
+      "analysis": {
+        "happening": "Sumitomo Corp. and REVA, a buyout firm founded by Sumitomo alumni and over 10% Sumitomo-owned, formed a second fund of about ¥45B (~$282M), up from ¥33B in 2023. The plan: buy 30-40 small and mid-size companies over a few years and apply Sumitomo's AI know-how to their factories and back offices.",
+        "now": "In the US, General Catalyst, Thrive and others raise billions to buy services firms and run them with AI. Japan has far more targets: owners without successors, and an 11M-worker shortfall projected for 2040. Caveat: figures are rounded, there's no primary release, and no deals are named yet.",
+        "future": "Watch the first acquisitions and whether Mitsui or Itochu copy the model. Opening for builders: a fund like this needs ready-made agent tools for accounting, scheduling and quality control that it can install across dozens of acquired companies."
+      },
+      "sources": [
+        {
+          "name": "Nikkei",
+          "title": "住友商事が中小企業投資の新ファンド 450億円、出資先にAI知見注入",
+          "url": "https://www.nikkei.com/article/DGXZQOUC11BK00R11C26A1000000/"
+        },
+        {
+          "name": "Alpha Maven (DealStreetAsia)",
+          "title": "Sumitomo, PE firm Reva create $282m fund to bring AI to small businesses",
+          "url": "https://alpha-maven.com/story/private-equity/sumitomo-pe-firm-reva-create-282m-fund-to-bring-ai-to-small-businesses"
+        }
+      ],
+      "tags": [
+        "Sumitomo",
+        "REVA",
+        "AI roll-up",
+        "Private equity"
+      ]
+    }
+  ]
+}

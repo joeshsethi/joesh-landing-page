@@ -1,65 +1,85 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:13:02.269Z",
-  "dateLabel": "Mon · Nov 30 2026",
+  "generatedAt": "2026-11-30T20:10:58Z",
+  "dateLabel": "Tue · Dec 1 2026",
   "items": [
     {
       "id": "s1",
-      "sport": "tennis",
-      "status": "live",
-      "event": "Davis Cup Final: Italy vs Spain (Bologna)",
-      "line": "Level 1-1 going into the deciding doubles. Musetti beat Jodar 6-7(4) 6-2 6-1, then Alcaraz beat Cobolli 6-2 7-6(4). Italy are going for a 4th straight title, which no nation has done since the USA in 1971. Spain want their first since 2019. The doubles result was not yet reported when I checked.",
-      "whenJst": "Sun Nov 29 · 23:00 JST (tie start)",
+      "sport": "golf",
+      "status": "upcoming",
+      "event": "Hero World Challenge, Albany, Bahamas: Tiger Woods returns",
+      "line": "Tiger Woods plays his first event since missing the cut at the 2024 Open, in a 20-man no-cut field. World No. 1 Scottie Scheffler and defending champion Hideki Matsuyama are both chasing a record third Albany title.",
+      "whenJst": "Fri Dec 4 · 03:30 JST (R1 TV); final round Mon Dec 7 · 03:30 JST",
       "sources": [
         {
-          "name": "ATP Tour",
-          "title": "Carlos Alcaraz fires Spain to title-deciding doubles in Davis Cup final against Italy",
-          "url": "https://www.atptour.com/en/news/alcaraz-cobolli-davis-cup-finals-2026-sunday"
+          "name": "Golf Channel",
+          "title": "Hero World Challenge 2026 field update: Michael Brennan subs in for Russell Henley",
+          "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-tiger-woods-headlines-full-field-how-to-watch"
         },
         {
-          "name": "Davis Cup",
-          "title": "Alcaraz levels final for Spain, forces deciding doubles",
-          "url": "https://www.daviscup.com/en/news/italy-v-spain-finals-recap"
+          "name": "Yahoo Sports",
+          "title": "How to watch the 2026 Hero World Challenge: TV, streaming, dates, how to watch",
+          "url": "https://sports.yahoo.com/golf/articles/watch-2026-hero-world-challenge-180039357.html"
+        },
+        {
+          "name": "PGA Tour",
+          "title": "how the field qualified for 2026 hero world challenge bahamas tiger woods scottie scheffler",
+          "url": "https://www.pgatour.com/article/news/inside-the-field/2026/10/19/how-the-field-qualified-for-2026-hero-world-challenge-bahamas-tiger-woods-scottie-scheffler"
         }
       ]
     },
     {
       "id": "s2",
-      "sport": "golf",
-      "status": "upcoming",
-      "event": "Hero World Challenge (Albany, Bahamas), Dec 3-6",
-      "line": "Tiger Woods, 50, makes his first competitive start since 2024 in a 20-man, no-cut field led by world No. 1 Scottie Scheffler. Hideki Matsuyama is the defending champion, and seven of the world top 10 are playing. Pairings and tee times are not out yet.",
-      "whenJst": "Fri Dec 4 · ~01:00 JST (Rd 1)",
+      "sport": "soccer",
+      "status": "result",
+      "event": "Arsenal 2-2 Man City: VAR handball row",
+      "line": "Arsenal stay 6 points clear after VAR denied City a stoppage-time penalty for Gyokeres blocking Gvardiol's header with his arm. City want an apology from the referees' body (PGMOL) and Gerrard called it a clear penalty.",
+      "whenJst": "Played Sun Nov 29 (UK)",
       "sources": [
         {
           "name": "ESPN",
-          "title": "Tiger Woods to return for next month's Hero World Challenge",
-          "url": "https://www.espn.co.uk/golf/story/_/id/50511075/tiger-woods-return-next-month-hero-world-challenge"
+          "title": "Man City demand answers from Pro Ref over Arsenal VAR controversy",
+          "url": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball"
         },
         {
-          "name": "Hero World Challenge",
-          "title": "2026 Hero World Challenge Player Field features seven of top 10 players in the world",
-          "url": "https://heroworldchallenge.com/field/"
+          "name": "ESPN",
+          "title": "Arsenal eke back to top of Premier League, but title race looks nervy from here on out - ESPN",
+          "url": "https://global.espn.com/football/story/_/id/48592218/arsenal-eke-back-top-premier-league-title-race-looks-nervy-here-out"
         }
       ]
     },
     {
       "id": "s3",
       "sport": "soccer",
-      "status": "result",
-      "event": "Premier League: Arsenal 2-2 Man City",
-      "line": "Timber's 83rd-minute equaliser kept champions Arsenal six points clear at the top after goals from Haaland and Enzo Fernandez. City were then denied a stoppage-time penalty by VAR for a Gyokeres handball, and Maresca said the call was 'very clear'.",
-      "whenJst": "Mon Nov 30 · 01:30 JST",
+      "status": "upcoming",
+      "event": "North London derby: Tottenham v Arsenal",
+      "line": "Fresh from the VAR storm, league leaders Arsenal go to Tottenham Hotspur Stadium for the north London derby, their first big test since dropping points to City.",
+      "whenJst": "Mon Dec 7 · 01:30 JST",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "Arsenal 2-2 Man City: Champions snatch point despite late VAR controversy",
-          "url": "https://www.espn.com/soccer/story/_/id/50633479/arsenal-man-city-premier-league-result-score-recap"
-        },
+          "name": "Premier League",
+          "title": "All 380 fixtures for 2026/27 Premier League season",
+          "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "sport": "soccer",
+      "status": "upcoming",
+      "event": "Champions League MD6: Arsenal v Real Madrid",
+      "line": "The headline game of matchday 6 at the Emirates: Real Madrid are reported 5-from-5 at the top of the league phase, with Arsenal 3rd on 11 points. Aston Villa v PSG is on the night before.",
+      "whenJst": "Thu Dec 10 · 05:00 JST",
+      "sources": [
         {
           "name": "Sky Sports",
-          "title": "Man City denied by 'shocking' VAR decision over handball in thrilling draw at Arsenal",
-          "url": "https://www.skysports.com/football/news/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal"
+          "title": "Form and head to head stats Arsenal vs Real Madrid",
+          "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/577696"
+        },
+        {
+          "name": "UEFA",
+          "title": "Champions League Official Live football scores & Fantasy",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-ph/"
         }
       ]
     }
