@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T20:10:58Z",
-  "dateLabel": "Tue · Dec 1 2026",
+  "generatedAt": "2026-12-01T20:11:32Z",
+  "dateLabel": "Wed · Dec 2 2026",
   "items": [
     {
       "id": "s1",
       "sport": "golf",
       "status": "upcoming",
       "event": "Hero World Challenge, Albany, Bahamas: Tiger Woods returns",
-      "line": "Tiger Woods plays his first event since missing the cut at the 2024 Open, in a 20-man no-cut field. World No. 1 Scottie Scheffler and defending champion Hideki Matsuyama are both chasing a record third Albany title.",
-      "whenJst": "Fri Dec 4 · 03:30 JST (R1 TV); final round Mon Dec 7 · 03:30 JST",
+      "line": "Woods plays his first event since the 2024 Open, about 867 days away, in a 20-man no-cut field with a $5M purse. Scheffler and defending champion Matsuyama each have two Albany titles; a third would be a record for either. Woods says this week will help decide his 2027 schedule.",
+      "whenJst": "Fri Dec 4 · 03:30 JST (R1 on Golf Channel); final round Mon Dec 7 morning JST",
       "sources": [
         {
-          "name": "Golf Channel",
-          "title": "Hero World Challenge 2026 field update: Michael Brennan subs in for Russell Henley",
-          "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-tiger-woods-headlines-full-field-how-to-watch"
+          "name": "CBS Sports",
+          "title": "Tiger Woods commits to playing Hero World Challenge in December",
+          "url": "https://www.cbssports.com/golf/news/tiger-woods-next-tournament-2026-hero-world-challenge/"
         },
         {
-          "name": "Yahoo Sports",
-          "title": "How to watch the 2026 Hero World Challenge: TV, streaming, dates, how to watch",
-          "url": "https://sports.yahoo.com/golf/articles/watch-2026-hero-world-challenge-180039357.html"
+          "name": "Golf Channel",
+          "title": "Tiger Woods returning to competition at 2026 Hero World Challenge",
+          "url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-returning-to-competition-at-hero-world-challenge"
         },
         {
           "name": "PGA Tour",
-          "title": "how the field qualified for 2026 hero world challenge bahamas tiger woods scottie scheffler",
+          "title": "How the field qualified for 2026 Hero World Challenge",
           "url": "https://www.pgatour.com/article/news/inside-the-field/2026/10/19/how-the-field-qualified-for-2026-hero-world-challenge-bahamas-tiger-woods-scottie-scheffler"
         }
       ]
@@ -31,20 +31,15 @@
     {
       "id": "s2",
       "sport": "soccer",
-      "status": "result",
-      "event": "Arsenal 2-2 Man City: VAR handball row",
-      "line": "Arsenal stay 6 points clear after VAR denied City a stoppage-time penalty for Gyokeres blocking Gvardiol's header with his arm. City want an apology from the referees' body (PGMOL) and Gerrard called it a clear penalty.",
-      "whenJst": "Played Sun Nov 29 (UK)",
+      "status": "upcoming",
+      "event": "Premier League: Tottenham v Arsenal (north London derby)",
+      "line": "Champions Arsenal travel to Spurs for the season's first north London derby. Listings disagree on the slot (Sun Dec 6 16:30 GMT vs Sat 15:00), so check before setting an alarm.",
+      "whenJst": "Mon Dec 7 · 01:30 JST (Sky listing; alt. Sun Dec 6 · 00:00 JST)",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "Man City demand answers from Pro Ref over Arsenal VAR controversy",
-          "url": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball"
-        },
-        {
-          "name": "ESPN",
-          "title": "Arsenal eke back to top of Premier League, but title race looks nervy from here on out - ESPN",
-          "url": "https://global.espn.com/football/story/_/id/48592218/arsenal-eke-back-top-premier-league-title-race-looks-nervy-here-out"
+          "name": "Daily Cannon",
+          "title": "Spurs-Arsenal north London derby schedule",
+          "url": "https://dailycannon.com/2026/10/spurs-arsenal-north-london-derby-schedule/"
         }
       ]
     },
@@ -52,34 +47,19 @@
       "id": "s3",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "North London derby: Tottenham v Arsenal",
-      "line": "Fresh from the VAR storm, league leaders Arsenal go to Tottenham Hotspur Stadium for the north London derby, their first big test since dropping points to City.",
-      "whenJst": "Mon Dec 7 · 01:30 JST",
+      "event": "Champions League Matchday 6: Arsenal v Real Madrid, Barcelona v Man City",
+      "line": "Next week's league-phase round has two heavyweight ties: Barcelona v Man City on Tue Dec 8 and Arsenal v Real Madrid on Wed Dec 9, according to fixture listings. Kick-off slots aren't confirmed yet.",
+      "whenJst": "Wed Dec 9 & Thu Dec 10 · 02:45 or 05:00 JST (slot TBC)",
       "sources": [
-        {
-          "name": "Premier League",
-          "title": "All 380 fixtures for 2026/27 Premier League season",
-          "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
-        }
-      ]
-    },
-    {
-      "id": "s4",
-      "sport": "soccer",
-      "status": "upcoming",
-      "event": "Champions League MD6: Arsenal v Real Madrid",
-      "line": "The headline game of matchday 6 at the Emirates: Real Madrid are reported 5-from-5 at the top of the league phase, with Arsenal 3rd on 11 points. Aston Villa v PSG is on the night before.",
-      "whenJst": "Thu Dec 10 · 05:00 JST",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "title": "Form and head to head stats Arsenal vs Real Madrid",
-          "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/577696"
-        },
         {
           "name": "UEFA",
-          "title": "Champions League Official Live football scores & Fantasy",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-ph/"
+          "title": "2026/27 Champions League: All the league phase fixtures",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures/"
+        },
+        {
+          "name": "Bundesliga.com",
+          "title": "Arsenal FC vs Real Madrid — Champions League 2026-2027 Matchday 6",
+          "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/arsenal-fc-vs-real-madrid-club-de-futbol/lineup"
         }
       ]
     }

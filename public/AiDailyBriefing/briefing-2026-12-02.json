@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T20:11:18Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Wed · Dec 2 2026",
+    "editionLine": "EDITION No.569 · SYNCED 05:11 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "An AI lab has published a theoretical attack on the math behind post-quantum encryption, and OpenAI's private valuation is coming down.",
+    "briefingTitle": "The Price of Trust",
+    "summary": "Today's common thread is trust and who pays for it: Anthropic's unreleased models produced a (very impractical) attack on the lattice math behind the US post-quantum standards. Private investors are pushing OpenAI's valuation down because a public Anthropic gives them a benchmark. Amazon is selling a US-made open-weight model to companies that can't use Chinese ones, and VCs are putting $55M into startups that watch what agents do. In Japan, trust takes concrete forms: penalties for frontier labs, Sakura promising models that won't change, and domestic GPUs that keep data at home. The caveat is that much of today's news is announcements and outlines that haven't been tested yet.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 5 global, 4 Japan · 30 sources"
+  },
+  "gaps": [
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 31,
+      "frontier": 97,
+      "note": "Unchanged. No Japanese from-scratch model shipped this week. Sakura's new flat-fee service launches on gpt-oss-120b, a US open-weight model, so Japan's capacity to serve models is growing faster than its capacity to train them. Meanwhile Anthropic and Amazon each released results or open weights (Ergo, 1.1T parameters) that are well beyond anything trained domestically."
+    },
+    {
+      "label": "Depth of private risk capital for AI infrastructure",
+      "jp": 13,
+      "frontier": 94,
+      "note": "Japan up 1. Mizuho is starting to sell loan default risk to free about $2.5B a year of lending for AI and decarbonization, a US-style channel that is new in Japan. Sony and HelloCloud entered GPU cloud, but with tiny, undisclosed capacity. The US is still far ahead: even with OpenAI cutting its round, it has raised about $11B, and banks there are actively trading data-center loans."
+    },
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 23,
+      "frontier": 96,
+      "note": "Unchanged. Mitsubishi Estate and NTT Docomo Business are building a ~129,000 m² R&D campus beside Rapidus in Chitose, due to open in FY2029. Rapidus, however, still has no named 2nm customer and no reported working SRAM. DIGITIMES now projects that TSMC will take 71.3% of global foundry revenue in 2027."
+    },
+    {
+      "label": "Early-stage AI venture formation and exits",
+      "jp": 30,
+      "frontier": 95,
+      "note": "Unchanged. No new AI-native fund entered Japan this week, and the domestic AI seed rounds were small (Nihin Media ¥520M, 8knots ¥170M). In the US, three agent-security startups raised $55M in two days, and YC's 231-company fall batch, 71% of it AI, pitches about 1,500 investors on Dec 2."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "research",
+      "source": "Fortune / CNBC",
+      "time": "Nov 30 - Dec 1",
+      "headline": "Anthropic Publishes Four Lattice Papers Written With Unreleased Claude Models, Including a Quantum Attack on the Math Behind the US Post-Quantum Standards ML-KEM and ML-DSA",
+      "dek": "The attack is far too costly to matter at real key sizes, but Anthropic says the results 'lower our long-term confidence in structured lattices', which both NIST standards rely on.",
+      "analysis": {
+        "happening": "On Nov 30 Anthropic released four theoretical papers it says unreleased Claude models produced. One is a quantum algorithm against the module-lattice problems under ML-KEM and ML-DSA, finalized by the US in 2024. A new 21-member review group (CIRG) saw the results Nov 16. Anthropic stock closed up 15.86% Monday.",
+        "now": "This is the second frontier-lab result in cryptography or complexity theory in weeks. CIRG calls the attack 'galactic': it needs large quantum computers and only beats known methods at key sizes far above real use. Critics, including Ben Recht, say a week of rumor and embargo inflated the scare.",
+        "future": "Watch NIST's response, independent checks of the proofs, and whether unstructured-lattice schemes like FrodoKEM regain favor despite bigger keys. Builder angle: crypto-agility tooling, which lets systems swap algorithms quickly, now has a concrete selling point."
+      },
+      "sources": [
+        {
+          "name": "Fortune",
+          "title": "After Musk's RSA rumor, Anthropic says unreleased Claude found a theoretical post-quantum attack",
+          "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+        },
+        {
+          "name": "CNBC",
+          "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        },
+        {
+          "name": "CyberInsider",
+          "title": "Anthropic's Claude finds theoretical quantum attack on lattice cryptography",
+          "url": "https://cyberinsider.com/anthropic-claude-quantum-algorithm-post-quantum-cryptography/"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Cryptography",
+        "Post-Quantum",
+        "AI for Math"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "funding",
+      "source": "Financial Times (via The Decoder / Yahoo Finance)",
+      "time": "Nov 30 - Dec 1",
+      "headline": "OpenAI Cuts Its Round to $20B at $1.25T, From $30B at $1.4T, and Pushes Its IPO to H1 2027, as Investors Compare Its $13.5B Quarterly Loss With Anthropic's $567M",
+      "dek": "Anthropic's public listing has given investors a benchmark, and the $11B OpenAI has raised so far was about 41% of all US venture dollars in November.",
+      "analysis": {
+        "happening": "Per the FT, OpenAI cut its target from $30B at $1.4T+ to about $20B at $1.25T, extended the commitment window and moved its IPO to H1 2027. Investors cite a ~$13.5B Q3 operating loss including stock comp, versus $567M at Anthropic. OpenAI projects $105B revenue in 2027, up from $35B in 2026.",
+        "now": "This is the first clear ceiling on private appetite for frontier labs now that a public comparable exists. Caveat: Reuters couldn't verify the FT report, and about $11B was already committed, so this is a slowdown, not a failure.",
+        "future": "Watch whether family offices fill the gap, whether it turns to debt, and whether the IPO prices below $1.25T. A down-priced close would reset marks on every late-stage AI deal benchmarked off OpenAI. Public proxy: Anthropic's share price now effectively caps OpenAI's private mark."
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "OpenAI Cuts Valuation To Close $20 Billion Funding Round",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-cuts-valuation-close-20-141000609.html"
+        },
+        {
+          "name": "TokenPost",
+          "title": "OpenAI Extends Funding Window, Delays IPO To First Half Of 2027",
+          "url": "https://www.tokenpost.com/news/business/65641"
+        },
+        {
+          "name": "AlleyWatch",
+          "title": "The AlleyWatch November 2026 New York Venture Capital Funding Report",
+          "url": "https://www.alleywatch.com/2026/12/new-york-venture-capital-november-2026/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Valuation",
+        "IPO",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "launches",
+      "source": "GeekWire / CNBC / Amazon",
+      "time": "Dec 1",
+      "headline": "At re:Invent, Amazon Releases Ergo, Its First Open-Weight Model (1.1T MoE, $1/$3 per Million Tokens), and Its Own SRAM Decode Chip Trainium3SR, Replacing the Cerebras Pairing It Used in Bedrock",
+      "dek": "AWS is pitching a US-made open-weight coding model while Washington weighs curbs on Chinese ones, and serving it on a prefill/decode split built entirely from its own silicon.",
+      "analysis": {
+        "happening": "Ergo is a mixture-of-experts model with 1.1T total and 55B active parameters, aimed at coding agents, with weights on Hugging Face. It costs $1/$3 per million input/output tokens on Bedrock. Trainium3SR, a large-SRAM decode chip paired with Trainium3, serves it at up to 2,200 tokens/sec, which Amazon says is about 5x standard setups.",
+        "now": "The real customer is a US enterprise that wants open weights but can't use Chinese models. Caveats: benchmarks and the 5x figure are Amazon's own, and Kimi K3.1 Pro reportedly beats Ergo on three of seven tests. Cerebras, whose role AWS took over, still closed up 19%.",
+        "future": "Watch independent evals, license terms (hosted resellers above $20M revenue reportedly need a separate deal) and whether Commerce restricts Chinese models. Builder angle: a cheap US open-weight coding model makes self-hosted agents viable for regulated clients. Splitting prefill and decode across hardware is becoming standard, which creates demand for routers that span chip types."
+      },
+      "sources": [
+        {
+          "name": "GeekWire",
+          "title": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system",
+          "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/"
+        },
+        {
+          "name": "CNBC",
+          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+          "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+        },
+        {
+          "name": "Amazon",
+          "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+        },
+        {
+          "name": "BigGo Finance",
+          "title": "Cerebras Stock Gives Back Gains as Amazon's Trainium3SR Takes Aim at Its Core Inference Tech — BigGo Finance",
+          "url": "https://finance.biggo.com/news/2a71e02d-0a56-473a-a707-7ee96130e685"
+        }
+      ],
+      "tags": [
+        "Amazon",
+        "Open Weights",
+        "Trainium",
+        "Cerebras"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "funding",
+      "source": "Unite.AI / The Next Web / Forbes",
+      "time": "Nov 30 - Dec 1",
+      "headline": "Three Agent-Security Startups Come Out of Stealth in Two Days: Mint ($35M, Accel), Rival ($10M Seed, CRV) and Dante ($10M Seed, NFX), Days After Microsoft's Agent Framework Was Poisoned on PyPI",
+      "dek": "VCs are funding the control layer for enterprise agents (inventory, runtime blocking, accountability) faster than the agents themselves are maturing, and the threat is no longer hypothetical.",
+      "analysis": {
+        "happening": "Mint Security raised $35M from Accel, Dell Technologies Capital and Picture Capital to monitor and block risky agent actions. CRV led Rival's $10M seed for security-ops agent swarms, and NFX led Dante's $10M seed for an 'accountability layer'. Microsoft's agent-framework repo is still offline after poisoned Nov 17 PyPI releases stole cloud credentials.",
+        "now": "Agent security is a crowded seed and Series A category with thin differentiation. The Microsoft incident shows the real attack surface is agent dependencies running inside CI jobs that hold cloud keys. Caveat: the rounds and customer claims are company-announced and unverified.",
+        "future": "Expect incumbents like Palo Alto, CrowdStrike and Wiz to buy a few within 12-18 months. The open gaps for builders are vertical, compliance-specific agent supervision in healthcare and finance, and scanners that check lockfiles for startup hooks like .pth files."
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "title": "Mint Security raises $35M for AI agent security",
+          "url": "https://thenextweb.com/news/mint-security-35m-ai-agent-security-stealth"
+        },
+        {
+          "name": "Forbes",
+          "title": "AI Agent Swarm Startup Rival Exits Stealth With $10 Million In Funding",
+          "url": "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/"
+        },
+        {
+          "name": "The Next Web",
+          "title": "Dante Security $10M AI agent accountability",
+          "url": "https://thenextweb.com/news/dante-security-10m-ai-agent-accountability"
+        },
+        {
+          "name": "The Register",
+          "title": "Microsoft keeps Agent Framework offline after malware mess",
+          "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365"
+        }
+      ],
+      "tags": [
+        "Agent Security",
+        "Accel",
+        "CRV",
+        "NFX",
+        "Supply Chain"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "launches",
+      "source": "Hacker News (Launch HN)",
+      "time": "Nov 30",
+      "headline": "YC's Versine, Three People and No Disclosed Funding, Ships an MCP Server That Lets Claude and ChatGPT Send USDC to Up to 100 People per Prompt, a Day Before YC's Fall Demo Day",
+      "dek": "An early bet on an 'agent-first consumer bank', in a 231-company YC batch where 71% of startups are tagged AI and hardware and robotics are rising.",
+      "analysis": {
+        "happening": "Versine (YC F26, SF) runs a self-custodial USDC wallet on Base with a public MCP server and REST API for Claude and ChatGPT. Payments need a passkey tap unless the payee is a trusted contact, capped over 7 days. Cash-out via Bridge and Coinflow takes about two minutes. Launch HN: 112 points.",
+        "now": "This is early evidence of agents moving money directly. Commenters raised the real risks: a prompt injection could pay existing trusted contacts, there's no refund path, and KYC/AML at the off-ramp is unresolved. Versine says it isn't a Money Services Business.",
+        "future": "YC Demo Day is Dec 2 with about 1,500 investors. Watch for Versine's seed and whether Stripe, Coinbase or Circle ship rival agent-wallet MCPs. Builder gap: a policy and approval layer, with spending rules and injection-safe confirmation, between any agent and any payment rail."
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "title": "Launch HN: Versine (YC F26)",
+          "url": "https://news.ycombinator.com/item?id=50634426"
+        },
+        {
+          "name": "The Terminal",
+          "title": "Versine: YC startup lets AI agents send USDC, no funding yet",
+          "url": "https://theterminal.space/startups/versine-yc-mcp-send-money-usdc-base-no-round"
+        },
+        {
+          "name": "AI Weekly",
+          "title": "Versine Launches MCP Letting ChatGPT, Claude Send USDC on Base",
+          "url": "https://aiweekly.co/alerts/versine-launches-mcp-letting-chatgpt-claude-send-usdc-on-base"
+        },
+        {
+          "name": "Forbes",
+          "title": "Y Combinator Fall 2026: What Its Founders Are Betting On",
+          "url": "https://www.forbes.com/sites/dariashunina/2026/11/25/what-y-combinators-newest-founders-are-betting-on/"
+        }
+      ],
+      "tags": [
+        "YC",
+        "MCP",
+        "Agent Payments",
+        "Emerging"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "research",
+      "source": "The Japan Times / Jiji",
+      "time": "Nov 27-28",
+      "headline": "Japan Outlines Fines and Binding Orders for Frontier AI Providers, Foreign Ones Included, in a 2025 AI Law That Had No Penalties, With a Bill Aimed at the 2027 Diet",
+      "dek": "Washington still has no federal frontier-AI statute. Tokyo is moving from voluntary rules to enforceable ones, and Jiji reads the move as aimed at OpenAI and Anthropic.",
+      "analysis": {
+        "happening": "On Nov 27 the government's AI strategy panel outlined an amendment to the 2025 AI Promotion Act. High-capability AI providers would have to prevent cyber misuse and report serious incidents. The state would gain recommendation and order powers, with penalties for ignoring orders or reporting requests. Foreign providers are covered.",
+        "now": "Japan, often seen as the light-touch regulator, would have binding frontier-AI duties before the US does. Caveats: there's no bill text or fine amount yet, and the penalties cover non-compliance, not how models are built.",
+        "future": "Watch the bill text for capability thresholds and whether user ID checks survive. Opportunity: incident-reporting and misuse-filtering compliance tools, localized for Japanese regulators, sold to the foreign labs that will have to comply."
+      },
+      "sources": [
+        {
+          "name": "The Japan Times",
+          "title": "Japan to revise AI law to introduce penalties",
+          "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/"
+        },
+        {
+          "name": "Jiji Press",
+          "title": "ＡＩ法改正で罰則導入へ サイバー攻撃多発受け",
+          "url": "https://www.jiji.com/jc/article?k=2026112700977&g=pol"
+        },
+        {
+          "name": "Nippon.com",
+          "title": "ＡＩ法改正で罰則導入へ＝サイバー攻撃多発受け",
+          "url": "https://www.nippon.com/ja/articles/-/58130"
+        }
+      ],
+      "tags": [
+        "AI Law",
+        "Regulation",
+        "Frontier AI",
+        "Policy"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "INTERNET Watch / PR TIMES",
+      "time": "Nov 24-26",
+      "headline": "Sony Network Communications and Startup HelloCloud Launch GPU Clouds in the Same Week, Pitching Them Against Japan's ¥6.6T-a-Year Digital Deficit",
+      "dek": "Sony is offering single B300 or MI350X boards from March 2027, and HelloCloud is renting 200 domestic Blackwell GPUs from ¥380 per GPU-hour, while US neoclouds build at gigawatt scale.",
+      "analysis": {
+        "happening": "On Nov 26 Sony Network Communications opened free trials of dedicated NVIDIA B300 or AMD MI350X boards, running Jan 5 to Feb 26, with commercial service from March 2027. On Nov 24 Ginza startup HelloCloud opened a beta of 200 Blackwell GPUs from ¥380 per GPU-hour, with per-second billing and a zero-retention OpenAI-compatible router.",
+        "now": "HelloCloud cites a ¥6.6T digital deficit in 2025, which METI says could hit ~¥45T by 2035. Caveat: 200 GPUs is a rounding error next to US neoclouds. Sony gives no capacity or prices, and neither discloses funding.",
+        "future": "Watch Sony's March pricing and whether MI350X wins Japanese inference work. Builder angle: cheap domestic compute with zero data retention suits regulated buyers in finance and health (Ubie is an early user) who can't send data to US clouds."
+      },
+      "sources": [
+        {
+          "name": "INTERNET Watch",
+          "title": "ソニーネットワークコミュニケーションズ、GPUクラウドに参入。「B300」「MI350X」の無償トライアル受付開始",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2160069.html"
+        },
+        {
+          "name": "Mynavi TECH+",
+          "title": "ソニー系がGPUクラウド市場参入、期間限定で無償GPU検証環境を提供",
+          "url": "https://news.mynavi.jp/techplus/article/20261127-5414162/"
+        },
+        {
+          "name": "PR TIMES (HelloCloud)",
+          "title": "株式会社HelloCloud、「日本のデジタル赤字を1兆円減らす」をミッションに、国内GPUクラウド「HelloCloud」を始動",
+          "url": "https://prtimes.jp/main/html/rd/p/000000029.000098195.html"
+        }
+      ],
+      "tags": [
+        "GPU Cloud",
+        "Sony",
+        "Digital Deficit",
+        "Neocloud"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "launches",
+      "source": "Publickey",
+      "time": "Nov 26 (launch Dec 10)",
+      "headline": "Sakura Internet Will Sell AI at a Flat Monthly Fee From Dec 10 and Promise Models That Don't Change, the Opposite of US Labs' Per-Token, Fast-Deprecation Model",
+      "dek": "Japan's government-backed cloud is betting that buyers who embed AI in their systems want fixed prices and frozen behavior more than they want the newest model.",
+      "analysis": {
+        "happening": "At its Nov 26 conference, Sakura Internet announced 'Simple AI', launching Dec 10 at a flat monthly fee for embedding AI in systems. It will publish a long-term model-stability policy and has applied for ISMAP government certification. The pre-release lists gpt-oss-120b. Its per-token AI Engine dropped Kimi-K2.6 on Nov 9.",
+        "now": "US labs retire models every few months. Sakura is selling stability to Japanese system integrators and government buyers, who must re-certify a system each time its output changes. Caveats: no price or commitment period yet, and the models are open-weight ones anyone can host.",
+        "future": "Watch the Dec 10 price and how many years of stability Sakura commits to. Builder angle: version-pinned AI with long support contracts is an opening in a market where integrators do most of the buying."
+      },
+      "sources": [
+        {
+          "name": "Publickey",
+          "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定",
+          "url": "https://www.publickey1.jp/blog/26/aiai_1.html"
+        },
+        {
+          "name": "情報東大",
+          "title": "さくらインターネット、月額固定のシンプルAIでモデルの長期安定提供を目指す",
+          "url": "https://joho-todai.com/sakura-internet-fixed-price-ai-model-stability/"
+        },
+        {
+          "name": "Publickey",
+          "title": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
+          "url": "https://www.publickey1.jp/blog/26/post_311.html"
+        }
+      ],
+      "tags": [
+        "Sakura Internet",
+        "Pricing",
+        "Sovereign Cloud",
+        "Builders"
+      ]
+    },
+    {
+      "id": "j4",
+      "region": "japan",
+      "cat": "funding",
+      "source": "Nikkei Asia",
+      "time": "Dec 2",
+      "headline": "Mizuho Starts Selling Default Risk on Its Corporate Loans to Outside Investors to Free About $2.5B a Year of Lending for AI and Decarbonization",
+      "dek": "Japanese megabanks are adopting the credit-risk transfers US and European banks use to fund data centers, a sign that bank capital, not appetite, is the limit on AI infrastructure.",
+      "analysis": {
+        "happening": "Nikkei reported Dec 2 that Mizuho Bank is securitizing default risk on high-grade corporate loans for sale to outside investors. The aim is to cut capital requirements and free about $2.5B of lending capacity a year for AI and emissions projects. Mizuho's risk-weighted assets rose from ¥78T in 2019 to ¥97T in March 2026.",
+        "now": "US banks fund data-center loans this way, and private credit fills the rest. In Japan, AI infrastructure has relied on utilities and the state, so this opens a new channel. Caveat: Nikkei gives no deal size, buyers or structure, and Mizuho has issued no release.",
+        "future": "Watch whether MUFG and SMBC follow and who buys the risk, whether insurers or US private credit. Opportunity: Japan's market for risk transfer on AI-infrastructure loans is just starting, which leaves room for advisory and analytics businesses."
+      },
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "title": "Japan's Mizuho Bank securitizes default risk for sale to investors",
+          "url": "https://asia.nikkei.com/business/finance/japan-s-mizuho-bank-securitizes-default-risk-for-sale-to-investors"
+        },
+        {
+          "name": "SEC EDGAR (Mizuho Financial Group)",
+          "title": "MIZUHO FINANCIAL GROUP INC - Form 424B2 - FY2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001335730/000119312526385839/d324352d424b2.htm"
+        }
+      ],
+      "tags": [
+        "Mizuho",
+        "Private Credit",
+        "AI Infrastructure Finance"
+      ]
+    }
+  ]
+}
