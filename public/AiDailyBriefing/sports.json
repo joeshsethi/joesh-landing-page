@@ -1,30 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T20:11:32Z",
-  "dateLabel": "Wed · Dec 2 2026",
+  "generatedAt": "2026-12-02T20:12:15Z",
+  "dateLabel": "Thu · Dec 3 2026",
   "items": [
     {
       "id": "s1",
       "sport": "golf",
       "status": "upcoming",
-      "event": "Hero World Challenge, Albany, Bahamas: Tiger Woods returns",
-      "line": "Woods plays his first event since the 2024 Open, about 867 days away, in a 20-man no-cut field with a $5M purse. Scheffler and defending champion Matsuyama each have two Albany titles; a third would be a record for either. Woods says this week will help decide his 2027 schedule.",
-      "whenJst": "Fri Dec 4 · 03:30 JST (R1 on Golf Channel); final round Mon Dec 7 morning JST",
+      "event": "Hero World Challenge (Albany, Bahamas) — Round 1, Tiger Woods' return",
+      "line": "Tiger Woods plays his first competitive round since missing the cut at the 2024 Open, paired with Justin Thomas in the 20-man, no-cut event. Favourite Scottie Scheffler tees off 11 minutes behind him with Tom Kim. Hideki Matsuyama is the defending champion.",
+      "whenJst": "Fri Dec 4 · 01:57 JST (Woods/Thomas tee time)",
       "sources": [
         {
-          "name": "CBS Sports",
-          "title": "Tiger Woods commits to playing Hero World Challenge in December",
-          "url": "https://www.cbssports.com/golf/news/tiger-woods-next-tournament-2026-hero-world-challenge/"
+          "name": "ESPN",
+          "title": "Tiger Woods on 'good side' of recovery, ready for Hero World Challenge",
+          "url": "https://www.espn.com/golf/story/_/id/50654462/tiger-woods-good-side-recovery-ready-return"
         },
         {
-          "name": "Golf Channel",
-          "title": "Tiger Woods returning to competition at 2026 Hero World Challenge",
-          "url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-returning-to-competition-at-hero-world-challenge"
-        },
-        {
-          "name": "PGA Tour",
-          "title": "How the field qualified for 2026 Hero World Challenge",
-          "url": "https://www.pgatour.com/article/news/inside-the-field/2026/10/19/how-the-field-qualified-for-2026-hero-world-challenge-bahamas-tiger-woods-scottie-scheffler"
+          "name": "Golf Monthly",
+          "title": "Hero World Challenge Tee Times 2026: Round One Pairings For Tiger Woods' Return",
+          "url": "https://www.golfmonthly.com/news/hero-world-challenge-tee-times-2026-round-one-pairings-for-tiger-woods-return"
         }
       ]
     },
@@ -32,14 +27,14 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "Premier League: Tottenham v Arsenal (north London derby)",
-      "line": "Champions Arsenal travel to Spurs for the season's first north London derby. Listings disagree on the slot (Sun Dec 6 16:30 GMT vs Sat 15:00), so check before setting an alarm.",
-      "whenJst": "Mon Dec 7 · 01:30 JST (Sky listing; alt. Sun Dec 6 · 00:00 JST)",
+      "event": "Premier League — Chelsea vs Liverpool",
+      "line": "Saturday's early kick-off at Stamford Bridge. Liverpool are in the pack chasing leaders Arsenal and need a result away from home. It is a prime-time slot for viewers in Japan.",
+      "whenJst": "Sat Dec 5 · 21:30 JST",
       "sources": [
         {
-          "name": "Daily Cannon",
-          "title": "Spurs-Arsenal north London derby schedule",
-          "url": "https://dailycannon.com/2026/10/spurs-arsenal-north-london-derby-schedule/"
+          "name": "Premier League",
+          "title": "Fixture amendments for Premier League matches in December",
+          "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
         }
       ]
     },
@@ -47,19 +42,19 @@
       "id": "s3",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "Champions League Matchday 6: Arsenal v Real Madrid, Barcelona v Man City",
-      "line": "Next week's league-phase round has two heavyweight ties: Barcelona v Man City on Tue Dec 8 and Arsenal v Real Madrid on Wed Dec 9, according to fixture listings. Kick-off slots aren't confirmed yet.",
-      "whenJst": "Wed Dec 9 & Thu Dec 10 · 02:45 or 05:00 JST (slot TBC)",
+      "event": "Premier League — Tottenham vs Arsenal (north London derby)",
+      "line": "Champions and current league leaders Arsenal go to Spurs for the north London derby. A win would strengthen their hold on top spot going into a busy December.",
+      "whenJst": "Mon Dec 7 · 01:30 JST",
       "sources": [
         {
-          "name": "UEFA",
-          "title": "2026/27 Champions League: All the league phase fixtures",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures/"
+          "name": "Sky Sports",
+          "title": "Premier League fixtures on Sky Sports: Arsenal vs Man Utd, north London derby and Man City vs Chelsea live in December",
+          "url": "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
         },
         {
-          "name": "Bundesliga.com",
-          "title": "Arsenal FC vs Real Madrid — Champions League 2026-2027 Matchday 6",
-          "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/arsenal-fc-vs-real-madrid-club-de-futbol/lineup"
+          "name": "Premier League",
+          "title": "Fixture amendments for Premier League matches in December",
+          "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
         }
       ]
     }
