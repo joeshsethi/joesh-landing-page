@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T20:11:59Z",
+  "generatedAt": "2026-12-03T20:11:07Z",
   "meta": {
     "brandLabel": "AI Briefing — World & Japan",
-    "dateLabel": "Thu · Dec 3 2026",
-    "editionLine": "EDITION No.570 · SYNCED 05:11 JST",
+    "dateLabel": "Fri · Dec 4 2026",
+    "editionLine": "EDITION No.571 · SYNCED 05:11 JST",
     "greeting": "Good morning, Joesh.",
-    "intro": "Jeff Dean's new lab raised $1.2B before it has a product, and VCs are paying up for the plumbing that lets agents use the web.",
-    "briefingTitle": "Paying for the Layers Around the Model",
-    "summary": "Today's money mostly went to the layers around frontier models: investors backed agent infrastructure (Ora, Kernel), cheaper long context (Subquadratic), new ways to verify agent-written code (Truss) and TPU capacity financed with bank debt (Crux AI). The largest check, Discovery Loop's $1.2B seed, is a bet on AI that runs its own research loops. Japan is mostly a buyer or a supplier in this picture: MUFG standardized on US models through AWS, the market is rewarding Japanese component makers, and domestic AI Series A rounds are about a fifth of US size. Sakana's defense spin-out is the exception. The caveat: most valuations and performance claims today come from the companies themselves.",
+    "intro": "Cognition is now worth $78B and security work is about a fifth of Devin's sessions. Stripe and an insurer are also making bets on verifying code that agents write.",
+    "briefingTitle": "Who Checks the Agent's Work",
+    "summary": "Today's money and research went into checking what AI agents produce: Cognition raised $3B+ at $78B partly on Devin Security, Stripe bought a startup that risk-scores agent-written PRs, and Obvious will insure them up to $1M. Anthropic and AWS each published evidence that AI combined with reasoning about invariants or proofs finds bugs that fuzzers and frontier models miss, and a16z paid 5x July's price for Pangram, which tells AI writing apart from human. Compute is still being financed on the strongest credit in each deal, as CoreWeave borrowed against Meta's contract and Nvidia brought Cerebras in as a partner rather than a rival. Japan is pushing adoption through policy, with AI requirements in state-backed construction, and is starting its own pretraining with Sakana's Sawara. The caveat: most performance and revenue figures today come from the companies themselves.",
     "footerLeft": "Delivered daily · 05:00 JST",
-    "footerRight": "9 stories · 5 global, 4 Japan · 32 sources"
+    "footerRight": "9 stories · 5 global, 4 Japan · 30 sources"
   },
   "gaps": [
     {
       "label": "Sovereign frontier-model pretraining",
-      "jp": 30,
+      "jp": 32,
       "frontier": 97,
-      "note": "Japan down 1. MUFG, Japan's largest bank group, made AWS a primary AI provider and gives its developers Claude Code through Bedrock, so the biggest domestic buyer is standardizing on US models. Sakana's new defense unit shows there is demand for sovereign AI, but no new Japanese pretraining run was announced. India's Soket shipped a 26B open model for about $10M of R&D."
+      "note": "Japan up 2. Sakana starts pretraining Sawara Small, its first fully in-house model, this month, with weights targeted for spring 2027. Its earlier Namazu models were built on US and Chinese bases. It is a small agentic model, not a frontier one. In the US, MiniMax M4 (2.74T MoE) and Gemini 4 Live shipped the same week."
     },
     {
       "label": "Depth of private risk capital for AI infrastructure",
-      "jp": 13,
+      "jp": 14,
       "frontier": 95,
-      "note": "Unchanged for Japan, frontier up 1. US lenders are financing TPU fleets: Crux AI asked its 10 banks to raise its loan from $22B to $29B, and SMBC is one of them. That is Japanese money backing US compute, not domestic capacity. Japan's AI Series A rounds this week were ¥1.1-1.4B and partly bank debt."
+      "note": "Japan up 1. AirTrunk (Blackstone-backed) is putting about $20B more into Japan data centers outside Tokyo and Osaka, but that is foreign capital. In the US, CoreWeave's $4.3B loan against Meta GPUs drew $8B+ in orders, and Etched is reportedly raising at about $40B."
     },
     {
       "label": "Domestic leading-edge chip manufacturing",
       "jp": 23,
       "frontier": 96,
-      "note": "Unchanged. Chitose is courting Taiwanese suppliers for the cluster around Rapidus (DIGITIMES, Dec 1), but November reports that Rapidus has no working 2nm SRAM and may slip to FY2028 haven't been resolved. Japan's strength is upstream: Advantest, Kioxia and Furukawa Electric rallied Dec 2 on AI demand."
+      "note": "Unchanged. There is no Rapidus update. Japan's real strength is still upstream: NGK committed ¥206.5B (Dec 1) to add about 70% more capacity for wafer-tool ceramics, but that capacity arrives in 2028-29."
     },
     {
-      "label": "Early-stage AI venture formation and exits",
-      "jp": 30,
-      "frontier": 96,
-      "note": "Japan unchanged, frontier up 1. In one day Japan saw two AI-native Series A rounds (Entaar ¥1.4B, MNTSQ ¥1.12B) and Sakana launched startup credits with Antler. The US had a $1.2B seed (Discovery Loop), Khosla filing for $6.2B in new funds, and YC's 231-company batch at Demo Day."
+      "label": "AI adoption in the real economy",
+      "jp": 34,
+      "frontier": 80,
+      "note": "New entry, replacing the venture tracker for today. The draft growth plan would require AI use in state-backed construction projects and targets 50% construction AI adoption by 2030. Japan is using procurement rules to push adoption, where the US relies on market pull. The plan is still a draft, and 'AI use' is not yet defined."
     }
   ],
   "items": [
@@ -43,357 +43,353 @@
       "id": "g1",
       "region": "global",
       "cat": "funding",
-      "source": "Discovery Loop / Reuters",
-      "time": "Dec 2",
-      "headline": "Jeff Dean's Discovery Loop Raises a $1.2B Seed Led by Radical and Khosla, With Alphabet Investing, as Khosla Files for $6.2B in New Funds",
-      "dek": "Three months after leaving Google, Dean and co-founders Ghemawat, Vinyals and Le raised the year's largest seed for a lab built around AI that runs its own improvement loops.",
+      "source": "Cognition / The Next Web",
+      "time": "Dec 3",
+      "headline": "Cognition Raises $3B+ at $78B, Its Third Round of 2026, as Devin's Run-Rate Passes $1.4B and Security Becomes About 20% of Its Sessions",
+      "dek": "Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir tripled the valuation from May, with the independent coding-agent leader now selling security too.",
       "analysis": {
-        "happening": "Radical Ventures and Khosla led; Lightspeed, Kleiner Perkins, Alphabet and 200+ angels (Hinton, LeCun, Fei-Fei Li) joined. The 43-person public-benefit corporation, founded in August, says it has run 5,000+ automated improvement loops. Separately, Khosla filed Nov 30 to raise $6.2B, including a $4B early-stage fund and a $700M seed fund.",
-        "now": "A 'seed' now means a pre-product lab with famous founders, priced like a late-stage deal. No valuation was disclosed (talks near $10B were reported in August). Alphabet investing in a lab its own chief scientist left shows where Google sees its talent risk. Khosla's filings are targets, not committed capital.",
-        "future": "Watch for its first results, a compute deal, and copycat 'automated research' seeds. Khosla's $700M seed pool is a live source of money for AI-for-science and hardware pitches in 2027."
+        "happening": "Cognition was valued at $26B in May and $48B in September. It says run-rate revenue rose from about $900M in September to over $1.4B. Daily merged Devin PRs are up 95% and Devin Security scans 5x in two months. Citi has deployed Devin to 14,000 engineers.",
+        "now": "With Cursor now part of SpaceX, Cognition is the main independent coding-agent company left, valued at about 56x run-rate. The new angle is that security-fix work is turning into a product line of its own. Caveat: the revenue figures are company-reported run-rates, not audited.",
+        "future": "Watch whether Devin Security is sold on its own against AppSec vendors, and whether there is a fourth round or a 2027 IPO filing. Gaps a builder could fill: compliance evidence and patch verification around agent-made security fixes."
       },
       "sources": [
         {
-          "name": "Discovery Loop",
-          "title": "Our Seed Round — Discovery Loop",
-          "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+          "name": "Cognition",
+          "title": "Cognition at $78B: Building and Securing the World's Software",
+          "url": "https://cognition.com/blog/cognition-at-78b"
         },
         {
-          "name": "Reuters via Investing.com",
-          "title": "Ex-Google chief scientist Jeff Dean’s AI startup Discovery Loop raises $1.2 billion in seed round By Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/exgoogle-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-in-seed-round-5062276"
+          "name": "The Next Web",
+          "title": "Cognition raises over $3B at a $78B valuation, its third round this year",
+          "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"
         },
         {
-          "name": "TechCrunch",
-          "title": "Khosla Ventures files to raise more than $6B across three new funds",
-          "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+          "name": "Unite.AI",
+          "title": "Cognition Raises Over $3B at $78B Valuation to Scale AI Agents",
+          "url": "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
         }
       ],
       "tags": [
-        "Seed",
-        "AI for Science",
-        "Khosla",
-        "Radical Ventures"
+        "Cognition",
+        "Coding agents",
+        "Founders Fund",
+        "Valuation"
       ]
     },
     {
       "id": "g2",
       "region": "global",
-      "cat": "funding",
-      "source": "TechCrunch",
+      "cat": "launches",
+      "source": "GeekWire / Product Hunt",
       "time": "Dec 1-2",
-      "headline": "VCs Fund Both Sides of the Agent Web: Ora Raises $75M at $435M (Sequoia, Index, Bessemer) and Kernel $60M at $600M (Lightspeed)",
-      "dek": "One company makes websites readable by agents, the other gives agents cloud browsers, and both say agents are becoming a major source of web traffic.",
+      "headline": "Stripe Buys ArchAstro, a Five-Person Startup That Risk-Scores Agent-Written Code, as Obvious Launches a 'Software Factory' Whose PRs Are Insured Up to $1M by Corgi",
+      "dek": "Two early-stage bets that the bottleneck in agentic coding is now trust: one scores the risk of agent-written code, the other insures it.",
       "analysis": {
-        "happening": "Ora is about seven months old with 25 staff in SF and Tel Aviv. It launched AgentReady, an open standard co-maintained with Vercel, Stripe, Auth0, Mintlify and Google, plus a free site scorer. Kernel (cloud browsers) cites 4,000+ customers, 200M browsers created and ARR growing about 50% a month.",
-        "now": "CEO Assaf Elovic says answer-engine optimization 'is going to be dead'; the money is in what happens after an agent reaches a site. Kernel's rival Browserbase raised at $300M in 2025, so prices in this layer have doubled. Caveat: the '45x more tokens' cost of agents on human-built sites and all traction figures are company-reported.",
-        "future": "Run your own sites through Ora's free scorer. Opening: agent-readiness audits for one vertical, such as Japanese e-commerce. Watch whether AgentReady becomes a de facto spec; Ora's co-founder chairs the W3C Agentic Web group."
+        "happening": "ArchAstro, near Seattle and led by former Stripe executives, came out of stealth in June with $6.2M pre-seed. Its ArchDev product scores agent code changes for risk and complexity. Stripe bought it for undisclosed terms. Obvious (ex-Flatfile founders) launched AutoBuild Dec 1. Agents return PRs with videos and a risk matrix, and code carrying its 'Obvious Seal' gets up to $1M liability cover from Corgi.",
+        "now": "Coding-agent companies have mostly competed on benchmarks. These two compete on who carries the risk when agent code is wrong. Caveats: ArchAstro is largely an acqui-hire. Obvious has published no policy terms or exclusions, and its reported $499/seat price comes from a third-party directory.",
+        "future": "Watch whether Corgi publishes the policy wording, whether any claim gets paid, and what Stripe ships in 2027. The opening is the data underwriters will need: risk scores, replay logs and audit trails for agent PRs in regulated codebases."
       },
       "sources": [
         {
-          "name": "TechCrunch",
-          "title": "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
-          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+          "name": "GeekWire",
+          "title": "Stripe acquires ArchAstro, a Seattle AI startup led by a former exec at the payments giant",
+          "url": "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/"
         },
         {
-          "name": "Ora",
-          "title": "We raised $75M to make the world ready for agents",
-          "url": "https://ora.ai/blog/we-raised-75m"
+          "name": "The Paypers",
+          "title": "Stripe acquires AI coding startup ArchAstro",
+          "url": "https://thepaypers.com/mergers-aquisitions-and-investments/news/stripe-acquires-ai-coding-agent-startup-archastro"
         },
         {
-          "name": "Business Wire",
-          "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
-          "url": "https://www.businesswire.com/news/home/20261201789893/en/KERNEL-Raises-%2460M-Series-B-Led-by-Lightspeed-to-Build-the-Best-Infrastructure-Layer-for-AI-Agents-to-Use-the-Internet"
+          "name": "Product Hunt",
+          "title": "Obvious: Build your dream software factory",
+          "url": "https://www.producthunt.com/products/obvious"
         },
         {
-          "name": "Tech Funding News",
-          "title": "KERNEL raises $60M at $600M valuation: Can it become the browser layer for AI agents? — TFN",
-          "url": "https://techfundingnews.com/kernel-raises-60m-at-600m-valuation-can-it-become-the-browser-layer-for-ai-agents/"
+          "name": "TodayForAI",
+          "title": "Obvious Launches Autonomous Coding Platform with $1M Insured AI Code Approval",
+          "url": "https://todayforai.com/en/story/story-66dde37b-46f"
         }
       ],
       "tags": [
-        "Agents",
-        "Agentic web",
-        "Sequoia",
-        "Lightspeed"
+        "Stripe",
+        "M&A",
+        "Insurance",
+        "Emerging startup",
+        "Code review"
       ]
     },
     {
       "id": "g3",
       "region": "global",
-      "cat": "launches",
-      "source": "SiliconANGLE",
-      "time": "Dec 2",
-      "headline": "Startup Subquadratic Ships Savant: a 4M-Token Context at $0.10 per Million Input Tokens, Built on Sparse Attention",
-      "dek": "A company with a $29M seed launches its first generally available model and says it is about 20x cheaper than Sonnet on very long inputs.",
+      "cat": "research",
+      "source": "Anthropic / About Amazon",
+      "time": "Nov 30-Dec 2",
+      "headline": "Anthropic's Red Team Finds a Plain Claude Code Review Catches 11 of 21 Historical Logic Bugs Blind, Where Fuzzing Catches None, as AWS's Project C2 Uses the Lean Prover to Flag 800+ Concurrency Bugs",
+      "dek": "Two labs published evidence the same week that the next gain in automated bug-finding comes from reasoning about invariants, not from more fuzzing.",
       "analysis": {
-        "happening": "Savant takes up to 4M tokens per request at $0.10/M input, $0.50/M output and $0.01/M cached. Reported scores: RULER 92.6% at 4M and AA-LCR 84.5%, versus 82.2% for Sonnet 5.5. It trails Sonnet 5.5 on DeepSWE (66.4 vs 71.0). It is available through an OpenAI-compatible API, SageMaker JumpStart and Baseten.",
-        "now": "Filling the whole 4M window uncached costs about $0.40, so putting a full repo or data room in one prompt becomes affordable. Caveats: every benchmark is self-reported, the first token takes 45 seconds at 4M, and most enterprise prompts still use only 100-200K tokens.",
-        "future": "Watch for independent long-context evals and the promised 12M version. If the costs hold up, retrieval-heavy startups and the big labs' long-context pricing come under pressure. A quick weekend test: compare it with your current RAG setup on one large document set."
+        "happening": "On 21 patched bugs from SQLite, zstd, brotli and image-png, Anthropic's agentic review with Claude Mythos 5 found 11 with no hints and 20 when given the invariant. Fuzzing oracles found none. 127 new bugs are being reported, including in Caliptra, macOS and Linux eBPF. AWS's C2 found 800+ race and ordering bugs in 22 OSS projects.",
+        "now": "The takeaway for builders: write down your invariants, because doing so nearly doubles recall. Caveats: Anthropic's set is only 21 bugs and it graded its own models, which may also have memorized public bugs. C2 is AWS's own count, few projects are named, and it is in closed preview.",
+        "future": "Expect 'invariant-first' review products. Watch whether outside teams can replicate this on private code, how fast maintainers fix the reported bugs, and C2's pricing. AWS won't cover niches like embedded systems and smart contracts, which leaves room for others."
       },
       "sources": [
         {
-          "name": "SiliconANGLE",
-          "title": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents",
-          "url": "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/"
+          "name": "Anthropic",
+          "title": "Finding logic bugs without general-purpose bug oracles",
+          "url": "https://www.anthropic.com/research/finding-logic-bugs"
         },
         {
-          "name": "Subquadratic",
-          "title": "Introducing SubQ Savant, an Ultra-Long Context Reasoning Model",
-          "url": "https://subq.ai/introducing-subq-savant"
+          "name": "MLQ",
+          "title": "Anthropic's Claude Code finds 0-day logic bugs in macOS and Caliptra",
+          "url": "https://mlq.ai/news/anthropics-claude-code-finds-0-day-logic-bugs-in-macos-and-caliptra/"
         },
         {
-          "name": "Superpower Daily",
-          "title": "Subquadratic releases Savant with a 4-million-token window and flat input pricing",
-          "url": "https://superpowerdaily.com/posts/subquadratic-releases-savant-with-a-4-million-token-window-and-flat-input-pricing"
+          "name": "About Amazon",
+          "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss",
+          "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"
+        },
+        {
+          "name": "The New Stack",
+          "title": "AWS says its new tool finds the bugs the best AI models miss",
+          "url": "https://thenewstack.io/aws-c2-automated-reasoning/"
         }
       ],
       "tags": [
-        "Long context",
-        "Sparse attention",
-        "Startups",
-        "Pricing"
+        "Anthropic",
+        "AWS",
+        "Security",
+        "Formal verification"
       ]
     },
     {
       "id": "g4",
       "region": "global",
-      "cat": "hardware",
-      "source": "Bloomberg via The Next Web",
-      "time": "Dec 2",
-      "headline": "Meta Nears a Five-Year Lease of ~375MW of Google TPUs From Blackstone-Alphabet Venture Crux AI, Which Wants Its Bank Loan Raised From $22B to $29B",
-      "dek": "Meta would take 75% of the capacity Crux plans to rent out in 2027, making TPUs a financed, rentable asset outside Google for the first time at this scale.",
+      "cat": "funding",
+      "source": "Bloomberg",
+      "time": "Dec 3",
+      "headline": "a16z Leads a $50M Series A for New York AI-Text Detector Pangram at About $250M, 5x Its July Price, and Calls Its Earlier Pass 'a Mistake'",
+      "dek": "Telling human writing from AI writing is becoming a funded infrastructure category, not a niche plagiarism tool.",
       "analysis": {
-        "happening": "Bloomberg reports Meta is close to a five-year lease, worth tens of billions of dollars, for about 375MW of the 500MW Crux AI plans to rent next year. A similar Google Cloud deal is also in talks. Crux asked its 10 banks, including Goldman, SMBC and Barclays, to raise its loan to $29B.",
-        "now": "TPUs are becoming the first credible second source of frontier compute, and banks are lending against them the way they lend against GPUs. Meta is now buying from Nvidia, Nebius and Google at once. Separately, Nvidia's CFO said it will be 'selective' with neoclouds. Caveat: neither TPU deal is signed.",
-        "future": "Watch for a signed lease, the loan increase, and whether TPU-backed debt is refinanced as investment-grade bonds. SMBC's seat in the lender group gives Japanese banks direct exposure to this compute credit."
+        "happening": "FirstMark, Menlo, Haystack and ScOp joined the a16z-led round. Pangram's $9M round in July valued it at about $50M. Substack uses its detector, and Pew used it to estimate that about 10% of the web shows signs of AI authorship. It added image and video detection in November.",
+        "now": "SF and NY firms now see provenance as infrastructure for platforms, publishers and hiring. Caveats: the claimed 1-in-10,000 false-positive rate has not been independently verified, and a Berkeley professor has publicly disputed one of its flags.",
+        "future": "Watch for platform and publisher deals and for buyers in education and HR. There is a clear gap in Japan: no detector tuned for Japanese text exists yet. That is an opening to build one or to resell Pangram."
       },
       "sources": [
         {
+          "name": "Bloomberg",
+          "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram"
+        },
+        {
           "name": "The Next Web",
-          "title": "Meta nears deals worth tens of billions to rent Google's AI chips",
-          "url": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg"
+          "title": "AI detector Pangram raises $50M from a16z, months after a $9M round",
+          "url": "https://thenextweb.com/news/pangram-50m-series-a-a16z-ai-detection"
         },
         {
-          "name": "FourWeekMBA",
-          "title": "Meta Nears Deal for 75% of Crux AI's 2027 TPU Capacity",
-          "url": "https://fourweekmba.com/ai-meta-nears-deal-for-75-of-crux-ais-2027-tpu-capacity/"
-        },
-        {
-          "name": "Finimize",
-          "title": "Blackstone and Google's Crux AI lines up a $22 billion chip loan",
-          "url": "https://finimize.com/content/blackstone-and-googles-crux-ai-lines-up-a-22-billion-chip-loan"
-        },
-        {
-          "name": "TipRanks",
-          "title": "Why CoreWeave, Nebius, and IREN Stocks Are Falling in Pre-Market Today, December 2",
-          "url": "https://tipranks.com/news/why-coreweave-nebius-and-iren-stocks-are-falling-in-pre-market-today-december-2"
+          "name": "Yahoo Finance",
+          "title": "Pangram Raises $50 Million Series A Led by Andreessen Horowitz",
+          "url": "https://finance.yahoo.com/technology/ai/articles/pangram-raises-50-million-series-150000099.html"
         }
       ],
       "tags": [
-        "Google TPU",
-        "Meta",
-        "Compute financing",
-        "Blackstone"
+        "a16z",
+        "FirstMark",
+        "AI detection",
+        "New York",
+        "Series A"
       ]
     },
     {
       "id": "g5",
       "region": "global",
-      "cat": "launches",
-      "source": "GitHub / Hacker News",
-      "time": "Nov 30 - Dec 2",
-      "headline": "Bret Taylor Open-Sources Truss, a Language Where Agent-Written Code Must Ship With a Proof, as a Solo Developer's GPU Checker Runs a 4h40m TLA+ Check in 3.65s",
-      "dek": "Two open-source projects from the same week point at the same bottleneck: agents write code cheaply, and checking it is now the hard part.",
+      "cat": "hardware",
+      "source": "Bloomberg / CNBC",
+      "time": "Dec 1-3",
+      "headline": "Junk-Rated CoreWeave Borrows at About 7.6% Against Meta-Contracted GPUs Instead of 15.7%, as Nvidia Brings Cerebras In as a Partner for Token Generation and Etched Nears a $40B Valuation",
+      "dek": "Lenders are pricing compute on the strongest credit involved, Meta's or Nvidia's, rather than on the neocloud or chip startup itself.",
       "analysis": {
-        "happening": "Truss (Apache-2.0, Rust) is built around contracts that define a function's results, memory access and side effects. Each package must include a proof that it meets them. It hit HN's front page Dec 2. Warpspec compiles TLA+ specs into GPU kernels and checked PaxosCommit (1.36B states) about 4,600x faster than the standard TLC checker.",
-        "now": "Taylor, Sierra's CEO and OpenAI's chair, says the Truss standard library, proofs included, was generated in a day or two. Caveats: Truss is a prototype with 8 commits, no model is trained on it, and humans still write the contracts. Warpspec checks only safety properties and needs the state space in memory.",
-        "future": "The version a solo builder could ship now is a contract or verifier layer for agent-written TypeScript or Python, without a new language. Watch whether a lab trains a model on Truss, and for agent skills that write a spec and check it before generating code."
+        "happening": "CoreWeave's $4.3B investment-grade loan drew $8B+ in orders. It funds GPUs for a $14.2B Meta contract, while its own 2032 notes yield 15.7%. Under Nvidia's deal, Nvidia GPUs handle prefill and Cerebras handles decode, coordinated by Nvidia's open-source Dynamo software. CBRS rose 17.3%. WSJ reports Khosla is leading an Etched round at about $40B.",
+        "now": "Smaller compute players are getting financed and distributed by plugging into giants, not replacing them. Dynamo becomes the control layer for mixed-chip clusters. Caveats: CoreWeave's five-year CDS has more than doubled since June, the Nvidia-Cerebras deal has no disclosed terms, and Etched's chip has little independent benchmark data.",
+        "future": "Watch whether Nebius or smaller neoclouds can get investment-grade structures without a hyperscaler tenant, and whether Etched or Positron get Dynamo integrations. For builders, Dynamo's prefill/decode split is open source and worth learning now."
       },
       "sources": [
         {
-          "name": "GitHub",
-          "title": "GitHub - finiteloop/truss: Truss is a programming language designed for agent-written software",
-          "url": "https://github.com/finiteloop/truss"
+          "name": "Investing.com (Bloomberg)",
+          "title": "CoreWeave speeds up $4.3 billion loan sale as orders top $8 billion - Bloomberg",
+          "url": "https://investing.com/news/stock-market-news/coreweave-speeds-up-43-billion-loan-sale-as-orders-top-8-billion--bloomberg-5062226"
         },
         {
-          "name": "Hacker News",
-          "title": "Truss: A programming language optimized for agent-written software",
-          "url": "https://news.ycombinator.com/item?id=50733838"
+          "name": "investingLive",
+          "title": "A junk-rated borrower with an AA-rated customer: CoreWeave's next loan leans on Meta",
+          "url": "https://investinglive.com/stocks/a-junk-rated-borrower-with-an-aa-rated-customer-coreweave-s-next-loan-leans-on-meta/"
         },
         {
-          "name": "Ultrathink",
-          "title": "Bret Taylor publishes Truss, a language that asks for a proof beside the code",
-          "url": "https://ultrathink.ai/news/bret-taylor-publishes-truss-for-agent-written-code"
+          "name": "CNBC",
+          "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+          "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
         },
         {
-          "name": "Praveen Perera (blog)",
-          "title": "TLA+ Model Checking 4,600× Faster on a GPU: PaxosCommit in 3.65 Seconds",
-          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/"
+          "name": "Tech Funding News",
+          "title": "Khosla to lead Etched round at $40B, nearly doubling the AI chip startup's value in 4 months: Report",
+          "url": "https://techfundingnews.com/khosla-to-lead-etched-round-at-40b-nearly-doubling-the-ai-chip-startups-value-in-4-months-report/"
         }
       ],
       "tags": [
-        "Open source",
-        "Formal verification",
-        "Coding agents"
+        "CoreWeave",
+        "Cerebras",
+        "Nvidia",
+        "Etched",
+        "GPU financing"
       ]
     },
     {
       "id": "j1",
       "region": "japan",
       "cat": "launches",
-      "source": "ITmedia AI+",
-      "time": "Nov 30",
-      "headline": "Sakana AI Spins Out 'Sakana Defense', Led by Co-Founder Ren Ito, to Make Defense and Intelligence a Core Business",
-      "dek": "Japan's best-funded model startup is going after the Palantir/Anduril-style market, building on two Ministry of Defense contracts, and also launched startup credits with Antler.",
+      "source": "Bloomberg / The Japan Times",
+      "time": "Dec 3",
+      "headline": "Sakana Starts Pretraining 'Sawara Small', Its First Model Built Entirely In-House, This Month and Launches a Free Chat App in Eight Markets",
+      "dek": "At Bloomberg Invest Tokyo, David Ha said now is the 'perfect time' for a Japanese model built from scratch. He called reports of an IPO speculative.",
       "analysis": {
-        "happening": "Sakana Defense was set up Nov 27 with Ren Ito as CEO. It builds on a March ATLA contract for a system fusing Ground, Maritime and Air SDF data, and a July MoD analysis contract. Jiji says it targets SDF command-and-control AI. Sakana also now offers Antler portfolio companies up to $1,500 in API credits.",
-        "now": "In the US, Palantir, Anduril and Scale have spent years building cleared teams. Japan has almost no venture-backed defense-AI company, so Sakana is entering an empty field. Caveat: capital, headcount and contract values weren't disclosed, so there's no proof of revenue yet. The $1,500 credits are small next to US lab programs.",
-        "future": "Watch whether Sakana Defense wins line items in the FY2027 defense budget and partners with US defense-tech firms entering Japan. Openings: secure on-prem MLOps, tooling for cleared data, and dual-use startups that can sell through this channel."
+        "happening": "Sakana's earlier Namazu models were built on US and Chinese LLMs. Sawara Small begins pretraining in December, with weights targeted for spring 2027. Sawara Large has no date. A free iOS/Android Sakana Chat app launched Dec 2 in Japan, the US and six other markets. METI has put ¥387.3B into domestic models.",
+        "now": "This is a real step from fine-tuning other labs' models to pretraining Sakana's own. It still sits far below the US frontier: a small agentic model, while US labs ship trillion-parameter models. Bloomberg reported an IPO as early as 2027, but Ha told TechCrunch there are 'no near-term plans' to list.",
+        "future": "Watch whether the spring weights are open and when paid app tiers arrive. The opening is Japan-specific agents that government and regulated buyers can source from a domestic model. A listing would make Sakana Japan's first public pure-play foundation-model company."
       },
       "sources": [
         {
-          "name": "Sakana AI",
-          "title": "Sakana AI、防衛・インテリジェンス領域専門子会社「Sakana Defense」を設立",
-          "url": "https://sakana.ai/sakana-defense/"
+          "name": "Bloomberg",
+          "title": "Sakana AI CEO Says ‘Perfect Time’ to Build Japan Domestic Model",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model"
         },
         {
-          "name": "ITmedia AI+",
-          "title": "Sakana AIが防衛子会社「Sakana Defense」設立　代表は伊藤錬氏",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/"
+          "name": "The Japan Times",
+          "title": "Time is right for sovereign AI in Japan, Sakana AI CEO says",
+          "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/sakana-bloomberg-invest-ai/"
         },
         {
-          "name": "Jiji via Infoseek",
-          "title": "サカナＡＩ、防衛子会社設立＝自衛隊指揮ＡＩの受注目指す",
-          "url": "https://news.infoseek.co.jp/article/jiji_2026113000825/"
-        },
-        {
-          "name": "Sakana AI",
-          "title": "スタートアップ向け「Sakana Startup Program」を開始、Antlerが初のエコシステムパートナーに",
-          "url": "https://sakana.ai/startup-program/"
+          "name": "TechCrunch",
+          "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
         }
       ],
       "tags": [
         "Sakana AI",
-        "Defense tech",
         "Sovereign AI",
-        "Antler"
+        "Sawara",
+        "Pretraining"
       ]
     },
     {
       "id": "j2",
       "region": "japan",
       "cat": "launches",
-      "source": "AWS Press Center (Japan)",
-      "time": "Dec 1",
-      "headline": "MUFG Makes AWS a Primary AI Provider, Gives Developers Claude Code Through Bedrock and Moves 2,500 Contact-Center Seats to Amazon Connect",
-      "dek": "Japan's biggest bank group wants every employee to work 'AI-native', and it is doing it on US hyperscaler rails, not with a domestic model.",
+      "source": "Nikkei",
+      "time": "Dec 3",
+      "headline": "Japan's Draft Growth Plan Would Require AI Use in State-Backed Construction, Saving Labor Equal to 48,000 Workers, and Targets 50% Construction AI Adoption by 2030",
+      "dek": "Takaichi's five-year investment plan makes AI adoption a condition of receiving state money, not just something subsidies encourage.",
       "analysis": {
-        "happening": "It is AWS's first such deal with a Japanese financial institution. MUFG Bank runs Bedrock inside its security perimeter and built a knowledge-graph agent (Bedrock, Neptune, Strands) it says cuts human work per cross-border case by 90%. The same week AWS began offering Claude inside customers' own data centers through 'AI Factories'.",
-        "now": "This is the stack US banks use: US models through a hyperscaler, agent frameworks and AI contact centers. Japan's largest trusted institutions are adopting the US frontier rather than building their own. Caveat: the 90% figure is MUFG and AWS's own number for one workflow, not a bank-wide result.",
-        "future": "AWS-fluent builders should watch for similar procurement at Mizuho, SMBC and MUFG Nicos. The gap is Japanese-language integrators that can ship Bedrock agents, Connect migrations and FSA-grade audit trails; global SIs dominate that work and there are few boutique specialists."
+        "happening": "The draft five-year plan sits under a ¥370T+ public-private investment target running to FY2040. It would require AI use in construction for state-backed projects, which Nikkei says saves labor equal to 48,000 workers. It also targets 50% construction AI adoption by 2030, starting with site management, plus numeric goals for medical and nursing care. It goes to the growth council next week.",
+        "now": "In the US, AI spreads through market pull. Japan is mandating it through procurement because labor shortages are holding back its own fab and data-center buildout. Caveats: this is still a draft, 'AI use' is undefined, and there is no published method behind the 48,000 figure.",
+        "future": "Once the requirement is defined, contractors will need safety, scheduling, inspection and paperwork tools fast. That opens room for vertical construction-AI startups and US construction-tech partnerships. Watch MLIT's 2027 AI requirements for its contractor information-sharing (ASP) systems."
       },
       "sources": [
         {
-          "name": "AWS Press Center",
-          "title": "MUFG、全従業員がAIを使いこなす「AIネイティブ企業」へ— AWSと組み生成AIの活用を加速",
-          "url": "https://press.aboutamazon.com/jp/2026/12/mufg-ai-native-transformation"
+          "name": "Nikkei",
+          "title": "政府投資案件の建設「AI活用」要件、4.8万人分を省力化 成長戦略計画",
+          "url": "https://www.nikkei.com/article/DGXZQOUA035NJ0T01C26A2000000/"
         },
         {
-          "name": "Kyodo via Yahoo!ニュース",
-          "title": "三菱UFJFG、AI活用を加速 業務効率化、AWSと連携（共同通信）",
-          "url": "https://news.yahoo.co.jp/articles/d906395828166999a7371d107a07cd810bbf221d"
+          "name": "Nikkei Asia",
+          "title": "Japan pushes AI in state-backed construction to ease labor crunch",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-pushes-ai-in-state-backed-construction-to-ease-labor-crunch"
         },
         {
-          "name": "About Amazon",
-          "title": "AWS and Anthropic bring Claude on-premises via AI Factories",
-          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+          "name": "建設通信新聞",
+          "title": "政府の建設分野AI導入目標、30年に50% 施工管理などで",
+          "url": "https://www.kensetsunews.com/sokuho/1317673"
         }
       ],
       "tags": [
-        "MUFG",
-        "AWS",
-        "Bedrock",
-        "Enterprise adoption"
+        "Policy",
+        "Construction tech",
+        "Growth strategy",
+        "Vertical AI"
       ]
     },
     {
       "id": "j3",
       "region": "japan",
-      "cat": "funding",
-      "source": "PR TIMES / Nikkei",
-      "time": "Dec 2",
-      "headline": "Two Japanese AI-Native B2B Series A Rounds in One Day, Entaar ¥1.4B (Global Brain) and MNTSQ ¥1.12B (ALL STAR SAAS FUND), Both Topped Up With Bank Loans",
-      "dek": "Japan's vertical-AI rounds are real but small, and they lean on bank debt in a way US Series A rounds rarely do.",
+      "cat": "hardware",
+      "source": "Nikkei Asia",
+      "time": "Dec 3",
+      "headline": "AirTrunk Commits About $20B More to Japan Data Centers Beyond Tokyo and Osaka, as Smaller Players Chase Grid Capacity in Ehime, Shizuoka and 300 Regional 2MW Sites",
+      "dek": "In Japan's AI buildout, the scarce asset is secured grid capacity outside Tokyo, and money from Blackstone-backed operators down to microcaps is now chasing it.",
       "analysis": {
-        "happening": "Entaar (AI-assisted IT procurement, about 1,500 client companies) raised about ¥1.4B (~$9M) in equity and loans, led by Global Brain with RICOH Innovation Fund and Genesia. MNTSQ (contract management, 2,000+ customers) raised ¥1.12B led by ALL STAR SAAS FUND, with MUFG Innovation Partners and loans from Shoko Chukin and JFC.",
-        "now": "US vertical-AI Series A rounds commonly reach $20-50M in pure equity; Japan's are $7-9M, filled out with policy-bank and megabank debt. Capital is cheaper, but rounds are shallower, leaving less room for aggressive hiring or going global. Corporate VCs such as Ricoh and MUFG invest in companies they may also buy from.",
-        "future": "Vertical AI that sells into Japanese procurement and legal/compliance work is fundable here. Watch MNTSQ's spring 2027 launch for governance of AI agents, and whether either company raises a larger Series B from foreign VCs."
+        "happening": "AirTrunk's CEO says it is 'tripling down' with about $20B for new Japan builds. Nasdaq microcap Nocera signed an exclusive deal with Getworks for 142MW of container data centers in Ehime and Shizuoka. Digital Dynamic says it runs 10,453 inference GPUs and plans 300 regional sites of 2MW each.",
+        "now": "US campuses are now planned at gigawatt scale. Japan's are smaller and limited by the grid, so regional sites with secured grid capacity carry a premium. Caveats: Nocera has about $1M in cash and no set investment amount, and Digital Dynamic's numbers are self-reported.",
+        "future": "Modular containers on regional sites with secured power look like Japan's scalable route. Brokerage, financing and operations tooling around them are open niches. Watch which regions AirTrunk names and whether 2MW edge sites actually fill with inference demand."
       },
       "sources": [
         {
-          "name": "PR TIMES",
-          "title": "テクノロジー流通のEntaar、シリーズAで約14億円を調達。同時に「ディストリビューションプラットフォーム構想」を発表",
-          "url": "https://prtimes.jp/main/html/rd/p/000000034.000143654.html"
+          "name": "Nikkei Asia",
+          "title": "Australia's AirTrunk looks beyond Tokyo and Osaka in $20bn Japan expansion",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/australia-s-airtrunk-looks-beyond-tokyo-and-osaka-in-20bn-japan-expansion"
+        },
+        {
+          "name": "StockTitan",
+          "title": "Nocera signs Japan data center deal for 142 MW capacity",
+          "url": "https://www.stocktitan.net/news/NCRA/nocera-moves-into-japan-s-ai-data-center-market-with-142-mw-of-power-kjexrctyybvu.html"
         },
         {
           "name": "PR TIMES",
-          "title": "MNTSQ、11.2億円の資金調達を実施 エンタープライズのガバナンス・リスク・コンプライアンス領域へ拡大",
-          "url": "https://prtimes.jp/main/html/rd/p/000000123.000050130.html"
-        },
-        {
-          "name": "Nikkei",
-          "title": "法務支援のモンテスキュー、企業統治向け機能を追加 11.2億円調達",
-          "url": "https://www.nikkei.com/article/DGXZQOUC024PI0S6A201C2000000/"
-        },
-        {
-          "name": "Kepple Startup News",
-          "title": "情シスのIT商材の選定・調達をAIで支援──Entaar、約14億円調達で新たなプラットフォーム構築へ",
-          "url": "https://kepple.co.jp/articles/h0e5py5fjld"
+          "title": "デジタルダイナミックが管理および運用するAI推論向けGPUが国内最大級（※）の累計１万枚に到達 ※当社調べ",
+          "url": "https://prtimes.jp/main/html/rd/p/000000029.000160865.html"
         }
       ],
       "tags": [
-        "Series A",
-        "Vertical AI",
-        "Global Brain",
-        "Venture debt"
+        "Data centers",
+        "AirTrunk",
+        "Power",
+        "Getworks",
+        "Inference"
       ]
     },
     {
       "id": "j4",
       "region": "japan",
-      "cat": "hardware",
-      "source": "Fortune",
-      "time": "Dec 2",
-      "headline": "Japan's AI Trade Is in Parts, Not Models: Furukawa Electric +12%, Advantest and Kioxia Up as the Nikkei Tops 61,600 Intraday",
-      "dek": "Japan is earning AI money as a supplier of optics, test equipment and memory, while it still has no frontier lab.",
+      "cat": "funding",
+      "source": "PR TIMES",
+      "time": "Dec 3",
+      "headline": "Kasanare Closes the First Tranche of a Series A From Global Brain and KDDI for an Ontology Layer That Makes Company Manuals Usable by Copilot and Gemini",
+      "dek": "A Tokyo startup is building Japan's version of the enterprise semantic layer, after its agent went live in KDDI's au and UQ mobile stores nationwide.",
       "analysis": {
-        "happening": "On Dec 2 the Nikkei rose as much as about 2% intraday, its fifth straight gain, before closing about 0.5% higher. Furukawa Electric (optical fiber) rose 12%, Fujikura 6.8%, and Tokyo Electron and Kioxia 6.7%. Fortune reports TDK's first-half revenue up 32% and September semiconductor exports up 49.3%.",
-        "now": "Japan's AI position is on the supplier side. It makes about 10% of the world's chips, against roughly half in the late 1980s. Fortune names weak software, thin startup funding and conservative corporate culture as limits, so this revenue depends on US data-center spending continuing.",
-        "future": "Furukawa, Fujikura, Advantest and Kioxia are the most direct listed plays on US data-center buildout; watch hyperscaler capex guidance and Broadcom's Dec 9 results. Builder gap: software on top of Japan's hardware strengths, such as fab and test analytics."
+        "happening": "Kasanare (Shibuya, founded 2022, CEO Kyoichi Yasuda) raised from Global Brain's 7/8 fund and KDDI Open Innovation Fund V. The amount was not disclosed. Its 'semantic data management' turns manuals and decision rules into ontologies that third-party AI tools can query. An agent it co-built runs in au and UQ mobile stores nationwide.",
+        "now": "In the US this layer is crowded: Palantir's ontology, Glean, and AWS Context, which just went GA for free. In Japan it is less contested, because much know-how is unwritten and manuals are keigo-heavy. Caveats: no round size, and this is only a first close.",
+        "future": "The investor is also the anchor customer, a common pattern in Japan. Watch the final round size and whether Kasanare moves into finance. The opening is a model-agnostic context layer for Japanese enterprises, which AWS's US-first launch doesn't yet cover."
       },
       "sources": [
         {
-          "name": "Fortune",
-          "title": "How the nuts and bolts of the AI boom helped put corporate Japan back on top",
-          "url": "https://fortune.com/2026/12/02/ai-japan-hardware-tdk-olympus/"
+          "name": "PR TIMES",
+          "title": "グローバルブレインとKDDIを引受先にシリーズAラウンドのファーストクローズにて資金調達を実施",
+          "url": "https://prtimes.jp/main/html/rd/p/000000117.000114769.html"
         },
         {
-          "name": "Trading Economics",
-          "title": "Japanese Stocks Extend Gains on AI-Driven Optimism",
-          "url": "https://tradingeconomics.com/japan/stock-market/news/606092"
+          "name": "Japan Startup Observer",
+          "title": "Tokyo Enterprise AI Startup Kasanare Closes First Tranche of Series A Backed by Global Brain and KDDI",
+          "url": "https://japanstartupobserver.substack.com/p/tokyo-enterprise-ai-startup-kasanare"
         },
         {
-          "name": "Zaikei",
-          "title": "日経平均は327円高でスタート、アドバンテストや古河電工などが上昇",
-          "url": "https://www.zaikei.co.jp/article/20261202/880082.html"
+          "name": "InfoQ",
+          "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+          "url": "https://www.infoq.com/news/2026/12/aws-context-ga/"
         }
       ],
       "tags": [
-        "Public markets",
-        "Furukawa Electric",
-        "Kioxia",
-        "Supply chain"
+        "Kasanare",
+        "Global Brain",
+        "KDDI",
+        "Enterprise AI",
+        "Series A"
       ]
     }
   ]
