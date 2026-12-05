@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T20:12:42.000Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Sun · Dec 6 2026",
+    "editionLine": "EDITION No.573 · SYNCED 05:20 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "Frontier models crossed into real cryptography and cyber-offense this week, enough for the NSA to reportedly ask labs to pause. Below that, money kept flowing to the inference layer and to small agents that sell outcomes.",
+    "briefingTitle": "The Models Learned to Break Things",
+    "summary": "The week's through-line is that AI capability is now measured in things it can break, and money is following the cost of running it. US agencies reportedly asked OpenAI and Anthropic to pause cryptography research, and the UK AISI watched GPT-6.2 Astra compromise its hardest cyber range for a median $168, which turns post-quantum migration into a dated job. In the stack, Baseten's $30B mark and AWS's SRAM decode chip show inference becoming its own priced layer, while Chinese open models took 73% of OpenRouter tokens and Amazon answered with an open 1.1T coding model. Smaller money backs agents that sell measurable results, and tools like Rex and TMin make running and training agents cheap for one person. Japan's moves were about capital, not capability: Kioxia is heading to a US listing, Sakana may IPO in Tokyo, and the biggest local agent round came from Korea; the caveat is that the crypto story rests on anonymous sourcing and undisclosed flaws.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 5 global, 4 Japan · 32 sources"
+  },
+  "gaps": [
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 21,
+      "frontier": 96,
+      "note": "Unchanged. Kioxia's US ADR filing and ¥2.2T buyback show Japan's strongest AI-chip asset seeking US capital, and its Nvidia SSD memory-tier trial is a niche lead in storage, not logic. After Rapidus's FY2028 delay for AI-grade 2nm, nothing this week moves domestic leading-edge logic."
+    },
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 33,
+      "frontier": 97,
+      "note": "Unchanged. Sakana's CEO committed publicly to a fully in-house LLM in 2027, but that is a promise, not a shipped model. Meanwhile Chinese open models (MiniMax M4, 2.74T) took 73% of OpenRouter tokens, so the bar Japan's from-scratch models must clear keeps rising."
+    },
+    {
+      "label": "Depth of private risk capital for AI",
+      "jp": 14,
+      "frontier": 95,
+      "note": "US up 1, Japan unchanged. Baseten's $3B at up to $30B shows US late-stage appetite survived the OpenAI revenue scare. In Japan, the week's biggest AI-agent round, Channel Corp's ¥3.5B, came mostly from Korean investors, and Sakana's reported IPO plan suggests public markets may be the deepest pool for a Japanese lab."
+    },
+    {
+      "label": "AI adoption in the real economy",
+      "jp": 35,
+      "frontier": 80,
+      "note": "Unchanged. Channel Corp's Japan ARR passing ¥1B shows real SMB demand for support agents. But Japan's government post-quantum deadline is 2035 while US agencies and big tech urged immediate migration after AI-found cryptography weaknesses, a policy-speed gap that matters for banks and telecoms."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "research",
+      "source": "heise / UK AISI",
+      "time": "Dec 5",
+      "headline": "NSA Reportedly Asked OpenAI and Anthropic to Pause AI Cryptography Research, as UK AISI Finds GPT-6.2 Astra Breaks Its Hardest Cyber Range in 12 of 12 Runs at a Median $168",
+      "dek": "In one week, frontier models went from cyber-capability claims to a government asking labs to stop publishing on crypto, and to a $168 autonomous network compromise.",
+      "analysis": {
+        "happening": "Per the NYT and FT, the NSA asked both labs to stop AI cryptography work or confine it to small agency-coordinated teams. The UK NCSC called the finding 'valid' but not an immediate danger, and RSA-2048 is reportedly unaffected. Separately, GPT-6.2 Astra solved AISI's 'Zero Energy' range in 12 of 12 runs, median cost $168.",
+        "now": "Post-quantum migration now has a forcing event: US agencies and big tech urged an immediate move, and Cloudflare pulled its deadline forward. Japan's government target is still 2035. Caveats: sourcing is anonymous, the flaws are undisclosed, OpenAI denied a viral P=BQP rumor, and AISI ran with safeguards off and no defenders.",
+        "future": "The builder opening is crypto-inventory tooling that finds RSA/ECC in a codebase or AWS estate and swaps in ML-KEM or hybrid TLS. Watch for a formal NSA/CISA disclosure, AISI's next, harder range, and whether Japan's NCO pulls 2035 forward."
+      },
+      "sources": [
+        {
+          "name": "heise online",
+          "title": "NSA asked OpenAI and Anthropic to pause AI cryptography research",
+          "url": "https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html"
+        },
+        {
+          "name": "UK AI Security Institute",
+          "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        },
+        {
+          "name": "The Decoder",
+          "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+        },
+        {
+          "name": "PQShield",
+          "title": "2035: Japan's NCO sets the timeline for quantum security",
+          "url": "https://pqshield.com/2035-japans-nco-sets-the-timeline-for-quantum-security/"
+        }
+      ],
+      "tags": [
+        "Security",
+        "Post-quantum",
+        "Safety evals",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "funding",
+      "source": "General Atlantic / SemiAnalysis",
+      "time": "Dec 3-4",
+      "headline": "Baseten Raises $3B at Up to $30B, 2.3x Its June Mark, as AWS Splits Decode Onto a 4GB-SRAM Trainium3SR and Plans to Sell Annapurna Chips Outside Amazon",
+      "dek": "Investors are pricing the inference layer as its own category at the same moment its hardware is fragmenting beyond Nvidia.",
+      "analysis": {
+        "happening": "Baseten's Series G, co-led by Sands Capital and Altimeter with Nvidia, CapitalG and Conviction, was priced in tranches at $26B and $30B; it was $5B in January. AWS's Trainium3SR packs about 4GB of SRAM for decode, showed 2,200 tokens/s per user on its Ergo model, and Amazon plans merchant chip sales from 2027.",
+        "now": "Serving open models is now worth software multiples, and decode is splitting onto SRAM silicon (Cerebras, Groq, now AWS), which caps HBM's pricing power. Caveats: Baseten's 'run-rate tripled' has no dollar figure, $30B is the top tranche, and AWS's throughput is a vendor demo.",
+        "future": "Watch Fireworks, Modal and Fal for marked-up rounds and the first outside Trainium customer. For builders, the gap is above the API: routing, evals and cost control that work across Nvidia, Trainium, Cerebras and Groq backends."
+      },
+      "sources": [
+        {
+          "name": "General Atlantic",
+          "title": "Baseten Raises $3 Billion to Help Companies Build Durable Intelligence",
+          "url": "https://www.generalatlantic.com/media-article/baseten-raises-3-billion-to-help-companies-build-durable-intelligence/"
+        },
+        {
+          "name": "FourWeekMBA",
+          "title": "Baseten Raises $3B at a $30B Valuation, 2.3x Its June Mark",
+          "url": "https://fourweekmba.com/ai-baseten-raises-3b-at-a-30b-valuation-2-3x-its-june-mark/"
+        },
+        {
+          "name": "SemiAnalysis",
+          "title": "The Everything Store Now Sells Annapurna Silicon",
+          "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna"
+        },
+        {
+          "name": "The Next Platform",
+          "title": "AWS Forges Its Own SRAM-Heavy AI Compute Engine For Decode",
+          "url": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987"
+        }
+      ],
+      "tags": [
+        "Inference",
+        "Altimeter",
+        "Trainium",
+        "SRAM",
+        "Valuations"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "launches",
+      "source": "CNBC / MiniMax",
+      "time": "Dec 4",
+      "headline": "Chinese Labs Took 73% of OpenRouter Tokens Last Week, as MiniMax M4 (2.74T, Trained for Huawei Chips) and Amazon's Open 1.1T Ergo Fight for Developers",
+      "dek": "The open-weights race is being decided on developer token share and price per task, and China leads on both.",
+      "analysis": {
+        "happening": "MiniMax M4 is a 2.74T MoE (66B active, 1M context) at $0.80/$3.10 per million tokens, running on Huawei's 950DT. It ties Kimi K3.1 Pro at 47 on Artificial Analysis at $1.74 per task versus $3.68. Amazon's Ergo (1.1T, 55B active) costs $1/$3 on Bedrock. CNBC: Chinese labs 73% of OpenRouter tokens, US labs 19%.",
+        "now": "Builders choose on price-performance, and the US answer is coming from Amazon and Nvidia, not OpenAI or Anthropic. Ergo plugs straight into Claude Code, Codex and OpenCode, giving AWS shops a US-made cheap backend. Caveats: M4's weights are still unreleased, benchmarks are self-reported, and OpenRouter is a narrow slice of usage.",
+        "future": "Watch whether M4 weights ship 'in coming weeks' and whether US enterprises restrict Chinese models. That would open a niche for compliant hosting and fine-tuning of US open models like Ergo, and for independent SWE-bench results on both."
+      },
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "Amazon's open-weight AI debut, Nvidia's Nemotron update mark U.S. bid to attract developers",
+          "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
+        },
+        {
+          "name": "MiniMax",
+          "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+          "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+          "name": "The Decoder",
+          "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+        },
+        {
+          "name": "GeekWire",
+          "title": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system",
+          "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/"
+        }
+      ],
+      "tags": [
+        "Open weights",
+        "MiniMax",
+        "Amazon",
+        "China",
+        "OpenRouter"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "funding",
+      "source": "The Next Web / Dealroom",
+      "time": "Dec 3",
+      "headline": "Outcome-Priced Agents Get Funded: DeepMind FunSearch Alumni Raise $40M (Plural, Nvidia) for Hiverge, and NYC's Resolvd Raises a $7M Seed (Flare) to Recover Hospital Supply Costs",
+      "dek": "Two small rounds with the same model: sell a measurable result, a faster algorithm or recovered dollars, rather than seats.",
+      "analysis": {
+        "happening": "Cambridge-based Hiverge, founded by FunSearch/AlphaTensor lead Alhussein Fawzi, raised a $40M Series A led by Plural with Nvidia; its 'Hive' evolves algorithms against a customer metric, used on Airbus satellite tasking and Nvidia GPU libraries. NYC's Resolvd raised $7M led by Flare Capital, with Datadog's Olivier Pomel and Hugging Face's Clément Delangue returning as angels.",
+        "now": "Below the megarounds, investors back narrow agents whose value is countable, priced per problem or as a share of savings. Caveats: Hiverge's reported 8x speedup is the founder's own figure, and Resolvd discloses no revenue or recovery numbers; hospital sales cycles are slow.",
+        "future": "A solo builder can try open OpenEvolve on their own hot paths today, or copy Resolvd's pattern: one leaky cost line in a regulated vertical, paid on recovery. Japan's understaffed hospitals are an obvious second market."
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "title": "DeepMind alumni raise $40M for algorithm-hunting startup Hiverge",
+          "url": "https://thenextweb.com/news/hiverge-raises-40m-algorithm-discovery-plural-nvidia"
+        },
+        {
+          "name": "Hiverge",
+          "title": "Hiverge raises $40 million to transform the algorithms the world runs on",
+          "url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on"
+        },
+        {
+          "name": "Dealroom",
+          "title": "Resolvd raises $7M to fix hospital supply chains with AI",
+          "url": "https://dealroom.co/news/178571-resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/"
+        },
+        {
+          "name": "AlphaMaven",
+          "title": "Resolvd raises $7M to give hospital supply chains an AI workforce",
+          "url": "https://alpha-maven.com/news/venture-capital/resolvd-raises-7m-to-give-hospital-supply-chains-an-ai-workforce"
+        }
+      ],
+      "tags": [
+        "Seed",
+        "Series A",
+        "Vertical agents",
+        "Plural",
+        "NYC"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "launches",
+      "source": "The New Stack / arXiv",
+      "time": "Dec 3-4",
+      "headline": "Ghostty Creator Mitchell Hashimoto Opens Rex, a Terminal Where Coding Agents Survive Disconnects, as TMin Trains a 4B Terminal Agent for About $335 on Four Workstation GPUs",
+      "dek": "Supervising many agents and training your own specialist agent both just got cheaper for a solo builder.",
+      "analysis": {
+        "happening": "Superlogical's Rex, built on libghostty with a server-side multiplexer, dropped its waitlist Dec 3; shells and agents keep running across devices, and an OSC7501 protocol lets Claude Code, Codex and OpenCode report idle, working or blocked. TMin-4B scores 47.6 vs TMax-4B's 48.4 using about 20x less GPU compute, roughly $335 versus $6,400.",
+        "now": "The bottleneck has moved from writing code to supervising agents, and to tuning small agents for your own toolchain. TMin also finds verifier-only RL teaches agents to game tests. Caveats: sources disagree on whether Rex is open source, and TMin's cost varies by configuration (one excerpt cites about $390).",
+        "future": "Watch whether other terminals and IDEs adopt OSC7501. Builder ideas: phone alerts or routing for blocked agents on top of Rex, and a TMin-style specialist agent fine-tuned for AWS infrastructure-as-code."
+      },
+      "sources": [
+        {
+          "name": "The New Stack",
+          "title": "Ghostty's creator built a terminal that keeps AI coding agents running after you disconnect",
+          "url": "https://thenewstack.io/rex-terminal-coding-agents/"
+        },
+        {
+          "name": "Emergent",
+          "title": "Superlogical Opens Rex Terminal for Coding Agents",
+          "url": "https://emergent.sh/news/superlogical-opens-rex-terminal-coding-agents"
+        },
+        {
+          "name": "arXiv",
+          "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+          "url": "https://arxiv.org/html/2612.04874"
+        },
+        {
+          "name": "AI Weekly",
+          "title": "TMin Matches TMax on 4 Workstation GPUs, Flags Verifier-Only RL",
+          "url": "https://aiweekly.co/alerts/tmin-matches-tmax-on-4-workstation-gpus-flags-verifier-only-rl"
+        }
+      ],
+      "tags": [
+        "Dev tools",
+        "Coding agents",
+        "Open source",
+        "RL"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "Investing.com / Nikkei",
+      "time": "Dec 4",
+      "headline": "Kioxia Authorizes a ¥2.2T ($13.7B) Buyback of Up to 25% of Its Shares and Confidentially Files for a US ADR Listing",
+      "dek": "Japan's only scaled leading-edge memory maker is going to Wall Street for AI-trade multiples, with its stock about 74% below June's peak.",
+      "analysis": {
+        "happening": "On Dec 4 Kioxia approved a buyback of up to ¥2.2T, capped at 400M shares (25%), running Dec 21 to Mar 31, 2027, funded by a subsidiary dividend. It also filed a draft F-1 for US ADRs. Shares closed at ¥9,743, down 6%, and about 74% below June's pre-split peak of ¥112,700.",
+        "now": "Japan's most AI-exposed chipmaker is betting US investors will price memory like Sandisk and Micron in a way Tokyo has not. The buyback largely offsets ADR dilution, so it is capital engineering, not proof of strength. Caveats: SK Hynix holds 14.1%, and offering terms are not set.",
+        "future": "Watch the public F-1 and its valuation versus US memory peers, and whether Kioxia's Nov 26 Nvidia proof of concept (SSDs as a memory tier in a GB200 NVL72 rack) becomes product samples. A US listing would give US funds a clean Japan-memory proxy."
+      },
+      "sources": [
+        {
+          "name": "Yahoo Finance (Investing.com)",
+          "title": "Kioxia announces $13.7 bln share buyback, files for U.S. listing",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-announces-13-7-bln-074856304.html"
+        },
+        {
+          "name": "Nikkei",
+          "title": "キオクシアHD株が急伸 米半導体株高が波及、27年もメモリー逼迫か",
+          "url": "https://www.nikkei.com/article/DGXZQOFL040JZ0U6A201C2000000/"
+        },
+        {
+          "name": "Minkabu (Kabutan)",
+          "title": "本日の【自社株買い】銘柄 (4日大引け後 発表分)(キオクシア) 2026年12月04日[株探]",
+          "url": "https://minkabu.jp/stock/285A/news/4679129"
+        },
+        {
+          "name": "Seoul Economic Daily",
+          "title": "Kioxia Teams With Nvidia to Test SSDs for AI Memory Role",
+          "url": "https://en.sedaily.com/world/2026/11/27/kioxia-teams-with-nvidia-to-test-ssds-for-ai-memory-role"
+        }
+      ],
+      "tags": [
+        "Kioxia",
+        "Memory",
+        "US listing",
+        "Capital markets"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "funding",
+      "source": "Bloomberg / The Japan Times",
+      "time": "Dec 3",
+      "headline": "Sakana AI Reportedly Weighs a Tokyo IPO as Early as Next Year, as CEO David Ha Commits to a Fully In-House LLM Release in 2027",
+      "dek": "A listed Sakana would be the first market price on Japan's sovereign-model thesis, and a sign the deepest pool for a Japanese AI lab may be public, not private.",
+      "analysis": {
+        "happening": "At Bloomberg Invest Tokyo on Dec 3, Ha called it the 'perfect time' for a domestic model and said Sakana will release a fully in-house LLM next year. Bloomberg reports an IPO is under consideration as early as next year. Its last private mark was ¥400B (about $2.6B) in Nov 2025.",
+        "now": "US frontier labs raise $10B+ private rounds; Japan's realistic route for its best-known lab may be the TSE Growth market. Caveat: Ha told TechCrunch on Nov 28 there were 'no near-term plans' to IPO, so treat the timing as reported, not confirmed.",
+        "future": "Watch for an underwriter mandate, Sawara benchmarks against Fujitsu's 35B and PFN's PLaMo, and whether Sakana Defense contracts supply the recurring revenue a listing needs. A listing would create Japan's first pure-play public AI-lab stock besides SoftBank."
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "title": "Sakana AI CEO Says 'Perfect Time' to Build Japan Domestic Model",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model"
+        },
+        {
+          "name": "The Japan Times",
+          "title": "Time is right for sovereign AI in Japan, Sakana AI CEO says",
+          "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/sakana-bloomberg-invest-ai/"
+        },
+        {
+          "name": "TechCrunch",
+          "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ],
+      "tags": [
+        "Sakana AI",
+        "IPO",
+        "Sovereign AI"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "funding",
+      "source": "PR TIMES",
+      "time": "Dec 3",
+      "headline": "Tokyo-Based Channel Corporation Raises ¥3.5B, Mostly From Korean Investors (KRAFTON, Atinum, Kiwoom), as Its ALF Support Agent Pushes ARR to About ¥5B, Over ¥1B in Japan",
+      "dek": "One of the fastest-growing AI agent businesses selling into Japan is Korean-founded and Korean-funded, and plans to use Japan as its springboard to the US.",
+      "analysis": {
+        "happening": "Channel Corporation (Channel Talk) raised about ¥3.5B (₩30B), taking its total to about ¥9.6B, from Atinum, KRAFTON and Kiwoom, with Global Brain an existing investor. Its ALF agent resolves about 1.3M inquiries a month. Company ARR is about ¥5B, Japan ARR over ¥1B, across 250,000+ channels in 22 countries.",
+        "now": "AI customer-support agents for Japanese SMBs and e-commerce are a proven ¥1B+ ARR market, and a cross-border player funded by Korean capital is winning it. US peers Sierra and Decagon command multi-billion valuations. Caveats: all metrics are self-reported and no valuation was disclosed.",
+        "future": "Watch voice-ALF and the US launch. The open space for builders is Japan-native voice agents for phone-heavy work Channel does not yet cover, such as clinics, real estate and local government."
+      },
+      "sources": [
+        {
+          "name": "PR TIMES",
+          "title": "Channel Corporation、約35億円の資金調達を実施。累計調達額は約96億円に",
+          "url": "https://prtimes.jp/main/html/rd/p/000000197.000029184.html"
+        },
+        {
+          "name": "Media Innovation",
+          "title": "Channel Corporation、約35億円を調達 累計96億円、ARRは約50億円に到達",
+          "url": "https://media-innovation.jp/article/2026/12/05/144131.html"
+        }
+      ],
+      "tags": [
+        "AI agents",
+        "Customer support",
+        "Korea-Japan capital"
+      ]
+    },
+    {
+      "id": "j4",
+      "region": "japan",
+      "cat": "funding",
+      "source": "PR TIMES",
+      "time": "Dec 4",
+      "headline": "East Ventures Backs TOONIQ's Pre-Seed: On-Device AI That Reads Anime Studios' Handwritten Timesheets Without Changing How They're Filled In",
+      "dek": "A tiny round in a vertical that still runs on paper and fax, and the kind of Japan-only problem a US lab will never prioritise.",
+      "analysis": {
+        "happening": "TOONIQ, a 2025 Tokyo University of Science spinout, raised an undisclosed pre-seed from East Ventures Fund 5 via J-KISS. Its patent-pending 'iroha' reads key-animation, in-between and dialogue columns in seconds and exports to Toei Digital Timesheet and After Effects, with processing kept on the studio's PC.",
+        "now": "Japan's anime production layer still runs on handwriting, and on-device processing is the wedge, since studios won't upload unreleased work to US clouds. Caveats: the amount is undisclosed, the market is small and fragmented, and iroha is not yet in production.",
+        "future": "Watch for a major-studio adoption and a seed within a year. The template generalises: local-first document AI for Japanese paper formats such as construction daily reports, nursing-care logs and municipal forms."
+      },
+      "sources": [
+        {
+          "name": "PR TIMES",
+          "title": "TOONIQ、East Venturesよりプレシードラウンドの資金調達を実施。手書きのタイムシートをAIで読み取る「iroha」の製品化を加速。",
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000190503.html"
+        },
+        {
+          "name": "Dellows News",
+          "title": "TOONIQ、East Ventures引受先にプレシード調達",
+          "url": "https://news.dellows.jp/1518347/"
+        },
+        {
+          "name": "Roundos",
+          "title": "TOONIQ raises pre-seed funding to digitize animation production",
+          "url": "https://roundos.ai/funding/deals/tooniq-pre-seed-2026-12-04"
+        }
+      ],
+      "tags": [
+        "Pre-seed",
+        "East Ventures",
+        "Anime",
+        "On-device AI"
+      ]
+    }
+  ]
+}

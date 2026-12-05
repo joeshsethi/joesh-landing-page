@@ -1,30 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:09:40.713Z",
-  "dateLabel": "Sat · Dec 5 2026",
+  "generatedAt": "2026-12-05T20:12:50.000Z",
+  "dateLabel": "Sun · Dec 6 2026",
   "items": [
     {
       "id": "s1",
       "sport": "golf",
       "status": "live",
-      "event": "Hero World Challenge, Round 2 into the weekend (Albany, Bahamas)",
-      "line": "Tight at the top in R2: Schauffele took the solo lead at -8 mid-round, with Scheffler and overnight leader Fitzpatrick at -7 and Matsuyama at -6. Tiger Woods added a 75 to his opening 77 on his return. Round 3 TV coverage starts Saturday at noon ET.",
-      "whenJst": "Sun Dec 6 · 02:00 JST",
+      "event": "Hero World Challenge, Albany, Bahamas (Round 3, final round Sunday)",
+      "line": "Cameron Young and Scottie Scheffler were tied at -13 midway through Saturday's third round (2:39pm ET update), with Burns and Schauffele at -11 and Spaun and Fitzpatrick at -10. There is no cut, and Sunday's final round looks wide open. Justin Thomas withdrew with a back injury.",
+      "whenJst": "Mon Dec 7 · final round overnight JST (tee times TBC)",
       "sources": [
         {
+          "name": "ESPN",
+          "title": "2026 Hero World Challenge Leaderboard",
+          "url": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850982"
+        },
+        {
           "name": "CBS Sports",
-          "title": "2026 Hero World Challenge leaderboard: Live updates as Tiger Woods continues return - CBS Sports",
-          "url": "https://www.cbssports.com/golf/news/hero-world-challenge-leaderboard-2026-live-updates-tiger-woods-round-2/live/"
-        },
-        {
-          "name": "PGA Tour",
-          "title": "Matt Fitzpatrick on track for fourth title of 2026 with first-round lead in The Bahamas - PGA Tour",
-          "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/03/round-1-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
-        },
-        {
-          "name": "Golf Digest",
-          "title": "hero world challenge 2026 tee times tv coverage viewers guide tiger woods albany",
-          "url": "https://golfdigest.com/story/hero-world-challenge-2026-tee-times-tv-coverage-viewers-guide-tiger-woods-albany"
+          "title": "2026 Hero World Challenge leaderboard: Live updates from Round 3 as Tiger Woods looks to get on track",
+          "url": "https://www.cbssports.com/golf/news/hero-world-challenge-leaderboard-2026-live-updates-tiger-woods-round-3/live/"
         }
       ]
     },
@@ -32,35 +27,10 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "Premier League: Chelsea v Liverpool, then Brentford v Man City",
-      "line": "Arsenal lead 2nd-place Man City by four points and 3rd-place Liverpool by five. Liverpool go to Stamford Bridge in the early game. In the late game City visit Brentford, where a win would cut Arsenal's lead to one point before the north London derby.",
-      "whenJst": "Sat Dec 5 · 21:30 JST / Sun Dec 6 · 05:00 JST",
-      "sources": [
-        {
-          "name": "World in Sport",
-          "title": "Arsenal and Tottenham Clash Headlines Premier League Weekend Action",
-          "url": "https://worldinsport.com/premier-league-weekend-preview-5-6-december-2026/"
-        },
-        {
-          "name": "Yahoo Sports",
-          "title": "Premier League predictions this weekend: Chelsea v Liverpool and the North London Derby - Yahoo Sports",
-          "url": "https://sports.yahoo.com/betting/articles/premier-league-predictions-weekend-chelsea-133600409.html"
-        }
-      ]
-    },
-    {
-      "id": "s3",
-      "sport": "soccer",
-      "status": "upcoming",
-      "event": "Premier League: Tottenham v Arsenal (north London derby)",
-      "line": "League leaders Arsenal visit De Zerbi's Spurs, who have conceded only two goals in six games but have not beaten Arsenal since May 2022. Arsenal have won the last five derbies. Newcastle v Sunderland (Tyne-Wear derby) kicks off earlier the same day at 23:00 JST.",
+      "event": "Premier League: Tottenham vs Arsenal (north London derby)",
+      "line": "Champions and league leaders Arsenal visit eighth-placed Spurs, going for a sixth straight win over their rivals. Roberto De Zerbi's side haven't beaten Arsenal since May 2022. It would be the 200th north London derby across all major competitions.",
       "whenJst": "Mon Dec 7 · 01:30 JST",
       "sources": [
-        {
-          "name": "ESPN",
-          "title": "Tottenham vs. Arsenal: TV channel, how to watch in UK, kick-off time, live stream, team news, referee, predicted line-ups",
-          "url": "https://www.espn.com/soccer/story/_/id/50682896/tottenham-vs-arsenal-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups"
-        },
         {
           "name": "Sky Sports",
           "title": "Tottenham vs Arsenal: Roberto De Zerbi aiming to earn Spurs' first win over north London rivals in four years",
@@ -69,22 +39,37 @@
       ]
     },
     {
+      "id": "s3",
+      "sport": "soccer",
+      "status": "upcoming",
+      "event": "Champions League MD6: Barcelona vs Manchester City",
+      "line": "The headline tie of Tuesday's Matchday 6 at Camp Nou. On the same night, Aston Villa host PSG and Manchester United host Leipzig as the league phase nears its end.",
+      "whenJst": "Wed Dec 9 · 05:00 JST",
+      "sources": [
+        {
+          "name": "FC Barcelona",
+          "title": "FC Barcelona - Manchester City | UEFA Champions League Matchday 6 - FC Barcelona",
+          "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027"
+        },
+        {
+          "name": "Sports Illustrated",
+          "title": "2026–27 Champions League: Dates, Kickoff Times for All League Phase Fixtures",
+          "url": "https://www.si.com/soccer/2026-27-champions-league-dates-kickoff-times-all-league-phase-fixtures"
+        }
+      ]
+    },
+    {
       "id": "s4",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "Champions League Matchday 6: Barcelona v Man City; Arsenal v Real Madrid",
-      "line": "Matchday 6 decides a lot in the race for the top eight, which skip the playoff round. Barcelona host Man City on Tuesday night in Europe. Arsenal, who have the competition's best defence, host table-topping Real Madrid on Wednesday.",
-      "whenJst": "Wed Dec 9 · 05:00 JST / Thu Dec 10 · 05:00 JST",
+      "event": "Champions League MD6: Arsenal vs Real Madrid",
+      "line": "Arsenal host Real Madrid three days after the north London derby, the pick of Wednesday's Matchday 6. Also that night: Dortmund vs Inter, Liverpool vs Porto and PSV vs Atlético Madrid.",
+      "whenJst": "Thu Dec 10 · 05:00 JST",
       "sources": [
         {
-          "name": "Paramount+",
-          "title": "UEFA Champions League Matchday 6: Schedule, Times & How to Watch- Sneak Peak",
-          "url": "https://www.paramountplus.com/sneak-peak/uefa-champions-league-matchday-6-2026-schedule/"
-        },
-        {
-          "name": "UEFA",
-          "title": "2026/27 Champions League: All the league phase fixtures and results",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
+          "name": "Sports Illustrated",
+          "title": "2026–27 Champions League: Dates, Kickoff Times for All League Phase Fixtures",
+          "url": "https://www.si.com/soccer/2026-27-champions-league-dates-kickoff-times-all-league-phase-fixtures"
         }
       ]
     }
