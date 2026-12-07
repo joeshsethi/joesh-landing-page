@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T20:09:36.217Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Tue · Dec 8 2026",
+    "editionLine": "EDITION No.575 · SYNCED 05:09 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "Frontier AI is now setting deadlines for everyone else: the web's cryptography, the price of compute debt, the software that makes non-Nvidia chips usable. In Japan, AI is spreading fast, but the models underneath are American and the state carries the chip risk.",
+    "briefingTitle": "The Frontier Starts Setting Deadlines",
+    "summary": "The through-line is that frontier capability has started imposing costs and schedules on the rest of the economy. OpenAI and Anthropic's cryptography findings now come with a fixed date for browsers to distrust P-256 certificate keys, and GPU financing has a visible price curve, from about 8% for SpaceX to upper teens for weaker borrowers. Money is chasing automated research and chip-tuning agents even though Meta's own benchmark shows agents reach expert results in only 2 of 58 trials. In Japan, LINE and NEC put agents in front of millions of people on US models, Tokyo is preparing to guarantee all of Rapidus's 2027 funding, and the IPO market is marking tech companies far below their private prices. The caveat is that many headline numbers here are self-reported or still under review.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 5 global, 4 Japan · 31 sources"
+  },
+  "gaps": [
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 20,
+      "frontier": 97,
+      "note": "Japan down 1. METI is weighing a ¥550B guarantee covering all of Rapidus's FY2027 funding because banks won't lend unbacked after its AI-chip delay. Leading-edge logic in Japan is state-carried. In the US, Intel says it has started volume production of very large EMIB-T packages, giving buyers a second packaging source after TSMC's CoWoS."
+    },
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 32,
+      "frontier": 97,
+      "note": "Japan down 1. LINE's new group-chat agent, Japan's biggest consumer AI rollout, runs on Gemini or the OpenAI API, and NEC's flagship modernization service is built on Claude Code. Domestic models are missing from both. Anthropic's published loss curve hints at stronger unreleased models, but that is not confirmed."
+    },
+    {
+      "label": "Depth of private risk capital for AI",
+      "jp": 14,
+      "frontier": 97,
+      "note": "Japan down 1, US up 1. SmartNews priced its IPO about 80% below its 2021 valuation and TOKIUM listed at roughly half its private mark, which caps what Japanese VCs can pay. In the US, Discovery Loop raised a $1.2B seed and Khosla filed for $6.2B across three new funds."
+    },
+    {
+      "label": "AI adoption in the real economy",
+      "jp": 37,
+      "frontier": 80,
+      "note": "Japan up 2. LINE put an agent into everyday group chats, and NEC reports about 70% less coding and test work in a Claude Code pilot at Japan Research Institute (a vendor figure, for those phases only). Adoption is real, but it runs through platforms and system integrators using US models."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "research",
+      "source": "SecurityWeek",
+      "time": "Dec 5-7",
+      "headline": "OpenAI and Anthropic Confirm Their Unreleased Models Found Flaws in Internet Cryptography, and Chrome and Edge Now Plan to Distrust P-256 CA Keys by March 2027",
+      "dek": "Last week's NSA-pause story now has dates: frontier-model results are forcing a fixed migration deadline on the web's certificate system.",
+      "analysis": {
+        "happening": "In a Dec 5 joint statement, the two labs said researchers separately found weaknesses 'in the underlying mathematics' of some internet cryptography. They name no algorithm and say NIST's post-quantum standards are unaffected. Chrome and Edge plan to warn on P-256 CA chains by March 2027. Eight CA operators are affected.",
+        "now": "This is the first time frontier-model capability has set a migration date for the whole web. Caveat: the labs call it 'not an immediate threat', and the only link between P-256 specifically and the AI findings is Bruce Schneier's unnamed source. Most affected certificates expire before the deadline anyway.",
+        "future": "Watch Mozilla's decision and the Dec 17 Commerce testimony. Crypto-inventory and post-quantum migration tooling (certificate discovery, hybrid TLS, HSM upgrades) now has a hard deadline and a likely Q1 budget. Japanese banks and government systems, often slow on certificate hygiene, are a clear market."
+      },
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+          "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
+        },
+        {
+          "name": "Anthropic",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "name": "TechCrunch",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "tags": [
+        "Security",
+        "Post-quantum",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "hardware",
+      "source": "SEC 8-K / FinancialMarkets.com",
+      "time": "Dec 7",
+      "headline": "Compute Debt Gets a Price Curve: SpaceX Locks In Up to $51.3B of Apollo-Financed GPU Leases at About 8.3%, While OpenAI's Broadcom-Chip Site Reportedly Faces Upper-Teens Rates",
+      "dek": "What it costs to borrow for GPUs now depends heavily on who is borrowing, and Broadcom reports on Dec 9 in the middle of it.",
+      "analysis": {
+        "happening": "SpaceX's 8-K shows a Dec 1 lease: an Apollo-managed entity buys up to ~$51.3B of GPU pods, SpaceX pays 15% upfront, and ~$43.6B is financed over ~5 years at a reported ~8.28%. Separately, OpenAI is reportedly in talks to put ~300MW of Broadcom-built Jalapeño chips at SoftBank-backed SB Energy, where lenders discussed upper-teens rates.",
+        "now": "GPU leasing is becoming a priced asset class. The roughly 10-point spread between strong and weak borrowers is the real story about who can afford the buildout. Caveats: SpaceX hasn't disclosed the chips or sites, and the Jalapeño deal is only at the talks stage.",
+        "future": "Watch Broadcom's Dec 9 results against a $21.7B AI guide, and whether it ends up backstopping customer financing, which would be a vendor-financing red flag. SoftBank's SB Energy is the Japan exposure. Tools for GPU residual value and utilization data are a gap."
+      },
+      "sources": [
+        {
+          "name": "FinancialMarkets.com",
+          "title": "SpaceX Signed Up to $51.3 Billion of GPU Leases. The Financing Runs at About 8.3% a Year",
+          "url": "https://www.financialmarkets.com/article/spacex-signed-up-to-51-3-billion-of-gpu-leases-the-financing-runs-at-about-8-3-a"
+        },
+        {
+          "name": "SEC EDGAR",
+          "title": "SPACE EXPLORATION TECHNOLOGIES CORP - Form 8-K - FY2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026077444/spcx-20261201.htm"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "OpenAI Reportedly in Talks to Deploy 300 MW of Custom AI Chips at SB Energy’s Texas Data Centre",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-talks-deploy-300-111420902.html"
+        },
+        {
+          "name": "The Motley Fool",
+          "title": "What to Watch When Broadcom Reports on Dec. 9",
+          "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+        }
+      ],
+      "tags": [
+        "GPU financing",
+        "SpaceX",
+        "Apollo",
+        "Broadcom",
+        "SoftBank"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "funding",
+      "source": "TechCrunch",
+      "time": "Dec 1-6",
+      "headline": "Radical and Khosla Put $1.2B Into Jeff Dean's 43-Person Discovery Loop and NYC's Quadrillion Raises $18.5M for 'Autoresearch', as Meta's Benchmark Shows Agents Reach Expert Results in 2 of 58 Trials",
+      "dek": "Investors are funding agents that do research, from mega-seed to seed, in the same week the best public test shows how far they still fall short.",
+      "analysis": {
+        "happening": "Discovery Loop (Dean, Ghemawat, Le, Vinyals) raised a $1.2B seed led by Radical and Khosla, with no announced product. Quadrillion (Audacious, Conviction) launched Qualia, agents that run experiments for days. Meta FAIR's open Mini-Frontier-Lab ran 464 trials of real AI-lab tasks on 8 H100s: the best setup hit the expert target 3.4% of the time.",
+        "now": "The money says agents that do R&D are a category beyond coding. The benchmark says they are capable assistants, not researchers yet, and agents' own tests overstated their gains compared with hidden evaluations. Caveat: neither startup disclosed a valuation, and productivity claims are self-reported.",
+        "future": "Watch what Discovery Loop sells first and whether Quadrillion's customer results hold up. The buildable gap is verification: harnesses that check whether an agent really improved something. Domain autoresearch (materials, finance) on rented compute is open to small teams."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        },
+        {
+          "name": "Business Wire",
+          "title": "Quadrillion Accelerates Autoresearch to make World-Class R&D Accessible to All",
+          "url": "https://www.businesswire.com/news/home/20261201000685/en/Quadrillion-Accelerates-Autoresearch-to-make-World-Class-RD-Accessible-to-All"
+        },
+        {
+          "name": "Kingy AI",
+          "title": "What Meta's Mini-Frontier-Lab 3.4% Pass Rate Really Means",
+          "url": "https://kingy.ai/news/meta-mini-frontier-lab-ai-agent-benchmark/"
+        },
+        {
+          "name": "Meta FAIR (GitHub)",
+          "title": "facebookresearch/Mini-Frontier-Lab",
+          "url": "https://github.com/facebookresearch/Mini-Frontier-Lab"
+        }
+      ],
+      "tags": [
+        "Autoresearch",
+        "Seed",
+        "Khosla",
+        "NYC",
+        "Benchmarks"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "funding",
+      "source": "The Next Web",
+      "time": "Dec 7",
+      "headline": "Inovo and a16z Speedrun Back Hoid's $7.8M Seed for an Agent That Tunes Models to Non-Nvidia Chips, Two Weeks After Amazon Paid a Reported $7.5B for Decart's Optimization Stack",
+      "dek": "The software that makes alternative AI chips usable is now priced at both ends: a three-founder seed and a multibillion-dollar acquisition.",
+      "analysis": {
+        "happening": "Hoid (SF and Belgrade, founded June 2026 by ex-Databricks and ex-Tenstorrent compiler engineers) raised $7.8M led by Inovo, with Triatomic and a16z Speedrun. Its agent profiles bottlenecks, tries chip-specific changes and keeps only measured wins. It supports Nvidia and AMD today. Its benchmark target: AMD engineers spent 26 days tuning DeepSeek-V4-Pro for the MI355X.",
+        "now": "Manual kernel tuning is a big reason buyers stay on Nvidia, and Amazon's reported Decart deal to make Trainium competitive validates the category. Caveat: Hoid names no customers and has published no benchmarks, and the space is crowded (Luminal, Standard Kernel, Daisytuner).",
+        "future": "Watch for public before/after numbers and whether Hoid adds Trainium, TPU or Japanese accelerators like PFN's MN-Core. Chip-specific tuning sold as a service, or an open, reproducible kernel-tuning benchmark, are narrow wedges with obvious buyers."
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "title": "Hoid raises $7.8M to tackle the software bottleneck in the AI chip race",
+          "url": "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo"
+        },
+        {
+          "name": "Tech Funding News",
+          "title": "Inovo leads $7.8M seed for Hoid, an AI compiler that tunes models for NVIDIA and AMD chips — TFN",
+          "url": "https://techfundingnews.com/hoid-raises-7-8m-ai-agent-chip-tuning/"
+        },
+        {
+          "name": "TechCrunch",
+          "title": "Amazon snaps up Decart's AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+          "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
+        }
+      ],
+      "tags": [
+        "Seed",
+        "Compilers",
+        "Inference",
+        "a16z Speedrun",
+        "Inovo"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "launches",
+      "source": "Pandaily",
+      "time": "Dec 1-4",
+      "headline": "Agents Get a Phone: DIYgod's Open-Source Pinky (3.0k Stars) Lets Claude Code and Codex Tap Through Real iPhone and Android Apps, With a Gateway That Holds Risky Actions",
+      "dek": "Several open-source projects shipped within weeks that give MCP agents a real handset, each built around human approval.",
+      "analysis": {
+        "happening": "Pinky (Apache-2.0, about 3.0k stars, releases Dec 1–2) mirrors an Android or iPhone on the desktop for MCP agents. A separate gateway enforces approvals, hides banking, wallet and password apps by default, and auto-denies requests left unanswered for 60 seconds. Poki (about 2.4k stars) and agent-iphone do similar things.",
+        "now": "Mobile apps with no API are now reachable by agents, which opens up QA, app-store testing and automating consumer apps. Caveat: Pinky calls itself pre-alpha, and automating third-party apps may break their terms of service.",
+        "future": "Japan is iPhone-heavy and full of LINE mini-apps and banking apps with no API. An approved, auditable phone-agent layer for Japanese app QA or back-office work is open. Watch Apple's response and whether the approval-gateway pattern becomes standard."
+      },
+      "sources": [
+        {
+          "name": "Pandaily",
+          "title": "DIYgod Open-Sources Pinky, an MCP Layer That Lets AI Agents Operate Real iPhones and Android Phones",
+          "url": "https://pandaily.com/diygod-pinky-open-source-mcp-ai-agents-control-iphone-android"
+        },
+        {
+          "name": "DEV Community",
+          "title": "Pinky is an open-source MCP server that lets AI agents operate a real phone while a gateway holds the risky taps",
+          "url": "https://dev.to/delimitter/pinky-is-an-open-source-mcp-server-that-lets-ai-agents-operate-a-real-phone-while-a-gateway-holds-574d"
+        },
+        {
+          "name": "AI Tool Radar",
+          "title": "Open-Source AI Radar: 21 Rising GitHub Repos (Dec 2026)",
+          "url": "https://aitoolradar.io/blog/open-source-ai-radar-december-2026"
+        }
+      ],
+      "tags": [
+        "MCP",
+        "Mobile agents",
+        "Open source"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "Nikkei / Newswitch",
+      "time": "Dec 3-4",
+      "headline": "METI Weighs a ¥550B Guarantee Covering 100% of Rapidus's FY2027 Funding, Because Banks Won't Lend Unbacked Into a Delayed 2nm Ramp",
+      "dek": "Days after Rapidus pushed its high-end AI chips back, Tokyo moved to backstop both the ¥400B in private loans and the ¥150B of state equity it needs next year.",
+      "analysis": {
+        "happening": "METI is considering a ¥550B guarantee for FY2027: about ¥400B of expected private loans plus ¥150B of government equity through IPA. If lenders hesitate, IPA would supply the cash temporarily. Rapidus still targets 2nm mass production in the second half of FY2027. Earlier talk had megabanks lending up to ¥2T with about 80% guaranteed.",
+        "now": "Moving from 80% to full coverage for a year shows private credit sees real execution risk. TSMC pays for its fabs from operating cash. Rapidus is a state-carried project until it has paying customers. This is still at the 'considering' stage.",
+        "future": "Watch whether the guarantee is written into the FY2027 budget and whether a named AI customer signs before banks commit. Treat Rapidus headlines as fiscal policy, not market validation. Hokkaido suppliers and packaging work get paid regardless of yields."
+      },
+      "sources": [
+        {
+          "name": "Newswitch (Nikkan Kogyo Shimbun)",
+          "title": "ラピダス資金調達めぐる不測事態に備え…政府保証枠5500億円、経産省が検討",
+          "url": "https://newswitch.jp/p/50985"
+        },
+        {
+          "name": "Nikkei",
+          "title": "ラピダス融資に政府保証方針 27年度は最大5500億円",
+          "url": "https://www.nikkei.com/article/DGXZQOUA029JE0S6A201C2000000/"
+        },
+        {
+          "name": "Hokkaido Shimbun",
+          "title": "ラピダスに政府保証枠5500億円 27年度 市況悪化時に一時的な資金供給",
+          "url": "https://www.hokkaido-np.co.jp/article/1418668/"
+        }
+      ],
+      "tags": [
+        "Rapidus",
+        "METI",
+        "Semiconductors",
+        "Project finance"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "launches",
+      "source": "LY Corp / NEC",
+      "time": "Dec 4-7",
+      "headline": "Japan's Two Biggest AI Rollouts of the Week Run on US Models: LINE Puts a Group-Chat Agent on Gemini and OpenAI, and NEC Builds Its Legacy-Rebuild Business on Claude Code",
+      "dek": "Japan owns the distribution, through the default messenger and the system integrators, but the intelligence underneath is imported.",
+      "analysis": {
+        "happening": "From Dec 7, LINE users can call @Agent i in any chat to summarize messages, plan trips or set polls. It runs on Gemini or the OpenAI API; a ¥480/month tier is coming. On Dec 4, NEC launched a service built on Anthropic's Claude Code plugin, citing ~70% less coding and test work in a pilot.",
+        "now": "Japan's strength is reach and delivery, not models: domestic LLMs such as PLaMo, tsuzumi and Noetra appear in neither. Caveats: NEC's 70% is a vendor figure for coding and test phases only, and LINE has published no usage numbers yet.",
+        "future": "If code work drops 70%, man-month billing at system integrators breaks. Openings: tools that turn Japanese specs and COBOL documentation into agent-ready context, outcome-priced migrations, and group-scoped agents built inside LINE rather than competing with it. Watch Agent i+ conversion."
+      },
+      "sources": [
+        {
+          "name": "LY Corporation",
+          "title": "いつもの「LINE」のトークルームで「＠Agent i」に話しかけるだけ。友だちと一緒に使えるAI、「お願い」機能を本日より提供開始",
+          "url": "https://www.lycorp.co.jp/ja/news/release/021041/"
+        },
+        {
+          "name": "Business+IT",
+          "title": "LINEヤフー、トークで友だちと使えるAI機能「お願い」開始 回答は参加者全員に表示",
+          "url": "https://www.sbbit.jp/article/cont1/189095"
+        },
+        {
+          "name": "NEC",
+          "title": "NEC、Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始 (2026年12月4日): プレスリリース",
+          "url": "https://jpn.nec.com/press/202612/20261204_01.html"
+        },
+        {
+          "name": "Mynavi TECH+",
+          "title": "NEC、「Claude Code」を活用したシステム刷新サービスを提供開始",
+          "url": "https://news.mynavi.jp/techplus/article/20261207-5479982/"
+        }
+      ],
+      "tags": [
+        "LINE Yahoo",
+        "NEC",
+        "Consumer agents",
+        "Legacy modernization"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "funding",
+      "source": "Nikkei / coki",
+      "time": "Dec 7",
+      "headline": "SmartNews Prices Its IPO at About ¥43.4B, Roughly 80% Below Its 2021 Peak and Under the ¥44.1B It Raised, as TOKIUM Listed at About Half Its Private Mark and AI-Agent Firm GROWTH VERSE Lists Dec 18",
+      "dek": "Tokyo's December listing window shows how hard the public market marks down late-stage tech, which caps what Japanese VCs can pay for AI rounds.",
+      "analysis": {
+        "happening": "SmartNews priced at ¥1,400, the top of its range, valuing it at about ¥43.4B against ¥210B in 2021. The offering is all existing shares, with about 20 holders selling. It earned ¥4.24B pre-tax on ¥28.05B revenue in Jan-Sep. Accounting-agent firm TOKIUM listed Nov 25 at about ¥16.8B, against a reported ¥35.5B in 2025.",
+        "now": "US AI startups are raising at rising prices. Japan's main exit, the TSE Growth market, values even profitable companies below the money invested. That explains the US-flip and M&A routes. Caveat: SmartNews is an ad-funded news app, not an AI company.",
+        "future": "GROWTH VERSE (revenue and customer-experience AI agents) lists Dec 18, a direct test of how Tokyo prices 'AI agent' revenue. Founders should plan M&A or US paths early. Growth-market AI listings that trade below offer price may be entry points if revenue is real."
+      },
+      "sources": [
+        {
+          "name": "coki",
+          "title": "スマートニュース、公開価格1400円で上場へ 集めた441億円に届かない時価総額",
+          "url": "https://coki.jp/article/column/100047/"
+        },
+        {
+          "name": "Nikkei",
+          "title": "スマートニュース12月上場 時価総額430億円、評価額ピークの8割減",
+          "url": "https://www.nikkei.com/article/DGXZQOUC120HQ0S6A111C2000000/"
+        },
+        {
+          "name": "Nikkei",
+          "title": "経費精算システムのTOKIUM、東証グロースに上場 11月下旬に",
+          "url": "https://www.nikkei.com/article/DGXZQOUC167HF0W6A011C2000000/"
+        },
+        {
+          "name": "AIsmiley",
+          "title": "GROWTH VERSE、12月18日に東京証券取引所グロース市場へ新規上場",
+          "url": "https://aismiley.co.jp/ai_news/growth-verse-ipo-approval/"
+        }
+      ],
+      "tags": [
+        "IPO",
+        "TSE Growth",
+        "Exit market",
+        "Valuations"
+      ]
+    },
+    {
+      "id": "j4",
+      "region": "japan",
+      "cat": "funding",
+      "source": "Japan Startup Observer",
+      "time": "Dec 4",
+      "headline": "NTT DOCOMO Ventures Backs STRACT, Whose DONDO Agent Shops and Checks Out on Japanese E-Commerce Sites, After a ¥1.2B Round Lifted Its Total to ¥2.62B",
+      "dek": "Carrier and bank venture arms are funding Japan's own agentic-commerce layer while US labs and card networks build theirs.",
+      "analysis": {
+        "happening": "STRACT raised about ¥1.2B in equity and debt. New backers are NTT DOCOMO Ventures, MIRAITRONC, Mizuho Capital and GMO VenturePartners, joining Headline and Delight Ventures. DONDO (3M+ downloads as of April) learns preferences, finds coupons and completes checkout on supported shops. A second product, ureteku AI, structures merchants' product data for AI search.",
+        "now": "In the US, the model labs and payment networks are building agentic checkout themselves. Japan's version is coming from a startup plus a carrier's venture arm. Its edge is local: point and cashback systems and fragmented stores. Caveat: DOCOMO's investment size is undisclosed, and downloads are not active users.",
+        "future": "The merchant side, making products selectable by AI agents, may be the bigger business, since Rakuten, Yahoo and Amazon JP sellers will need agent-readable catalogs. Watch for a d-Point integration, which would be the real distribution signal."
+      },
+      "sources": [
+        {
+          "name": "Japan Startup Observer",
+          "title": "NTT DOCOMO Ventures Invests in Japanese AI Shopping Agent Startup STRACT",
+          "url": "https://japanstartupobserver.substack.com/p/ntt-docomo-ventures-invests-in-japanese"
+        },
+        {
+          "name": "Sogyo Techo",
+          "title": "AIショッピングアプリやEC運営AIエージェントを提供する「STRACT」が12億円調達",
+          "url": "https://sogyotecho.jp/?p=271031"
+        },
+        {
+          "name": "ECのミカタ",
+          "title": "STRACT、EC運営AIエージェントを本格始動、AIに選ばれる商品データに整理",
+          "url": "https://ecnomikata.com/ecnews/52224/"
+        }
+      ],
+      "tags": [
+        "Agentic commerce",
+        "CVC",
+        "DOCOMO",
+        "Startups"
+      ]
+    }
+  ]
+}

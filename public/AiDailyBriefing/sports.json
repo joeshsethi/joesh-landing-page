@@ -1,25 +1,22 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:09:50.468Z",
-  "dateLabel": "Mon · Dec 7 2026",
   "items": [
     {
       "id": "s1",
-      "sport": "golf",
-      "status": "live",
-      "event": "Hero World Challenge, final round (Albany, Bahamas)",
-      "line": "Scheffler (68) and Burns (bogey-free 64) shared the lead at -14 going into Sunday, one ahead of Cameron Young, Xander Schauffele and Matt Fitzpatrick. Scheffler is going for a third Hero title. Search results did not yet show a final result, so check the leaderboard.",
-      "whenJst": "Mon Dec 7 · ~02:00–05:00 JST",
+      "sport": "soccer",
+      "status": "upcoming",
+      "event": "UCL MD6: Barcelona v Manchester City",
+      "line": "Highlight of Tuesday's matchday 6: Flick's Barça have averaged five goals a game in the league phase and are chasing a top-8 spot. Ex-City man Rodri faces his old club, and Haaland (62 UCL goals) is closing on Mbappé's under-27 mark.",
+      "whenJst": "Wed Dec 9 · 05:00 JST",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "2026 Hero World Challenge Leaderboard",
-          "url": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850982"
+          "name": "UEFA",
+          "title": "Champions League Matchday 6: Key stats and what to look out for in every game",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
         },
         {
-          "name": "CBS Sports",
-          "title": "2026 Hero World Challenge leaderboard: Scottie Scheffler, Sam Burns tie for the lead; Tiger Woods finds spark",
-          "url": "https://www.cbssports.com/golf/news/hero-world-challenge-leaderboard-2026-live-updates-tiger-woods-round-3/live/"
+          "name": "FC Barcelona",
+          "title": "FC Barcelona - Manchester City | UEFA Champions League Matchday 6",
+          "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027"
         }
       ]
     },
@@ -27,41 +24,64 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "UCL Matchday 6: Barcelona vs Manchester City (Camp Nou)",
-      "line": "The pick of Tuesday's games as both clubs push for a top-eight place with three league-phase games left. Barcelona are expected to be without Pedri (groin). Aston Villa vs PSG and Bayern vs Slavia Prague kick off at the same time.",
-      "whenJst": "Wed Dec 9 · 05:00 JST",
+      "event": "UCL MD6: Arsenal v Real Madrid",
+      "line": "Unbeaten Real Madrid go to the Emirates to face last year's finalists Arsenal, who sit 7th. Mbappé has 76 UCL goals, one short of Messi's record of 77, so one goal ties it and two breaks it.",
+      "whenJst": "Thu Dec 10 · 05:00 JST",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "Barcelona vs. Man City (Dec 8, 2026) Live Score - ESPN",
-          "url": "https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-barcelona"
+          "name": "UEFA",
+          "title": "Champions League Matchday 6: Key stats and what to look out for in every game",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
         },
         {
-          "name": "Sky Sports",
-          "title": "Form and head to head stats Barcelona vs Man City",
-          "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/577689"
+          "name": "Paramount+",
+          "title": "How To Watch Arsenal vs. Real Madrid: 2026 UEFA Champions League Matchday 6",
+          "url": "https://www.paramountplus.com/sneak-peak/how-to-watch-arsenal-vs-real-madrid-uefa-champions-league-6-2026/"
         }
       ]
     },
     {
       "id": "s3",
-      "sport": "soccer",
+      "sport": "tennis",
       "status": "upcoming",
-      "event": "UCL Matchday 6: Arsenal vs Real Madrid (Emirates)",
-      "line": "Real Madrid have a perfect record (5-0, 15 pts) and unbeaten Arsenal have 11 pts, so this looks like an early final. Mourinho says there are 'no guarantees' Mbappé will be fit after a muscle problem. Dortmund vs Inter and Liverpool vs Porto are on the same night.",
-      "whenJst": "Thu Dec 10 · 05:00 JST",
+      "event": "Next Gen ATP Finals (Reggio Calabria) — Rei Sakamoto debuts",
+      "line": "Japan's Rei Sakamoto (career-high No. 122) plays his debut in the 20-and-under finals with Landaluce, Kouame, Blanch and others. Round-robin runs Dec 9-11, semis Dec 12 and the final Dec 13. Sessions start at 22:00 and 03:30 JST.",
+      "whenJst": "Wed Dec 9 · 22:00 JST",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
-          "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal"
+          "name": "ATP Tour",
+          "title": "Next Gen ATP Finals 2026: Draws, Dates, History & All You Need To Know",
+          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
         },
         {
-          "name": "ESPN",
-          "title": "Arsenal vs. Real Madrid (Dec 9, 2026) Live Score - ESPN",
-          "url": "https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal"
+          "name": "ATP Tour",
+          "title": "sakamoto blanch next gen atp finals 2026 qualification",
+          "url": "https://www.atptour.com/en/news/sakamoto-blanch-next-gen-atp-finals-2026-qualification"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "sport": "golf",
+      "status": "upcoming",
+      "event": "Grant Thornton Invitational (PGA Tour/LPGA mixed teams)",
+      "line": "16 mixed PGA Tour/LPGA teams play for a $4.1M purse at Tiburón, Naples. Teams include Nelly Korda/Michael Brennan, Lydia Ko/Jason Day and Lexi Thompson/Harris English. Round 1 is a scramble on Fri Dec 11 ET, and the final round finishes Monday morning JST.",
+      "whenJst": "Sat Dec 12 · early morning JST (R1)",
+      "sources": [
+        {
+          "name": "Grant Thornton",
+          "title": "final teams announced for gt invitational",
+          "url": "https://www.grantthornton.com/insights/press-releases/2026/october/final-teams-announced-for-gt-invitational"
+        },
+        {
+          "name": "PGA Tour",
+          "title": "Grant Thornton Invitational",
+          "url": "https://www.pgatour.com/tournaments/2026/grant-thornton-invitational/R2026551/field"
         }
       ]
     }
-  ]
+  ],
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T20:09:58.307Z",
+  "dateLabel": "Tue · Dec 8 2026"
 }
