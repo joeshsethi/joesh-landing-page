@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-08T20:10:00Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Wed · Dec 9 2026",
+    "editionLine": "EDITION No.576 · SYNCED 05:10 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "Closed labs are drawing lines while open models and small teams catch up, and the money is moving to the layers underneath: inference margins, agent plumbing and governance. Japan is building that plumbing too, on its own terms and at a much smaller scale.",
+    "briefingTitle": "The Fences Go Up, the Gap Closes",
+    "summary": "The through-line today is that the frontier's advantage is moving from raw capability to control. Anthropic now bars every customer from building cryptographic attacks, while a UK government test finds an open-weight Chinese model matching a top closed model on network-attack ranges about 4.5 months later. Investors are funding the layers that decide cost and trust: agent-tuned inference, photonic chips, and proxies that keep credentials away from agents, while New York quietly overtakes San Francisco in new small VC funds. Nvidia's delayed 10-Q and Broadcom's results land the same day, a governance test for the companies at the center of all of this. In Japan, Fujitsu, Rapidus, MLIT and small agent startups are each building a local version of the stack, real progress whose numbers are mostly self-reported.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 5 global, 4 Japan · 33 sources"
+  },
+  "gaps": [
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 20,
+      "frontier": 97,
+      "note": "Unchanged. Rapidus grew its CORE ecosystem to 37 members, including Arm, Synopsys, Cadence, AWS and Microsoft, days after pushing some 2nm AI chips to FY2028 or later. It still names no customer. In the US, Google and MediaTek are reportedly working on cheaper alternatives to TSMC's CoWoS packaging, so competition there keeps widening."
+    },
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 33,
+      "frontier": 97,
+      "note": "Japan up 1. Fujitsu trained a 35B Japanese model from scratch in about two months and claims 9-11x faster inference, but it compares itself to Google's mid-size Gemma, not frontier models. In the US, Reflection finished pretraining an 839B open-weight base model, and open Chinese models now match closed ones on some cyber tests."
+    },
+    {
+      "label": "Depth of private risk capital for AI",
+      "jp": 14,
+      "frontier": 97,
+      "note": "Unchanged. In the US, Inco AI raised a $45M seed six months in and Ceres $65M for photonic chips, and New York now has more new emerging-manager funds than the Bay Area. Japan's agent rounds this week were Baku's ¥100M pre-Series A and an undisclosed Kasanare first close, which shows real activity but a gap of orders of magnitude."
+    },
+    {
+      "label": "AI adoption in the real economy",
+      "jp": 38,
+      "frontier": 81,
+      "note": "Japan up 1, US up 1. Kasanare's agent is live in every au and UQ mobile store, and MLIT is writing software-developer recall liability for robotaxis into law ahead of Waymo's Tokyo launch. In the US, Supabase says agents now create about 60% of its new databases (a company figure with no stated method)."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "research",
+      "source": "Bloomberg",
+      "time": "Dec 8",
+      "headline": "Anthropic Bars Every Claude Customer From Building Cryptographic Attacks, as UK AISI Finds Open-Weight Kimi K3.1 Pro Matches Claude Mythos 5 on Network-Attack Ranges About 4.5 Months Later",
+      "dek": "A closed lab has fenced off a research area for all customers in the same week a government test showed that open weights catch up within months.",
+      "analysis": {
+        "happening": "Anthropic added a 'Do Not Develop Cryptographic Attacks' section to its usage policy on Dec 8. It applies to all customers, including its Cyber Verification Program. UK AISI found Moonshot's open-weight Kimi K3.1 Pro completed a 23-step range in 3 of 10 runs, against 2 of 10 for Mythos 5, at about $42 per solve. It refused nothing.",
+        "now": "This is the real limit on closed-lab safety: a policy works only until open weights catch up, here about 4.5 months. Anthropic admits the rule may block legitimate number theory. Caveats: AISI ran 10-12 trials per range, with no active defenders and no exploit-development tests.",
+        "future": "Watch whether OpenAI and Google adopt similar rules. If they do, open models become the only frontier tools for cryptanalysis research. Defensive tooling that assumes attackers have frontier-level models is now a near-term product, not a forecast. Also watch AISI's next tests on Qwen4 or GLM."
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "title": "Anthropic Bans Claude AI From Cryptography-Breaking Efforts in New Safeguards",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography"
+        },
+        {
+          "name": "Quartz",
+          "title": "Anthropic is barring Claude from new encryption-breaking methods",
+          "url": "https://qz.com/anthropic-claude-ban-break-encryption-usage-policy-120826"
+        },
+        {
+          "name": "UK AI Security Institute",
+          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        },
+        {
+          "name": "MLQ.ai",
+          "title": "UK AI Security Institute says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on offensive cyber ranges for $42 per solve",
+          "url": "https://mlq.ai/news/uk-ai-security-institute-says-open-weight-kimi-k31-pro-matches-claude-mythos-5-on-offensive-cyber-ranges-for-42-per-solve/"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Open weights",
+        "Cybersecurity",
+        "Policy"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "hardware",
+      "source": "CNBC",
+      "time": "Dec 9",
+      "headline": "Nvidia Must File Its Delayed 10-Q, Citing a 'Tone at the Top' Material Weakness, Today, the Same Day Broadcom Reports a Guided $21.7B AI Quarter and the Fed Decides",
+      "dek": "Nvidia missed its 10-Q deadline for the first time since 2006, and the filing lands as Bloomberg Intelligence cuts its neocloud spending forecast by 40%.",
+      "analysis": {
+        "happening": "Nvidia's Dec 4 12b-25 cited material weaknesses linked to executives' undisclosed customer relationships and told investors not to rely on PwC's prior controls opinion. It is also reviewing Taiwan shipments. Shares closed at $130.87 on Dec 7. Broadcom guided $34.8B revenue, $21.7B from AI. BI cut its 2027-30 neocloud capex forecast from $1.27T to $754.8B.",
+        "now": "The test is whether the 10-Q matches the $115.8B in revenue Nvidia reported on Nov 17. Nvidia says no misstatement has been found. Bernstein's Rasgon calls the stock cheap but warns investors may 'shoot first'. Broadcom's guided margin slide (78% to about 73%) shows custom chips win on volume, not margin.",
+        "future": "Watch for restatement language or a charge from the Taiwan review. Missing this deadline would start a Nasdaq delisting process. Huang faces lawmakers again Dec 10. For Broadcom, its Q1 AI outlook matters more than the Q4 beat, given reports Google trimmed orders."
+      },
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Nvidia's Delayed 10-Q Is Due Wednesday With the Fed. Bernstein's Stacy Rasgon Warns Investors May \"Shoot First\"",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delayed-10-q-due-113652241.html"
+        },
+        {
+          "name": "The Motley Fool",
+          "title": "What to Watch When Broadcom Reports on Dec. 9",
+          "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Data Center Fears Spur 40% Cut to Neocloud Spending Outlook",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Broadcom",
+        "Governance",
+        "Neoclouds"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "funding",
+      "source": "TechCrunch",
+      "time": "Dec 8",
+      "headline": "Early Money Chases Cheaper Inference: MIT HAN Lab Alumni Raise a $45M Seed for Inco AI (B Capital, E14, Tectonic), and Berkeley's Ceres Emerges With $65M From Sequoia and Micron for Photonic Chips",
+      "dek": "One bet is software agents that retune serving in real time; the other is computing with light. Both are paid for out of the gap between GPU cost and token price.",
+      "analysis": {
+        "happening": "Six-month-old Inco AI raised a $45M seed to run customers' workloads while agents retune kernels, memory, chips and serving. Ceres (formerly Opticore), founded by UC Berkeley and MIT researchers, raised $65M led by Maverick Silicon, with Sequoia and Micron in. It claims a 256x256 photonic matrix chip made on standard CMOS, with up to 100x energy efficiency.",
+        "now": "Inco sells a managed service, not a tool, so it keeps the margin it saves. Micron backing photonics hints at memory-optics co-design. Caveats: Inco discloses no customers or benchmarks, and Ceres's 100x figure leaves out laser and converter overhead and has no system-level data.",
+        "future": "Watch Inco's published results against vLLM or SGLang baselines, and Ceres's tape-out on a commercial line. Opening for a builder: agent-driven tuning for one neglected target, such as non-Nvidia or edge chips, where the large players won't bother."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+        },
+        {
+          "name": "Unite.AI",
+          "title": "Inco AI Raises $45M Seed to Expand Compute and Engineering Hiring",
+          "url": "https://www.unite.ai/inco-ai-raises-45m-seed-to-expand-compute-and-engineering-hiring/"
+        },
+        {
+          "name": "Tech Funding News",
+          "title": "Ceres emerges from stealth with $65M from Sequoia and Micron to build photonic AI chips",
+          "url": "https://techfundingnews.com/ceres-emerges-from-stealth-with-65m-from-sequoia-and-micron-to-build-photonic-ai-chips/"
+        },
+        {
+          "name": "HPCwire / AIwire",
+          "title": "Ceres Raises $65M for Silicon Photonic AI Inference Chips",
+          "url": "https://www.hpcwire.com/aiwire/2026/12/08/ceres-raises-65m-for-silicon-photonic-ai-inference-chips/"
+        }
+      ],
+      "tags": [
+        "Inference",
+        "Seed",
+        "Photonics",
+        "Sequoia"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "launches",
+      "source": "SiliconANGLE",
+      "time": "Dec 3-8",
+      "headline": "The Customer Is an Agent: Supabase Says Agents Create About 60% of Its New Databases, and a16z Leads a $35M Series A for Formal, the Proxy That Keeps Credentials Away From Agents",
+      "dek": "Infrastructure is being rebuilt for buyers that never open a dashboard, and for the security that requires.",
+      "analysis": {
+        "happening": "At re:Invent, Supabase said agents provision about 60% of new databases, out of more than 1M a week. YC's Boat, which sells cloud computers to agents, reported $1.7M ARR in six months. San Francisco's Formal raised $35M led by a16z, with Thrive and YC. Its proxy holds credentials, masks data and controls which MCP servers agents can use. Cursor, Notion and Mercury are customers.",
+        "now": "Agents need signup by API, instant provisioning and spending caps. They also must never hold the keys, a design pattern any builder can copy today. Caveats: Supabase's 60% comes from a sales executive with no stated method, and Formal's usage numbers are its own.",
+        "future": "Opportunity: agent-native versions of everyday infrastructure (email, auth, payments, Japanese-market APIs) that an agent can sign up for and pay for alone. Watch Supabase's Dec 11 launch week, and whether AWS or Cloudflare build in Formal-style controls."
+      },
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "title": "Supabase rebuilds its backend for agent-native governance",
+          "url": "https://siliconangle.com/2026/12/03/supabase-rebuilds-its-backend-agent-native-governance-awsreinvent/"
+        },
+        {
+          "name": "Unite.AI",
+          "title": "Supabase Says Agents Now Provision 60% of Its New Databases",
+          "url": "https://www.unite.ai/supabase-says-agents-now-provision-60-of-its-new-databases/"
+        },
+        {
+          "name": "The Next Web",
+          "title": "Formal raises $35M from a16z to limit what AI agents can access",
+          "url": "https://thenextweb.com/news/formal-35m-series-a-a16z-ai-agent-access-controls"
+        },
+        {
+          "name": "Product Market Fit",
+          "title": "YC Fall 2026 Demo Day: Our 6 Picks (+YC Application Pack)",
+          "url": "https://www.productmarketfit.tech/p/yc-fall-2026-demo-day-our-6-picks"
+        }
+      ],
+      "tags": [
+        "Agent infrastructure",
+        "a16z",
+        "Supabase",
+        "Security"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "funding",
+      "source": "PitchBook",
+      "time": "Dec 4-8",
+      "headline": "New York Passes the Bay Area in Emerging-VC Fund Closes, 80 to 74, for the First Time in 20+ Years, as Brooklyn's Zo Raises $20M From Decibel and Lightspeed to Do Private-Equity Analyst Work",
+      "dek": "San Francisco's AI money is concentrating in the largest firms, and the small seed funds are increasingly closing in New York.",
+      "analysis": {
+        "happening": "PitchBook counts 80 emerging-manager funds closed in New York in 2026 so far, against 74 in the Bay Area, though Bay Area emerging managers still raised more ($5B vs $4.2B). Established Bay Area firms raised over $60B. Zo, led by Substack's founding engineer, raised a $20M Series A and launched Zo Cloud, where agent teams do analysis for a healthcare PE firm.",
+        "now": "For a founder raising a seed, more checks are now in New York, while San Francisco capital goes to megarounds. Zo shows the New York pattern: AI aimed at finance buyers in the same city. Caveats: the count is year-to-date and is about the number of funds, not dollars. Zo discloses no valuation or revenue.",
+        "future": "Watch the full-year PitchBook-NVCA data in January. Practical move: target sub-$50M New York funds for vertical AI in finance, health or media. Opening: agent teams that deliver finished analyst work to small private-equity firms and family offices that consultancies don't serve."
+      },
+      "sources": [
+        {
+          "name": "PitchBook",
+          "title": "As AI swallows San Francisco, emerging VCs find refuge in the Big Apple",
+          "url": "https://pitchbook.com/news/articles/as-ai-swallows-san-francisco-emerging-vcs-find-refuge-in-the-big-apple"
+        },
+        {
+          "name": "Wisevoter",
+          "title": "New York Emerging Managers Outpace Bay Area Funds",
+          "url": "https://wisevoter.com/world/us/2026/12/04/new-york-emerging-venture-managers-outpace-bay-area"
+        },
+        {
+          "name": "New York Post",
+          "title": "NYC AI startup Zo raises $20M",
+          "url": "https://nypost.com/2026/12/08/business/nyc-ai-startup-zo-raises-20m/"
+        }
+      ],
+      "tags": [
+        "New York",
+        "Emerging managers",
+        "Lightspeed",
+        "Decibel"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "PR Newswire (Rapidus)",
+      "time": "Dec 7",
+      "headline": "Rapidus Signs Arm, Synopsys, Cadence, Tenstorrent, AWS and Microsoft Into a 37-Member Ecosystem Days After Delaying Some 2nm AI Chips, and Still Names No Customer Before Its SEMICON Japan Keynote",
+      "dek": "Japan's 2nm foundry is copying TSMC's ecosystem playbook with US vendors as the backbone, and hoping customers follow.",
+      "analysis": {
+        "happening": "On Dec 7, Rapidus CORE grew to 37 associates: 13 IP vendors (Arm, Synopsys, Cadence, Tenstorrent among them), 4 EDA vendors, AWS Japan and Microsoft Japan for cloud, and 9 chiplet partners. Seiko Epson joined Dec 8 to test inkjet methods for chiplet packaging. On Dec 3 Rapidus pushed some cutting-edge chips to the year ending March 2029 or later.",
+        "now": "TSMC wins on its design ecosystem as much as on process, and Rapidus is building one before it has buyers. Its core design tools are American. Caveats: the release names no customer, and the delay was blamed on customers asking for tougher specs.",
+        "future": "Watch CEO Atsuyoshi Koike's SEMICON Japan keynote (Dec 9-11, Tokyo Big Sight) for named customers or tape-outs. Opening: chiplet and packaging services around Chitose, where Japan's materials and equipment base already leads the world."
+      },
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "title": "Rapidus Expands Rapidus CORE Ecosystem for Advanced Semiconductor Development and Mass Production",
+          "url": "https://www.prnewswire.com/news-releases/rapidus-expands-rapidus-core-ecosystem-for-advanced-semiconductor-development-and-mass-production-302959590.html"
+        },
+        {
+          "name": "IBTimes Japan",
+          "title": "Seiko Epson Joins Rapidus CORE as Chiplet Solution Associate",
+          "url": "https://jp.ibtimes.com/seiko-epson-joins-rapidus-core-chiplet-solution-associate-105440"
+        },
+        {
+          "name": "piq markets",
+          "title": "Rapidus delays mass output of some cutting-edge chips to 2029 or later",
+          "url": "https://piqmarkets.com/story/rapidus-delays-mass-output-of-some-cutting-edge-chips-to-2029-or-later"
+        },
+        {
+          "name": "SEMI",
+          "title": "SEMICON Japan 2026 Marks 50th Edition with Launch of New TechLeadersARENA",
+          "url": "https://www.semi.org/en/semi-press-release/semicon-japan-2026-marks-50th-edition-with-launch-of-new-techleadersarena"
+        }
+      ],
+      "tags": [
+        "Rapidus",
+        "Semiconductors",
+        "Chiplets",
+        "SEMICON Japan"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "research",
+      "source": "Impress AI Watch",
+      "time": "Dec 4",
+      "headline": "Fujitsu Trains a 35B Japanese LLM From Scratch in About Two Months and Claims 9-11x Faster Inference on Converted Open Models, but It Benchmarks Against Google's Gemma, Not the Frontier",
+      "dek": "Japan's newest from-scratch model competes on inference cost, a different contest from the one US frontier labs are running.",
+      "analysis": {
+        "happening": "Fujitsu unveiled Kozuchi PHOTON 35B A3B. It scored a 56.5% geometric mean across 26 benchmarks, against 37.6% for Gemma 4 26B A4B, winning 21 of 26. Converting open models to the PHOTON architecture raised throughput 11.4x and 9.3x on four B300 GPUs, and one workload shrank from 10 GPU servers to 1. Customer pilots began the same day.",
+        "now": "The comparison Fujitsu chose is a mid-size US open model, not GPT- or Gemini-class. That shows where Japan actually competes: cheap, private inference for finance, manufacturing and government. Caveats: every number is Fujitsu's own, the weights are unreleased, and there is no price or release date.",
+        "future": "Watch whether the weights or the conversion tool ship, and whether anyone reproduces the 10x claim. Fujitsu's orchestrator reportedly cut external AI token use by 87%, which points to on-prem routing for regulated Japanese firms as a product."
+      },
+      "sources": [
+        {
+          "name": "Impress AI Watch",
+          "title": "富士通、LLMの推論を10倍高速化する新AI構造と国産モデル発表",
+          "url": "https://ai.watch.impress.co.jp/docs/news/2162045.html"
+        },
+        {
+          "name": "Fujitsu",
+          "title": "計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化",
+          "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02"
+        },
+        {
+          "name": "hashout",
+          "title": "富士通、国産LLMを2カ月でゼロから開発――Googleの新モデルを26種中21種で上回る",
+          "url": "https://hashout.jp/ai/15283/"
+        }
+      ],
+      "tags": [
+        "Fujitsu",
+        "Sovereign LLM",
+        "Inference"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "launches",
+      "source": "TechnoEdge",
+      "time": "Dec 3",
+      "headline": "Japan Plans to Let a Single Robotaxi Crash Trigger a Recall and Make the Self-Driving Software Developer, Not Only the Automaker, Legally Responsible",
+      "dek": "MLIT's Level 4 plan writes into law what Waymo does voluntarily in the US, ahead of Waymo's Tokyo service.",
+      "analysis": {
+        "happening": "On Dec 3, MLIT published Level 4 safety measures. Developers of automated-driving systems, including retrofitters such as Tier IV, would become legally responsible for recalls, and one accident could trigger one. Operators must report incidents, including near-misses such as running a red light or sudden stops. Amendments are aimed at the January 2027 Diet session.",
+        "now": "In the US, Waymo files software recalls under its own name (444 vehicles in 2024). Japan is making that mandatory, which moves liability onto software startups. Caveat: this is a draft, and penalties and the start date haven't been published.",
+        "future": "Japan targets driverless mobility in 100+ locations by FY2027, and Waymo plans Tokyo service with Nihon Kotsu and GO in 2027. That creates demand for incident logging, audit trails for over-the-air fixes and safety-case tooling, a compliance layer no Japanese startup clearly owns yet."
+      },
+      "sources": [
+        {
+          "name": "TechnoEdge",
+          "title": "国交省がレベル4自動運転車の安全対策を公表、後付け装置の製作者にもリコール義務 赤信号の進行や急停止も報告対象に",
+          "url": "https://www.techno-edge.net/article/2026/12/04/5903.html"
+        },
+        {
+          "name": "The Auto Wire (via Yahoo)",
+          "title": "Japan Wants One Robotaxi Crash to Be Enough to Start a Recall, and It Wants the Software Maker on the Hook",
+          "url": "https://www.yahoo.com/news/world/articles/japan-wants-one-robotaxi-crash-161500035.html"
+        },
+        {
+          "name": "ANN (via Yahoo! News)",
+          "title": "車の自動運転のシステム不具合によるリコール 対象にシステム開発会社も（テレビ朝日系（ANN））",
+          "url": "https://news.yahoo.co.jp/articles/3b52ff54e244d1d5382128a6827500da9b9b963c"
+        }
+      ],
+      "tags": [
+        "MLIT",
+        "Autonomous driving",
+        "Regulation",
+        "Tier IV"
+      ]
+    },
+    {
+      "id": "j4",
+      "region": "japan",
+      "cat": "funding",
+      "source": "Nikkei / PR TIMES",
+      "time": "Dec 3-8",
+      "headline": "Japan's Agent Money Goes to the Plumbing: PKSHA and DNX Put ¥100M Into Baku's Requirements Agent for System Integrators, and Global Brain and KDDI Fund Kasanare After Its Agent Went Live in Every au Store",
+      "dek": "In Japan the buyer for agents is the system integrator or the carrier, not the developer, and small rounds are betting on that.",
+      "analysis": {
+        "happening": "Yokohama's Baku raised a ¥100M pre-Series A (DNX Capital, PKSHA Technology Capital), ¥150M in total. Its Cobak agent turns RFPs and meeting notes into requirements, and NTT DATA Group and NEC Solution Innovators use it. Kasanare closed the first tranche of a Series A from Global Brain and KDDI. Its agent answers staff questions in every au and UQ mobile store.",
+        "now": "US coding agents sell straight to developers. In Japan most enterprise IT is outsourced, so requirements work and unwritten company rules are the bottleneck. Caveats: both rounds are tiny or undisclosed next to US agent rounds, and neither company discloses revenue.",
+        "future": "Watch whether large integrators buy these tools or build their own, and Kasanare's second close. The gap to pitch: agent tooling for the integrator workflow (RFPs, specs, fit-gap analysis) and services that turn tacit company know-how into structured rules before agents can use it."
+      },
+      "sources": [
+        {
+          "name": "Nikkei",
+          "title": "システム開発向けAIエージェントのバク、1億円調達 要件定義支援",
+          "url": "https://www.nikkei.com/article/DGXZQOUC27AJY0X21C26A1000000/"
+        },
+        {
+          "name": "PR TIMES",
+          "title": "要件定義・保守を支援するAIエージェント『Cobak(コバク)』提供のバク、プレシリーズAで1億円を資金調達 〜累計調達額1.5億円に〜",
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000181649.html"
+        },
+        {
+          "name": "Japan Startup Observer",
+          "title": "Tokyo Enterprise AI Startup Kasanare Closes First Tranche of Series A Backed by Global Brain and KDDI",
+          "url": "https://japanstartupobserver.substack.com/p/tokyo-enterprise-ai-startup-kasanare"
+        },
+        {
+          "name": "Jiji.com (PR TIMES)",
+          "title": "グローバル・ブレイン7号8号F投資事業有限責任組合とKDDI Open Innovation Fund Vを引受先にシリーズAラウンドのファーストクローズにて資金調達を実施",
+          "url": "https://www.jiji.com/jc/article?k=000000117.000114769&g=prt"
+        }
+      ],
+      "tags": [
+        "AI agents",
+        "PKSHA",
+        "Global Brain",
+        "KDDI"
+      ]
+    }
+  ]
+}

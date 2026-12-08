@@ -1,22 +1,25 @@
 {
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-08T20:10:16.453Z",
+  "dateLabel": "Wed · Dec 9 2026",
   "items": [
     {
       "id": "s1",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "UCL MD6: Barcelona v Manchester City",
-      "line": "Highlight of Tuesday's matchday 6: Flick's Barça have averaged five goals a game in the league phase and are chasing a top-8 spot. Ex-City man Rodri faces his old club, and Haaland (62 UCL goals) is closing on Mbappé's under-27 mark.",
-      "whenJst": "Wed Dec 9 · 05:00 JST",
+      "event": "Champions League MD6: Arsenal vs Real Madrid",
+      "line": "Headline game of matchday 6 at the Emirates. Arsenal (7th, 11 pts) want to end a run of draws, and Real Madrid arrive with a perfect 15 points. Mbappé is one goal from equalling Messi's record of 77 Champions League goals but is a fitness doubt with a left-leg problem.",
+      "whenJst": "Thu Dec 10 · 05:00 JST",
       "sources": [
         {
-          "name": "UEFA",
-          "title": "Champions League Matchday 6: Key stats and what to look out for in every game",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
+          "name": "ESPN",
+          "title": "Arsenal vs Real Madrid: TV channel, kick-off time (Wed Dec 9)",
+          "url": "https://www.espn.com/soccer/story/_/id/50712308/arsenal-vs-real-madrid-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups"
         },
         {
-          "name": "FC Barcelona",
-          "title": "FC Barcelona - Manchester City | UEFA Champions League Matchday 6",
-          "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027"
+          "name": "ESPN",
+          "title": "Arsenal vs. Real Madrid (Dec 9, 2026) Live Score",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal"
         }
       ]
     },
@@ -24,39 +27,34 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "UCL MD6: Arsenal v Real Madrid",
-      "line": "Unbeaten Real Madrid go to the Emirates to face last year's finalists Arsenal, who sit 7th. Mbappé has 76 UCL goals, one short of Messi's record of 77, so one goal ties it and two breaks it.",
+      "event": "Champions League MD6: Dortmund vs Inter, Liverpool vs Porto, PSV vs Atlético",
+      "line": "The rest of Wednesday's slate kicks off at the same time, with places 11th to 34th separated by only a few points. Guirassy needs 2 goals to reach 25 in the UCL against Inter. Liverpool are unbeaten in 10 games against Porto, and Atlético have won 5 of their 7 meetings with PSV.",
       "whenJst": "Thu Dec 10 · 05:00 JST",
       "sources": [
         {
           "name": "UEFA",
           "title": "Champions League Matchday 6: Key stats and what to look out for in every game",
           "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
-        },
-        {
-          "name": "Paramount+",
-          "title": "How To Watch Arsenal vs. Real Madrid: 2026 UEFA Champions League Matchday 6",
-          "url": "https://www.paramountplus.com/sneak-peak/how-to-watch-arsenal-vs-real-madrid-uefa-champions-league-6-2026/"
         }
       ]
     },
     {
       "id": "s3",
-      "sport": "tennis",
+      "sport": "basketball",
       "status": "upcoming",
-      "event": "Next Gen ATP Finals (Reggio Calabria) — Rei Sakamoto debuts",
-      "line": "Japan's Rei Sakamoto (career-high No. 122) plays his debut in the 20-and-under finals with Landaluce, Kouame, Blanch and others. Round-robin runs Dec 9-11, semis Dec 12 and the final Dec 13. Sessions start at 22:00 and 03:30 JST.",
-      "whenJst": "Wed Dec 9 · 22:00 JST",
+      "event": "NBA Cup semifinals: Celtics at Hawks, Spurs at Grizzlies",
+      "line": "Knockout semis are at home sites this year. Atlanta beat Boston 87-86 in the group finale, and Memphis are without leading scorer Ty Jerome (hamstring) against the Spurs. The final follows Fri Dec 11 ET at Hinkle Fieldhouse in Indianapolis.",
+      "whenJst": "Wed Dec 9 · 09:00 JST (BOS-ATL) / 11:30 JST (SAS-MEM)",
       "sources": [
         {
-          "name": "ATP Tour",
-          "title": "Next Gen ATP Finals 2026: Draws, Dates, History & All You Need To Know",
-          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
+          "name": "ESPN",
+          "title": "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs",
+          "url": "https://espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs"
         },
         {
-          "name": "ATP Tour",
-          "title": "sakamoto blanch next gen atp finals 2026 qualification",
-          "url": "https://www.atptour.com/en/news/sakamoto-blanch-next-gen-atp-finals-2026-qualification"
+          "name": "ESPN",
+          "title": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
+          "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
         }
       ]
     },
@@ -64,14 +62,14 @@
       "id": "s4",
       "sport": "golf",
       "status": "upcoming",
-      "event": "Grant Thornton Invitational (PGA Tour/LPGA mixed teams)",
-      "line": "16 mixed PGA Tour/LPGA teams play for a $4.1M purse at Tiburón, Naples. Teams include Nelly Korda/Michael Brennan, Lydia Ko/Jason Day and Lexi Thompson/Harris English. Round 1 is a scramble on Fri Dec 11 ET, and the final round finishes Monday morning JST.",
-      "whenJst": "Sat Dec 12 · early morning JST (R1)",
+      "event": "Grant Thornton Invitational (PGA Tour/LPGA mixed teams), Tiburón GC, Naples",
+      "line": "16 mixed teams, with 25 of the world's top 60 in the field. World No. 1 Nelly Korda partners Michael Brennan, Lydia Ko pairs with Jason Day, and Coughlin/Novak defend. Round 1 tees off 9am EST Fri, and Golf Channel coverage runs 1-4pm EST.",
+      "whenJst": "Fri Dec 11 · 23:00 JST (tee-off); TV Sat Dec 12 · 03:00 JST",
       "sources": [
         {
-          "name": "Grant Thornton",
-          "title": "final teams announced for gt invitational",
-          "url": "https://www.grantthornton.com/insights/press-releases/2026/october/final-teams-announced-for-gt-invitational"
+          "name": "Golf Magic",
+          "title": "Nelly Korda and Michael Brennan headline 2026 Grant Thornton Invitational field as all 16 teams confirmed",
+          "url": "https://www.golfmagic.com/tour/pga-tour/nelly-korda-and-michael-brennan-headline-2026-grant-thornton-invitational-field-all"
         },
         {
           "name": "PGA Tour",
@@ -80,8 +78,5 @@
         }
       ]
     }
-  ],
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:09:58.307Z",
-  "dateLabel": "Tue · Dec 8 2026"
+  ]
 }
