@@ -1,80 +1,80 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:10:16.453Z",
-  "dateLabel": "Wed · Dec 9 2026",
+  "generatedAt": "2026-12-09T20:10:15.000Z",
+  "dateLabel": "Thu · Dec 10 2026",
   "items": [
     {
       "id": "s1",
       "sport": "soccer",
-      "status": "upcoming",
-      "event": "Champions League MD6: Arsenal vs Real Madrid",
-      "line": "Headline game of matchday 6 at the Emirates. Arsenal (7th, 11 pts) want to end a run of draws, and Real Madrid arrive with a perfect 15 points. Mbappé is one goal from equalling Messi's record of 77 Champions League goals but is a fitness doubt with a left-leg problem.",
-      "whenJst": "Thu Dec 10 · 05:00 JST",
+      "status": "live",
+      "event": "UCL MD6: Arsenal vs Real Madrid",
+      "line": "Under way at the Emirates. Madrid arrived top of the league phase on a perfect 15 points, and Arsenal seventh on 11 and without Saka. Arsenal need the points to stay in the top eight. It is a rematch of their 2025 quarter-final, which Arsenal won 5-1 on aggregate.",
+      "whenJst": "Thu Dec 10 · 05:00 JST (live now)",
       "sources": [
         {
           "name": "ESPN",
-          "title": "Arsenal vs Real Madrid: TV channel, kick-off time (Wed Dec 9)",
-          "url": "https://www.espn.com/soccer/story/_/id/50712308/arsenal-vs-real-madrid-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups"
+          "title": "Arsenal vs. Real Madrid (Dec 9, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal"
         },
         {
-          "name": "ESPN",
-          "title": "Arsenal vs. Real Madrid (Dec 9, 2026) Live Score",
-          "url": "https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal"
+          "name": "Sky Sports",
+          "title": "Arsenal vs Real Madrid LIVE! Champions League lineups, match updates, news, score and analysis",
+          "url": "https://www.skysports.com/football/live-blog/13621995/arsenal-vs-real-madrid-live-champions-league-lineups-match-updates-news-score-and-analysis"
         }
       ]
     },
     {
       "id": "s2",
       "sport": "soccer",
-      "status": "upcoming",
-      "event": "Champions League MD6: Dortmund vs Inter, Liverpool vs Porto, PSV vs Atlético",
-      "line": "The rest of Wednesday's slate kicks off at the same time, with places 11th to 34th separated by only a few points. Guirassy needs 2 goals to reach 25 in the UCL against Inter. Liverpool are unbeaten in 10 games against Porto, and Atlético have won 5 of their 7 meetings with PSV.",
-      "whenJst": "Thu Dec 10 · 05:00 JST",
+      "status": "result",
+      "event": "UCL MD6: Barcelona 2-1 Man City",
+      "line": "Barcelona won without Yamal, Pedri and De Jong. Fermín López scored first, Haaland equalised in the 73rd minute and Raphinha won it in the 78th. Barça move top of the league phase on 15 points and City drop to 10th.",
+      "whenJst": "Wed Dec 9 · 05:00 JST (finished)",
       "sources": [
         {
-          "name": "UEFA",
-          "title": "Champions League Matchday 6: Key stats and what to look out for in every game",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
+          "name": "Sky Sports",
+          "title": "Barcelona 2-1 Man City: Barca underline Champions League credentials with statement win",
+          "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689"
+        },
+        {
+          "name": "TNT Sports",
+          "title": "Barcelona 2-1 Man City - UEFA Champions League result as Raphinha wins it for hosts after Erling Haaland equaliser at Camp Nou",
+          "url": "https://www.tntsports.co.uk/football/champions-league/2026-2027/fc-barcelona-manchester-city_mtc21878425/live-commentary.shtml"
         }
       ]
     },
     {
       "id": "s3",
-      "sport": "basketball",
+      "sport": "golf",
       "status": "upcoming",
-      "event": "NBA Cup semifinals: Celtics at Hawks, Spurs at Grizzlies",
-      "line": "Knockout semis are at home sites this year. Atlanta beat Boston 87-86 in the group finale, and Memphis are without leading scorer Ty Jerome (hamstring) against the Spurs. The final follows Fri Dec 11 ET at Hinkle Fieldhouse in Indianapolis.",
-      "whenJst": "Wed Dec 9 · 09:00 JST (BOS-ATL) / 11:30 JST (SAS-MEM)",
+      "event": "Grant Thornton Invitational (PGA Tour/LPGA mixed)",
+      "line": "A 16-team mixed event at Tiburón in Naples, starting with a scramble round. Nelly Korda plays with a new partner, Michael Brennan. Their first group is against defending champions Lauren Coughlin and Andrew Novak.",
+      "whenJst": "Sat Dec 12 · 00:45 JST (R1 marquee group)",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs",
-          "url": "https://espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs"
+          "name": "PGA Tour",
+          "title": "Grant Thornton Invitational 2026 Golf Leaderboard - PGA Tour - Tee Times",
+          "url": "https://www.pgatour.com/tournaments/2026/grant-thornton-invitational/R2026551/tee-times"
         },
         {
-          "name": "ESPN",
-          "title": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
-          "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+          "name": "Yahoo Sports",
+          "title": "2026 Grant Thornton Invitational tee times, how to watch first round Friday - Yahoo Sports",
+          "url": "https://sports.yahoo.com/golf/articles/2026-grant-thornton-invitational-tee-150034478.html"
         }
       ]
     },
     {
       "id": "s4",
-      "sport": "golf",
+      "sport": "soccer",
       "status": "upcoming",
-      "event": "Grant Thornton Invitational (PGA Tour/LPGA mixed teams), Tiburón GC, Naples",
-      "line": "16 mixed teams, with 25 of the world's top 60 in the field. World No. 1 Nelly Korda partners Michael Brennan, Lydia Ko pairs with Jason Day, and Coughlin/Novak defend. Round 1 tees off 9am EST Fri, and Golf Channel coverage runs 1-4pm EST.",
-      "whenJst": "Fri Dec 11 · 23:00 JST (tee-off); TV Sat Dec 12 · 03:00 JST",
+      "event": "Premier League: Man City vs Chelsea",
+      "line": "The headline game of Matchday 15, the Saturday late kickoff at the Etihad. City come into it after their midweek Champions League defeat at Barcelona, and Chelsea have been inconsistent all season.",
+      "whenJst": "Sun Dec 13 · 02:30 JST",
       "sources": [
         {
-          "name": "Golf Magic",
-          "title": "Nelly Korda and Michael Brennan headline 2026 Grant Thornton Invitational field as all 16 teams confirmed",
-          "url": "https://www.golfmagic.com/tour/pga-tour/nelly-korda-and-michael-brennan-headline-2026-grant-thornton-invitational-field-all"
-        },
-        {
-          "name": "PGA Tour",
-          "title": "Grant Thornton Invitational",
-          "url": "https://www.pgatour.com/tournaments/2026/grant-thornton-invitational/R2026551/field"
+          "name": "11v11",
+          "title": "Premier League 2026/27: Outright betting, Matchday 15 fixtures & preview - 11v11",
+          "url": "https://www.11v11.com/premier-league-2026-27-outright-betting-matchday-15-fixtures-preview/"
         }
       ]
     }

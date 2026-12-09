@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T20:10:00.000Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Thu · Dec 10 2026",
+    "editionLine": "EDITION No.577 · SYNCED 05:10 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "Agents are getting their own email addresses, phone numbers and job descriptions, and investors are funding the systems around them. The evidence on whether they produce more finished work is more mixed.",
+    "briefingTitle": "The Agent Gets a Desk",
+    "summary": "Today's through-line is that agents are being set up as workers rather than features. Google's Gemini minis get their own email and calendar, AgentPhone gives agents phone numbers, Concept onboards them like new hires, and Exa and LiteLLM raised money to serve them search and model routing. The capital under all of this is going into power that can be delivered quickly, from Giga Energy's $465M to a seed round for GPU hubs in office basements. Two reality checks: a 960-person randomized trial found coding agents led researchers to start more projects but publish no more papers, and a cheap benchmark suggests plain log search beats paid agent-memory products. Japan has strong methods in Sakana's AutoSim and Rapidus's digital-twin fab, but its biggest link to the US frontier, SoftBank, is now flashing credit stress.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 6 global, 3 Japan · 28 sources"
+  },
+  "gaps": [
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 20,
+      "frontier": 97,
+      "note": "Unchanged. Rapidus answered its 2nm delay to FY2028 with DREAM, a digital twin of its fab reportedly built with Nvidia, but it still names no customer and has published no yield data. In the US, AWS is pressing TSMC and its suppliers to expand CoWoS advanced packaging faster, a sign the capacity race keeps widening."
+    },
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 33,
+      "frontier": 97,
+      "note": "Unchanged. Sakana's AutoSim is a strong agentic method, but its searches ran largely through OpenAI's Codex harness rather than a Japanese-trained frontier model. In the US, Google is shipping Gemini 4 Neon agents and Meta cut prices on its small Muse models."
+    },
+    {
+      "label": "Depth of private risk capital for AI",
+      "jp": 13,
+      "frontier": 97,
+      "note": "Japan down 1. SoftBank, Japan's main channel into US frontier AI, saw its credit default swaps reach a 2009 high and a record spread on its perpetual bond. In the US, one day brought Exa's $500M at $7B, Giga Energy's $465M and a $41M seed for six-person Perimeter Compute."
+    },
+    {
+      "label": "AI adoption in the real economy",
+      "jp": 38,
+      "frontier": 82,
+      "note": "US up 1. Google began a worldwide rollout of Gemini 'minis', agent co-workers with their own email and calendar, across Workspace, Slack and Salesforce. A 960-person trial found free Claude Code led researchers to start more projects but publish no more papers, a reminder that more activity is not more output. Japan unchanged."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "launches",
+      "source": "CNBC",
+      "time": "Dec 9",
+      "headline": "Google Rolls Out Gemini 'Minis' Worldwide: Agent Co-Workers With Their Own Email, Calendar and Permissions That Don't Count as Paid Seats, and Admins Can Run Them on Claude",
+      "dek": "Google is selling the layer that hires and manages agents, and it earns from it even when the customer picks a rival's model.",
+      "analysis": {
+        "happening": "Starting Dec 9, Google's Gemini agent lets companies create 'minis' that each get a corporate email address, a calendar, software access and, for team minis, Drive. They start with no access at all. Minis don't count as paid seats. Gemini 4 Neon is the default model, admins can choose Claude now, and OpenAI models enter preview next week.",
+        "now": "Agents are becoming accounts with an identity, not features inside apps. That creates new problems: provisioning, audit trails and offboarding for software workers. It is also a catch-up move. BofA, citing Sensor Tower, says ChatGPT added 33M mobile daily users in November against Gemini's 6M. Google hasn't disclosed pricing for minis.",
+        "future": "If identity-bearing agents become the enterprise default, the gap is identity and access management for agents: issuing permissions, reviewing them and revoking them, which existing identity tools weren't built for. Watch whether Microsoft prices Copilot agents as seats or as usage."
+      },
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+          "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+        },
+        {
+          "name": "The Elec",
+          "title": "Google Unveils Gemini Agent for Enterprise Work",
+          "url": "https://www.thelec.net/news/articleView.html?idxno=14513"
+        },
+        {
+          "name": "The News (Pakistan)",
+          "title": "Google launches Gemini AI agents as virtual co-workers aim to outdo rivals",
+          "url": "https://www.thenews.com.pk/latest/1427020-google-launches-gemini-ai-agents-as-virtual-co-workers-aim-to-outdo-rivals"
+        }
+      ],
+      "tags": [
+        "Google",
+        "Agents",
+        "Enterprise",
+        "Identity"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "funding",
+      "source": "Fortune",
+      "time": "Dec 8-9",
+      "headline": "Menlo Pays $7B for Exa, the Search Engine Built for Agents, 3.2x Its May Price, and Kleiner Leads $24.7M for LiteLLM, the Open-Source Model Gateway Left Independent After Stripe Bought OpenRouter",
+      "dek": "Two rounds price the layers between an agent and the world: what it can look up, and which model answers each request.",
+      "analysis": {
+        "happening": "Exa raised a $500M Series D at $7B, led by Menlo Ventures, up from $2.2B in May. It reports more than $100M in ARR, 8,000 paying companies including Cursor and Cognition, and new flight and finance indexes. LiteLLM, which routes requests to 140+ model providers, raised $24.7M led by Kleiner with YC. It reports more than $25M in ARR, up 6x in a year.",
+        "now": "Exa is selling structured data that agents query, not web search for people. At roughly 70x ARR, the bet is that every specialized index becomes a product. LiteLLM is a bet on a gateway companies can host themselves, now that a payments company owns OpenRouter. Both companies' ARR is self-reported, and LiteLLM's valuation wasn't disclosed.",
+        "future": "Each new Exa vertical shows a niche a small team could index first: Japanese-language, regulatory or procurement data. Watch whether a cloud or security vendor bids for LiteLLM, and whether routing that automatically picks a cheaper model becomes a fee on the tokens it saves."
+      },
+      "sources": [
+        {
+          "name": "Fortune",
+          "title": "Exclusive: Exa, the search engine built for AI agents, secures $500 million Series D",
+          "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/"
+        },
+        {
+          "name": "Exa",
+          "title": "Exa Raises $500M Series D to Go Beyond the Web",
+          "url": "https://exa.ai/blog/announcing-series-d"
+        },
+        {
+          "name": "AIwire (HPCwire)",
+          "title": "LiteLLM Raises $24.7M to Expand Its Open-Source AI Gateway",
+          "url": "https://www.hpcwire.com/aiwire/2026/12/09/litellm-raises-24-7m-to-expand-its-open-source-ai-gateway/"
+        },
+        {
+          "name": "citybiz",
+          "title": "LiteLLM Raises $24.7M From Kleiner Perkins to Help Enterprises Control AI Spending",
+          "url": "https://www.citybiz.co/article/944047/litellm-raises-24-7m-from-kleiner-perkins-to-help-enterprises-control-ai-spending/"
+        }
+      ],
+      "tags": [
+        "Exa",
+        "LiteLLM",
+        "Menlo Ventures",
+        "Kleiner Perkins",
+        "Agent infrastructure"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "funding",
+      "source": "TechCrunch",
+      "time": "Dec 8-9",
+      "headline": "Small Rounds That Treat the Agent as the Customer: Two Brothers' AgentPhone Raises $4.5M From YC and Robinhood Ventures, General Catalyst Puts $9M Into Curium, and a16z Leads $18M for Concept",
+      "dek": "Phone numbers for agents, marketing aimed at agents that shop, and onboarding agents like new hires. Each is an early bet on infrastructure built around agents.",
+      "analysis": {
+        "happening": "AgentPhone was founded by brothers aged 25 and 21 and has no employees. It reports about 1M agent calls and texts a day and 7,500 customers, about 25% of them paying. Curium came out of stealth with $9M from General Catalyst and Nexus to help brands get chosen by shopping agents. Concept, backed by a16z, onboards its 'Operator' agent with a job description and first-week goals.",
+        "now": "The moat is often not the API. For AgentPhone, it is getting carrier approval in about 48 hours rather than weeks. For Concept, it is the company context that agents lack. These rounds are cheap, early and easy to copy. All traction figures are self-reported, Concept has published no benchmarks, and TechCrunch named no lead investor for AgentPhone.",
+        "future": "The same pattern is open in Japan. Carrier and identity rules there are stricter, and no one offers phone numbers built for agents yet. Shopping agents like STRACT's DONDO point to local demand for getting products chosen by agents. Watch for Twilio to add self-signup for agents."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+        },
+        {
+          "name": "Tech Funding News",
+          "title": "YC-backed AgentPhone, founded by two Gen Z brothers, raises $4.5M after six months of doubling revenue",
+          "url": "https://techfundingnews.com/yc-backed-agentphone-founded-by-two-gen-z-brothers-raises-4-5m-after-six-months-of-doubling-revenue/"
+        },
+        {
+          "name": "Business Wire via Yahoo Finance",
+          "title": "Curium Emerges from Stealth with $9M from General Catalyst and Nexus to Help Brands Win Buying Decisions Made on AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/curium-emerges-stealth-9m-general-150000448.html"
+        },
+        {
+          "name": "TechCrunch",
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+        }
+      ],
+      "tags": [
+        "AgentPhone",
+        "Curium",
+        "Concept",
+        "Seed",
+        "Y Combinator",
+        "a16z"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "hardware",
+      "source": "Bloomberg",
+      "time": "Dec 9",
+      "headline": "Power-First Compute Gets Funded at Both Ends: Ex-Bitcoin Miner Giga Energy Raises $465M at a Reported $1.93B, and Prelude Leads a $41M Seed for Perimeter Compute's GPU Hubs in Office Basements",
+      "dek": "The scarce asset is power that is already connected, not GPUs, and investors are paying for anyone who can skip the multi-year wait for a grid connection.",
+      "analysis": {
+        "happening": "Giga Energy's Series B is $155M of equity, led by CIV with Lowercarbon and Prologis Ventures, plus $310M of debt. It claims 14 sites with utility-approved power and a 60MW Texas campus on a $1B 10-year lease. Perimeter has six staff. Jane Street joined its seed. It puts inference GPUs in buildings with 0.5-20MW of unused capacity and shares revenue with landlords.",
+        "now": "Two-thirds of Giga's raise is debt, so investors are treating it as infrastructure, not software. Perimeter's pitch is delivery in weeks. Caveats: Bitcoin was 87% of Giga's 2025 revenue, and its gigawatt targets are projections. At about $35M per megawatt of equipment, Perimeter's seed covers roughly one site, so its first debt facility is the real test.",
+        "future": "Watch whether Giga's debt is repriced the way GPU leases were, and whether Perimeter names landlords. The Japan angle: Tokyo's power-constrained office floors and underused regional factories fit Perimeter's model, and no Japanese startup is doing this yet."
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "title": "Modular Data Center Startup Giga Energy Raises $465 Million",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million"
+        },
+        {
+          "name": "Blockspace",
+          "title": "Giga Energy raises $465 million at $1.93 billion valuation",
+          "url": "https://blockspace.media/insight/giga-energy-series-b-financing/"
+        },
+        {
+          "name": "Pulse 2.0",
+          "title": "Perimeter Compute Raises $41 Million Seed Funding To Turn Existing Buildings Into AI Data Centers",
+          "url": "https://pulse2.com/perimeter-compute-raises-41-million-seed-funding-to-turn-existing-buildings-into-ai-data-centers/"
+        },
+        {
+          "name": "Latitude Media",
+          "title": "Perimeter Compute turn spare office power into edge AI data centers",
+          "url": "https://www.latitudemedia.com/news/perimeter-compute-turn-spare-office-power-into-edge-ai-data-centers/"
+        }
+      ],
+      "tags": [
+        "Data Centers",
+        "Power",
+        "Giga Energy",
+        "Perimeter Compute",
+        "Inference"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "research",
+      "source": "Anthropic",
+      "time": "Dec 8-9",
+      "headline": "In a 960-Researcher Randomized Trial, Free Claude Code Led Social Scientists to Start 14% More Projects but Publish No More Papers After Six Months",
+      "dek": "This is the first randomized test of coding agents in science, and it found that writing code was not what held researchers back.",
+      "analysis": {
+        "happening": "An Anthropic Institute working paper, funded by MIT Sloan, randomly gave 400 of 960 quantitative social scientists two months of Claude Max with Claude Code. That group started 14% more empirical projects, but did not submit or post significantly more papers. Researchers who adopted it early without randomization showed 27% more papers, which suggests self-selection.",
+        "now": "This is a useful check on claims that AI will automate science. Participants said access to data and writing were their real constraints, not coding. Caveats: six months is short, the paper has one Anthropic author, and projects started may still turn into papers later.",
+        "future": "The gap to build into is what agents haven't solved: getting access to data, cleaning it, and writing up research. Watch the 12-month follow-up. The same test applies to any agent deployment: count finished output, not more activity."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Coding agents in the social sciences (randomized trial)",
+          "url": "https://www.anthropic.com/research/social-science-rct"
+        },
+        {
+          "name": "The Next Web",
+          "title": "Anthropic trial finds Claude Code sparked more projects, not more papers",
+          "url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "AI for Science",
+        "Productivity",
+        "RCT"
+      ]
+    },
+    {
+      "id": "g6",
+      "region": "global",
+      "cat": "research",
+      "source": "Hatchery",
+      "time": "Dec 2-9",
+      "headline": "'The Bitter Lesson for Agent Memory': Letting an Agent SQL-Search Its Own Raw Logs Scored 85.7% for $4.73, Beating Mem0's 70.7% for $96",
+      "dek": "An open benchmark argues that dedicated memory layers lose information by compressing it when it's saved, and the post drew 707 points on Hacker News this week.",
+      "analysis": {
+        "happening": "Arjun Kumar gave agents SQL and full-text (FTS5) search over their own event logs. The setup is published in the clavia-labs/agent-memory-benchmarks repo. On the 600-task DolphinBench, raw logs scored 85.7% for $4.73, Graphon 84.0% for $11.84, and Mem0 70.7% for $96.21. Scores rose with stronger models, and wiki-style summarizing helped only weaker ones.",
+        "now": "For a builder, this argues for SQLite or Postgres full-text search over your agent's logs instead of a paid memory vendor. It is cheaper and should improve as models do. Caveats: the author sells a benchmarking service, DolphinBench is not an established benchmark, and the results aren't peer-reviewed.",
+        "future": "Watch whether funded memory startups publish their own benchmarks in response, and whether agent frameworks ship 'log plus search' as the default. It takes about an afternoon to try on an AWS or Postgres stack."
+      },
+      "sources": [
+        {
+          "name": "Hatchery",
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        },
+        {
+          "name": "Hacker News",
+          "title": "The bitter lesson for agent memory",
+          "url": "https://news.ycombinator.com/item?id=50779419"
+        }
+      ],
+      "tags": [
+        "Agent Memory",
+        "Benchmarks",
+        "Builder Pattern",
+        "Open Source"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "research",
+      "source": "arXiv / AlphaSignal",
+      "time": "Dec 9",
+      "headline": "Sakana AI Open-Sources AutoSim, Coding Agents That Write Readable Physics Simulators From Data and Win 9 of 20 Long-Horizon Benchmarks, but It Runs on OpenAI's Codex Harness",
+      "dek": "Japan's best-funded lab ships a tool builders can install today and enters the US-led race for agents that do research.",
+      "analysis": {
+        "happening": "AutoSim, described in arXiv paper 2612.11280, has agents search over equations, boundary rules and discretizations until a simulation matches observed data. It is best on 9 of 20 datasets at the longest forecast horizon, beating FNO, U-Net, PySR and Sakana's own ShinkaEvolve. Pilots include JAMSTEC El Niño models and a robotic finger. It installs via npm and Julia.",
+        "now": "Unlike a neural network's weights, the output is code an engineer can inspect, which matters to manufacturers. Against the US frontier, Sakana competes on method, not compute. The searches mostly ran Sakana's model through OpenAI's Codex harness, and Sakana publishes token counts but not dollar costs. ShinkaEvolve still wins at short horizons.",
+        "future": "There is room to build a service that writes inspectable simulator code for Japanese factories' materials, fluids and robots. That is something Japan could own instead of renting from the US. Watch whether JAMSTEC or industrial users adopt it."
+      },
+      "sources": [
+        {
+          "name": "AlphaSignal",
+          "title": "Sakana AI's AutoSim Turns Raw Observations Into Readable Physics Simulation Code",
+          "url": "https://alphasignal.ai/news/sakana-ai-s-autosim-turns-raw-observations-into-readable-physics-simulation-code"
+        },
+        {
+          "name": "arXiv",
+          "title": "Programmatic Discovery of Physical Dynamics",
+          "url": "https://arxiv.org/pdf/2612.11280"
+        },
+        {
+          "name": "i10X News",
+          "title": "Sakana AI AutoSim: Coding Agents Write Physics Simulators From Data",
+          "url": "https://i10x.ai/news/sakana-ai-autosim-coding-agents-write-physics-simulators-from-data"
+        }
+      ],
+      "tags": [
+        "Sakana AI",
+        "Agents",
+        "Open Source",
+        "AI for Science"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "The Japan Times",
+      "time": "Dec 9",
+      "headline": "Rapidus Opens SEMICON Japan With 'DREAM', a Digital Twin of Its Chitose Fab, Six Days After Pushing AI-Grade 2nm to FY2028, and Still Names No Customer",
+      "dek": "Japan's 2nm hopeful answered a schedule slip with software, while TSMC has been shipping 2nm commercially since late 2025.",
+      "analysis": {
+        "happening": "CEO Atsuyoshi Koike unveiled DREAM (Digital Reinvention Engine for Autonomous Manufacturing). It is a virtual replica of the IIM-1 fab where customer designs and process recipes are tuned together before real wafers run. Nikkei reports it is built with Nvidia. On Dec 3, Rapidus delayed high-performance 2nm AI chips to FY2028 or later. It has ¥1.72T of the roughly ¥5T it says it needs.",
+        "now": "Rapidus's pitch is fast turnaround, not scale, so a virtual fab fits. But it has published no yield or cycle-time data and named no customer. Nvidia's role appears only in press reports. For AI-grade 2nm, the gap with TSMC is now about 2-3 years.",
+        "future": "Watch for the first named DREAM customer and the next ¥150B government equity tranche, due for review before April 2027. Fab digital-twin and yield-AI software is a niche Japanese startups could sell into Rapidus and its 37-member ecosystem."
+      },
+      "sources": [
+        {
+          "name": "The Japan Times",
+          "title": "Rapidus developing digital twin for Chitose semiconductor plant",
+          "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/koike-rapidus-semicon/"
+        },
+        {
+          "name": "AI Weekly",
+          "title": "Rapidus Taps Nvidia for AI Virtual Fab After 2nm Delay",
+          "url": "https://aiweekly.co/alerts/rapidus-taps-nvidia-for-ai-virtual-fab-after-2nm-delay"
+        },
+        {
+          "name": "Chip Dispatch",
+          "title": "Rapidus Delays 2nm AI Chip Production to Fiscal 2028",
+          "url": "https://chipdispatch.com/articles/rapidus-delays-high-performance-2nm-ai-chips-to-fiscal-or-later"
+        }
+      ],
+      "tags": [
+        "Rapidus",
+        "SEMICON Japan",
+        "Nvidia",
+        "Digital Twin"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "funding",
+      "source": "Bloomberg",
+      "time": "Dec 9",
+      "headline": "SoftBank's Perpetual Bond Spread Hits a Record ~1,609bp and Its CDS Reaches a 2009 High as Credit Markets Price Risk on Its $64.6B OpenAI Bet",
+      "dek": "Japan's biggest exposure to the US frontier is now also its biggest source of AI credit risk.",
+      "analysis": {
+        "happening": "SoftBank's five-year credit default swaps reached about 585bp on Dec 5, the highest since August 2009. On Dec 9, the spread on its $1.75B dollar perpetual bond widened more than 500bp in a week to about 1,609bp, on doubts it will be redeemed at the July 2027 call date. Reports link this to slowing OpenAI revenue growth against about $64.6B invested for roughly 13%.",
+        "now": "Japan's stake in US frontier AI runs mostly through one balance sheet, so when OpenAI growth wobbles, Tokyo's AI trade wobbles too. The stock rebounded 7.1% as short sellers covered: shareholders are pricing hope while bondholders price stress. Wide credit spreads are not a default.",
+        "future": "Watch how SoftBank raises money: asset sales, margin loans or debt backed by its Arm shares, and any signal on the July 2027 call. A credit squeeze would push Japanese AI capital toward domestic bets like Sakura Internet and Rapidus."
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "title": "SoftBank Perpetual Bond Spread Hits Record on Redemption Doubts",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/softbank-perpetual-bond-spread-hits-high-on-redemption-concerns"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "SoftBank's Credit Risk Hits a 17-Year High. Is the OpenAI Bet Souring?",
+          "url": "https://finance.yahoo.com/markets/options/articles/softbanks-credit-risk-hits-17-074922814.html"
+        },
+        {
+          "name": "TokenPost",
+          "title": "SoftBank Credit Risk Hits Highest Level Since August 2009",
+          "url": "https://www.tokenpost.com/news/investing/70081"
+        }
+      ],
+      "tags": [
+        "SoftBank",
+        "OpenAI",
+        "Credit",
+        "Public Markets"
+      ]
+    }
+  ]
+}
