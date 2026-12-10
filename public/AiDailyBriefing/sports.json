@@ -1,80 +1,105 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:10:15.000Z",
-  "dateLabel": "Thu · Dec 10 2026",
+  "generatedAt": "2026-12-10T20:08:22.862Z",
+  "dateLabel": "Fri · Dec 11 2026",
   "items": [
     {
       "id": "s1",
       "sport": "soccer",
-      "status": "live",
-      "event": "UCL MD6: Arsenal vs Real Madrid",
-      "line": "Under way at the Emirates. Madrid arrived top of the league phase on a perfect 15 points, and Arsenal seventh on 11 and without Saka. Arsenal need the points to stay in the top eight. It is a rematch of their 2025 quarter-final, which Arsenal won 5-1 on aggregate.",
-      "whenJst": "Thu Dec 10 · 05:00 JST (live now)",
+      "status": "upcoming",
+      "event": "Serie A: Lazio vs Roma (Derby della Capitale)",
+      "line": "The first Rome derby of the season is also first against second. Lazio lead on 35 points and Roma are second on 33, and both are still unbeaten after 13 games. Napoli vs Milan follows on Mon at 04:45 JST.",
+      "whenJst": "Sun Dec 13 · 20:30 JST",
       "sources": [
         {
           "name": "ESPN",
-          "title": "Arsenal vs. Real Madrid (Dec 9, 2026) Live Score - ESPN",
-          "url": "https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal"
+          "title": "Lazio vs. AS Roma (Dec 13, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401875007/as-roma-lazio"
         },
         {
-          "name": "Sky Sports",
-          "title": "Arsenal vs Real Madrid LIVE! Champions League lineups, match updates, news, score and analysis",
-          "url": "https://www.skysports.com/football/live-blog/13621995/arsenal-vs-real-madrid-live-champions-league-lineups-match-updates-news-score-and-analysis"
+          "name": "Football Italia",
+          "title": "AS Roma and Lazio prepare for crucial Derby della Capitale",
+          "url": "https://football-italia.net/roma-lazio-prepare-crucial-derby-capitale/amp/"
+        },
+        {
+          "name": "Football Italia",
+          "title": "The best football games in Italy in December 2026",
+          "url": "https://football-italia.net/the-best-football-games-italy-december-2026/"
         }
       ]
     },
     {
       "id": "s2",
       "sport": "soccer",
-      "status": "result",
-      "event": "UCL MD6: Barcelona 2-1 Man City",
-      "line": "Barcelona won without Yamal, Pedri and De Jong. Fermín López scored first, Haaland equalised in the 73rd minute and Raphinha won it in the 78th. Barça move top of the league phase on 15 points and City drop to 10th.",
-      "whenJst": "Wed Dec 9 · 05:00 JST (finished)",
+      "status": "upcoming",
+      "event": "Premier League: Manchester City vs Chelsea",
+      "line": "Man City are second, 4 points behind leaders Arsenal (27 to 31). They host Xabi Alonso's Chelsea, who look to be recovering and recently beat Liverpool. Arsenal play Bournemouth on Sunday at 23:00 JST.",
+      "whenJst": "Sun Dec 13 · 02:30 JST",
       "sources": [
         {
-          "name": "Sky Sports",
-          "title": "Barcelona 2-1 Man City: Barca underline Champions League credentials with statement win",
-          "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689"
+          "name": "ESPN",
+          "title": "Man City vs. Chelsea (Dec 12, 2026) Odds and Spread - ESPN",
+          "url": "https://www.espn.com/soccer/odds/_/gameId/401878742"
         },
         {
-          "name": "TNT Sports",
-          "title": "Barcelona 2-1 Man City - UEFA Champions League result as Raphinha wins it for hosts after Erling Haaland equaliser at Camp Nou",
-          "url": "https://www.tntsports.co.uk/football/champions-league/2026-2027/fc-barcelona-manchester-city_mtc21878425/live-commentary.shtml"
+          "name": "Sky Sports",
+          "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
+          "url": "https://www.skysports.com/football/news/13621754/premier-league-predictions-and-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more"
+        },
+        {
+          "name": "Premier League",
+          "title": "Manchester City vs Chelsea Match Preview & Report",
+          "url": "https://www.premierleague.com/en/match/2645343/manchester-city-vs-chelsea"
         }
       ]
     },
     {
       "id": "s3",
-      "sport": "golf",
-      "status": "upcoming",
-      "event": "Grant Thornton Invitational (PGA Tour/LPGA mixed)",
-      "line": "A 16-team mixed event at Tiburón in Naples, starting with a scramble round. Nelly Korda plays with a new partner, Michael Brennan. Their first group is against defending champions Lauren Coughlin and Andrew Novak.",
-      "whenJst": "Sat Dec 12 · 00:45 JST (R1 marquee group)",
+      "sport": "tennis",
+      "status": "live",
+      "event": "Next Gen ATP Finals (Reggio Calabria): Rei Sakamoto",
+      "line": "Japan's Rei Sakamoto, the No. 3 seed, lost his opener to Kumstat, then beat Basile 4-3 4-2 4-1 to stay alive in the Blue Group. His last round-robin match is against 17-year-old Moise Kouame, likely for a semi-final place. The final is Mon at 04:00 JST.",
+      "whenJst": "Fri Dec 11 · 22:00 or Sat 03:30 JST (session TBC) · Final Mon Dec 14 04:00 JST",
       "sources": [
         {
-          "name": "PGA Tour",
-          "title": "Grant Thornton Invitational 2026 Golf Leaderboard - PGA Tour - Tee Times",
-          "url": "https://www.pgatour.com/tournaments/2026/grant-thornton-invitational/R2026551/tee-times"
+          "name": "ATP Tour",
+          "title": "Next Gen ATP Finals 2026: Draws, Dates, History & All You Need To Know",
+          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
         },
         {
-          "name": "Yahoo Sports",
-          "title": "2026 Grant Thornton Invitational tee times, how to watch first round Friday - Yahoo Sports",
-          "url": "https://sports.yahoo.com/golf/articles/2026-grant-thornton-invitational-tee-150034478.html"
+          "name": "ATP Tour",
+          "title": "What is the Next Gen ATP Finals schedule?",
+          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
+        },
+        {
+          "name": "Tennis Temple",
+          "title": "Rei Sakamoto bounces back for first win at Next Gen ATP Finals",
+          "url": "https://en.tennistemple.com/actu/rei-sakamoto-bounces-back-for-first-win-at-next/uFOsR"
         }
       ]
     },
     {
       "id": "s4",
-      "sport": "soccer",
+      "sport": "golf",
       "status": "upcoming",
-      "event": "Premier League: Man City vs Chelsea",
-      "line": "The headline game of Matchday 15, the Saturday late kickoff at the Etihad. City come into it after their midweek Champions League defeat at Barcelona, and Chelsea have been inconsistent all season.",
-      "whenJst": "Sun Dec 13 · 02:30 JST",
+      "event": "Grant Thornton Invitational (PGA Tour + LPGA mixed teams, Naples FL)",
+      "line": "16 two-person teams, each pairing a PGA Tour pro with an LPGA pro, play three rounds with no cut: scramble, then foursomes, then modified four-ball. Pairs include Nelly Korda with Michael Brennan and Lydia Ko with Blades Brown.",
+      "whenJst": "R1 TV Sat Dec 12 · 03:00 JST · Final round Mon Dec 14 · 03:00–06:00 JST",
       "sources": [
         {
-          "name": "11v11",
-          "title": "Premier League 2026/27: Outright betting, Matchday 15 fixtures & preview - 11v11",
-          "url": "https://www.11v11.com/premier-league-2026-27-outright-betting-matchday-15-fixtures-preview/"
+          "name": "Golf.com",
+          "title": "2026 Grant Thornton Invitational: TV schedule, streaming, how to watch, tee times",
+          "url": "https://golf.com/news/2026-grant-thornton-invitational-tv-schedule-watch/"
+        },
+        {
+          "name": "PGA Tour",
+          "title": "Grant Thornton Invitational",
+          "url": "https://www.pgatour.com/tournaments/2026/grant-thornton-invitational/R2026551/field"
+        },
+        {
+          "name": "GolfMagic",
+          "title": "Grant Thornton Invitational 2026: Teams, format and prize money after late withdrawals",
+          "url": "https://www.golfmagic.com/tour/pga-tour/grant-thornton-invitational-2026-teams-format-and-prize-money-after-late-withdrawals"
         }
       ]
     }
