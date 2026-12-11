@@ -1,30 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T20:08:22.862Z",
-  "dateLabel": "Fri · Dec 11 2026",
+  "generatedAt": "2026-12-11T20:11:04.000Z",
+  "dateLabel": "Sat · Dec 12 2026",
   "items": [
     {
       "id": "s1",
-      "sport": "soccer",
+      "sport": "basketball",
       "status": "upcoming",
-      "event": "Serie A: Lazio vs Roma (Derby della Capitale)",
-      "line": "The first Rome derby of the season is also first against second. Lazio lead on 35 points and Roma are second on 33, and both are still unbeaten after 13 games. Napoli vs Milan follows on Mon at 04:45 JST.",
-      "whenJst": "Sun Dec 13 · 20:30 JST",
+      "event": "NBA Cup final: Spurs vs Celtics (Hinkle Fieldhouse, Indianapolis)",
+      "line": "The Spurs (20-5, best record in the league) are in their second straight Cup final and face a Celtics side playing their first. Wembanyama scored 35 in the semifinal but is listed as questionable, and Dylan Harper left that game early.",
+      "whenJst": "Sat Dec 12 · 10:00 JST",
       "sources": [
         {
+          "name": "NBA.com",
+          "title": "5 things to watch in Spurs-Celtics Emirates NBA Cup Championship",
+          "url": "https://www.nba.com/news/emirates-nba-cup-championship-celtics-spurs-5-things-to-watch"
+        },
+        {
           "name": "ESPN",
-          "title": "Lazio vs. AS Roma (Dec 13, 2026) Live Score - ESPN",
-          "url": "https://www.espn.com/soccer/match/_/gameId/401875007/as-roma-lazio"
-        },
-        {
-          "name": "Football Italia",
-          "title": "AS Roma and Lazio prepare for crucial Derby della Capitale",
-          "url": "https://football-italia.net/roma-lazio-prepare-crucial-derby-capitale/amp/"
-        },
-        {
-          "name": "Football Italia",
-          "title": "The best football games in Italy in December 2026",
-          "url": "https://football-italia.net/the-best-football-games-italy-december-2026/"
+          "title": "Pritchard, Wembanyama and more: Bets to make for the Spurs-Celtics NBA Cup Final",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50753335/nba-cup-betting-advice-odds-spurs-celtics-props-lines"
         }
       ]
     },
@@ -32,74 +27,49 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "Premier League: Manchester City vs Chelsea",
-      "line": "Man City are second, 4 points behind leaders Arsenal (27 to 31). They host Xabi Alonso's Chelsea, who look to be recovering and recently beat Liverpool. Arsenal play Bournemouth on Sunday at 23:00 JST.",
+      "event": "Premier League: Man City vs Chelsea (Etihad)",
+      "line": "Second-placed City (27 pts) come in after losing to Barcelona in the Champions League in midweek. Chelsea (22 pts) arrive in form after wins over Crystal Palace and Liverpool. This is the headline game of Matchweek 15.",
       "whenJst": "Sun Dec 13 · 02:30 JST",
       "sources": [
         {
           "name": "ESPN",
-          "title": "Man City vs. Chelsea (Dec 12, 2026) Odds and Spread - ESPN",
-          "url": "https://www.espn.com/soccer/odds/_/gameId/401878742"
+          "title": "Man City vs. Chelsea team news, injury updates",
+          "url": "https://www.espn.com/soccer/story/_/id/50740391/manchester-city-vs-chelsea-team-news-injury-updates"
         },
         {
           "name": "Sky Sports",
-          "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
-          "url": "https://www.skysports.com/football/news/13621754/premier-league-predictions-and-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more"
-        },
-        {
-          "name": "Premier League",
-          "title": "Manchester City vs Chelsea Match Preview & Report",
-          "url": "https://www.premierleague.com/en/match/2645343/manchester-city-vs-chelsea"
+          "title": "Premier League fixtures on Sky Sports: Arsenal vs Man Utd, north London derby and Man City vs Chelsea live in December",
+          "url": "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
         }
       ]
     },
     {
       "id": "s3",
-      "sport": "tennis",
-      "status": "live",
-      "event": "Next Gen ATP Finals (Reggio Calabria): Rei Sakamoto",
-      "line": "Japan's Rei Sakamoto, the No. 3 seed, lost his opener to Kumstat, then beat Basile 4-3 4-2 4-1 to stay alive in the Blue Group. His last round-robin match is against 17-year-old Moise Kouame, likely for a semi-final place. The final is Mon at 04:00 JST.",
-      "whenJst": "Fri Dec 11 · 22:00 or Sat 03:30 JST (session TBC) · Final Mon Dec 14 04:00 JST",
+      "sport": "golf",
+      "status": "upcoming",
+      "event": "Grant Thornton Invitational final round (mixed PGA/LPGA teams, Tiburon GC, Naples)",
+      "line": "In this 54-hole mixed team event, the final round is modified fourball. World No 1 Nelly Korda plays with Michael Brennan, and defending champions Novak/Coughlin are trying to become the first team to win it twice in a row.",
+      "whenJst": "Sun Dec 13 · 23:30 JST",
       "sources": [
         {
-          "name": "ATP Tour",
-          "title": "Next Gen ATP Finals 2026: Draws, Dates, History & All You Need To Know",
-          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
-        },
-        {
-          "name": "ATP Tour",
-          "title": "What is the Next Gen ATP Finals schedule?",
-          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
-        },
-        {
-          "name": "Tennis Temple",
-          "title": "Rei Sakamoto bounces back for first win at Next Gen ATP Finals",
-          "url": "https://en.tennistemple.com/actu/rei-sakamoto-bounces-back-for-first-win-at-next/uFOsR"
+          "name": "Sky Sports",
+          "title": "Grant Thornton Invitational: Format, field, schedule as Nelly Korda again headlines mixed LPGA Tour and PGA Tour team event",
+          "url": "https://skysports.com/golf/news/13622311/grant-thornton-invitational-format-field-schedule-as-nelly-korda-again-headlines-mixed-lpga-tour-and-pga-tour-team-event"
         }
       ]
     },
     {
       "id": "s4",
-      "sport": "golf",
+      "sport": "soccer",
       "status": "upcoming",
-      "event": "Grant Thornton Invitational (PGA Tour + LPGA mixed teams, Naples FL)",
-      "line": "16 two-person teams, each pairing a PGA Tour pro with an LPGA pro, play three rounds with no cut: scramble, then foursomes, then modified four-ball. Pairs include Nelly Korda with Michael Brennan and Lydia Ko with Blades Brown.",
-      "whenJst": "R1 TV Sat Dec 12 · 03:00 JST · Final round Mon Dec 14 · 03:00–06:00 JST",
+      "event": "FIFA Intercontinental Cup final: PSG vs Challenger Cup winner (Ahmad Bin Ali Stadium, Qatar)",
+      "line": "Champions League holder PSG defend the world club title they won in 2025. Their opponent is the winner of Saturday's Challenger Cup in Doha, where Mamelodi Sundowns play the Derby of the Americas winner (Sun Dec 13 · 02:00 JST).",
+      "whenJst": "Thu Dec 17 · 01:00 JST",
       "sources": [
         {
-          "name": "Golf.com",
-          "title": "2026 Grant Thornton Invitational: TV schedule, streaming, how to watch, tee times",
-          "url": "https://golf.com/news/2026-grant-thornton-invitational-tv-schedule-watch/"
-        },
-        {
-          "name": "PGA Tour",
-          "title": "Grant Thornton Invitational",
-          "url": "https://www.pgatour.com/tournaments/2026/grant-thornton-invitational/R2026551/field"
-        },
-        {
-          "name": "GolfMagic",
-          "title": "Grant Thornton Invitational 2026: Teams, format and prize money after late withdrawals",
-          "url": "https://www.golfmagic.com/tour/pga-tour/grant-thornton-invitational-2026-teams-format-and-prize-money-after-late-withdrawals"
+          "name": "FIFA",
+          "title": "Match schedule announced for FIFA Intercontinental Cup Qatar 2026™",
+          "url": "https://inside.fifa.com/news/match-schedule-announced-ntercontinental-cup-qatar-2026"
         }
       ]
     }
