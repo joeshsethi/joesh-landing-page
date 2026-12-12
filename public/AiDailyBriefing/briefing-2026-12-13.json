@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T20:09:21.000Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Sun · Dec 13 2026",
+    "editionLine": "EDITION No.580 · SYNCED 05:09 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "The AI build-out is pushing its risk onto someone else's balance sheet: chipmakers now guarantee customers' leases, grid operators audit phantom demand, and AI labs publish proofs that nobody has checked.",
+    "briefingTitle": "Who's Holding the Risk?",
+    "summary": "Today's through-line is that AI's risk is moving onto whoever is willing to carry it. Broadcom expects to guarantee about $50B of customers' lease value by end-FY2027, and Nvidia's late 10-Q shows $118B. Meanwhile Texas found that 286 of 429 proposed data centres have no customer. At the model layer, OpenAI posted unreviewed AI-written proofs of abc and Riemann claims, and Chinese labs are quietly pulling back day-zero open weights. That makes checking the work, through graded data, verification and cost control, the layer where early money and Japanese firms are both heading.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 5 global, 4 Japan · 31 sources"
+  },
+  "gaps": [
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 20,
+      "frontier": 97,
+      "note": "Unchanged. Rapidus showed a 600mm panel chiplet with eight HBM stacks, which is a credible packaging bid, but it is a demo with no yield data or customer. 2nm volume is still H2 FY2027 at the earliest, and AI-grade 2nm is FY2028."
+    },
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 32,
+      "frontier": 97,
+      "note": "Japan down 1. NEC now treats its in-house cotomi as one routing option alongside Anthropic models and won't open its weights. In the US, OpenAI and Anthropic are racing to claim AI-written proofs of open conjectures."
+    },
+    {
+      "label": "Depth of private risk capital for AI",
+      "jp": 13,
+      "frontier": 95,
+      "note": "Unchanged. Japan's week: Robotruck raised ¥2.2B, ¥1.5B of it bank loans, and Digross raised ¥300M. In the US, Rogo raised $400M at $3.75B and Tacit Labs got $48M from Sequoia and a16z. US neocloud converts trading near 46 cents is a warning, not a shortage."
+    },
+    {
+      "label": "AI adoption in the real economy",
+      "jp": 38,
+      "frontier": 84,
+      "note": "Japan up 1. NEC's internal token bill ran several times over budget, and Cognition says Devin's Japan enterprise revenue grew 9x. Both show real use, though on US agents. A government report puts generative-AI use at 86.4% of Japanese firms vs 90.9% in the US."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "hardware",
+      "source": "The Motley Fool",
+      "time": "Dec 10",
+      "headline": "Broadcom Expects Its Guarantees on Customers' AI Leases to Grow From $1.5B to About $50B by End-FY2027, More Than Its $45.3B Free Cash Flow, as Nvidia's Late 10-Q Shows $118B of Guarantee Exposure",
+      "dek": "Both of the biggest AI chip suppliers now stand behind their customers' data-centre leases, taking on credit risk that banks and bond buyers are pulling back from.",
+      "analysis": {
+        "happening": "Broadcom reported $22.3B of Q4 AI revenue (up 245%) and raised its FY27 AI target to $125B. Its CFO said residual-value guarantees on customers' five-year compute leases will rise from $1.5B to about $50B. Nvidia's 10-Q lists $118B of maximum guarantee exposure, $105B of it for SB Energy's OpenAI campus in Ohio.",
+        "now": "Part of the chip revenue now depends on the chipmakers' own balance sheets, which amounts to vendor financing. Caveat: Broadcom says it is 'neither lender nor borrower' and expects payouts to be de minimis. Nvidia says it has paid nothing so far. These are maximum exposures, not losses.",
+        "future": "Watch whether lenders begin treating chipmaker guarantees as collateral, whether footnotes name the lessees, and whether AMD or Marvell offer similar terms to win business. A single guarantee being called would reprice every AI-capex model built on these leases."
+      },
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "title": "Broadcom (AVGO) Q4 2026 Earnings Call Transcript",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/10/broadcom-avgo-q4-2026-earnings-call-transcript/"
+        },
+        {
+          "name": "Seeking Alpha",
+          "title": "Broadcom: Strong Earnings, But The $50 Billion Risk Remains (NASDAQ:AVGO)",
+          "url": "https://seekingalpha.com/article/4977066-broadcom-strong-earnings-but-the-50-billion-risk-remains"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "NVIDIA trims neocloud commitments, ups data center guarantees to $118 billion: NVIDIA Q3 earnings",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-trims-neocloud-commitments-ups-203454654.html"
+        },
+        {
+          "name": "SEC EDGAR",
+          "title": "NVIDIA CORP - Form 10-Q - FY2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+        }
+      ],
+      "tags": [
+        "Broadcom",
+        "Nvidia",
+        "Vendor financing",
+        "Capex"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "hardware",
+      "source": "ERCOT",
+      "time": "Dec 10",
+      "headline": "Texas's Grid Census Finds 286 of 429 Proposed Data Centres Have No Customer, Holding About 108GW of Requested Load Against a 91.1GW All-Time Peak, as ERCOT Cuts 18 Projects Worth 11.2GW",
+      "dek": "For the first time, an official audit puts numbers on how much of the AI power queue is speculative.",
+      "analysis": {
+        "happening": "ERCOT surveyed more than 400 developers. Of 429 facilities, 286 report no contracted end user, and together they hold about 61% of the 177.4GW requested. In the Batch Zero audit, 234 of 252 projects (155.6GW) qualified and 18 (about 11.2GW) were removed. Planned capex totals about $4.0T, with about $214B of public incentives attached.",
+        "now": "Grid queues overstate real AI demand, so power-scarcity models built on them run hot. ERCOT itself calls the numbers 'an upper bound'. Fortune tied the report to this week's global selloff over AI financing. For builders, contracted sites with power now carry a premium. Caveat: the figures are developer-reported, not audited.",
+        "future": "Developers are notified by Dec 14 and the PUCT discusses the reports Dec 17. Watch whether Virginia, Malaysia and Australia, all tightening their rules, adopt Texas's 'show me the customer' test."
+      },
+      "sources": [
+        {
+          "name": "ERCOT",
+          "title": "ERCOT Publishes Data Center State and Community Impact Report and Batch Zero Eligibility Verification Report",
+          "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data"
+        },
+        {
+          "name": "MLQ.ai",
+          "title": "ERCOT: 286 of 429 Texas data centers seeking power have no customer yet",
+          "url": "https://mlq.ai/news/ercot-286-of-429-texas-data-centers-seeking-power-have-no-customer-yet/"
+        },
+        {
+          "name": "Fortune",
+          "title": "Brutal global selloff in stocks over doubts about AI financing as Texas reports a majority of proposed data centers don't have actual customers",
+          "url": "https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers/"
+        }
+      ],
+      "tags": [
+        "Power",
+        "ERCOT",
+        "Texas",
+        "Data centers"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "research",
+      "source": "Let's Data Science",
+      "time": "Dec 12",
+      "headline": "OpenAI Posts Unreviewed AI-Written Proofs of the abc Conjecture, Schanuel's Conjecture and the Extended Riemann Hypothesis, Five Days After an Anthropic Mathematician Claimed abc With Claude",
+      "dek": "Twelve manuscripts from an unnamed internal model went into OpenAI's public math repo. Lean checks reportedly cover the headline statements, but no outside mathematician has reviewed any of them.",
+      "analysis": {
+        "happening": "On Dec 11-12 OpenAI added 12 manuscripts to github.com/openai/math, bringing the repo to 748. They claim abc over every number field with an explicit bound, Schanuel's conjecture (including the algebraic independence of e and π), and the extended Riemann hypothesis. OpenAI says about 42% of top-line results are formalized in Lean.",
+        "now": "This is a race to claim priority. Anthropic's Levent Alpöge claimed abc with Claude on Dec 7 but has shown only Lean statements with placeholder proofs. Caveat: OpenAI calls the papers 'raw research data' that 'could have issues'. Lean only checks the formal statement, not whether that statement matches the real conjecture.",
+        "future": "Watch for experts checking whether the Lean statements faithfully encode abc and RH. The gap this opens is checking the checker: auditing formal statements and reviewing autoformalizations, which is a niche service a builder could enter now."
+      },
+      "sources": [
+        {
+          "name": "Let's Data Science",
+          "title": "OpenAI posts unreviewed manuscript claiming proof of abc conjecture",
+          "url": "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be"
+        },
+        {
+          "name": "The Defiant",
+          "title": "OpenAI Posts 12 Math Preprints, Including a Riemann Claim",
+          "url": "https://thedefiant.io/frontier/ai/openai-posts-12-math-preprints-including-a-riemann-claim"
+        },
+        {
+          "name": "MLQ.ai",
+          "title": "OpenAI posts claimed proofs of Schanuel's and abc conjectures",
+          "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/"
+        },
+        {
+          "name": "Let's Data Science",
+          "title": "Anthropic's Alpöge claims Claude-assisted proofs of abc and Vojta conjectures",
+          "url": "https://letsdatascience.com/news/anthropics-alpoge-claims-claude-assisted-proofs-of-abc-and-v-bac5842a"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Math",
+        "Lean",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "launches",
+      "source": "Artificial Analysis / Crypto Briefing",
+      "time": "Dec 11",
+      "headline": "China's Top Labs Stop Shipping Open Weights on Day One: MiniMax-M4, Kimi K3.1 Pro, Qwen4 Max and GLM-5.4 Launch API-First Under Tighter Licences, as Volunteers Start a BitTorrent Archive of 156 Models",
+      "dek": "Artificial Analysis finds that only DeepSeek still releases permissive flagship weights on launch day, and builders are already hedging against losing the free fallback.",
+      "analysis": {
+        "happening": "A year ago Kimi K2 Thinking, GLM-4.7 and MiniMax-M2.1 released weights at launch. Now they arrive 10 days to 3.5 weeks late. GLM moved from MIT to a custom licence, and MiniMax is withholding its 2.7T-parameter M4, citing cryptanalysis risk. Volunteer-run OpenFace launched signed torrents of 156 models that work as an HF_ENDPOINT mirror.",
+        "now": "The free frontier-grade fallback many startups built on is shrinking. Permissive mid-size models remain: Qwen4-35B-A3B (Apache 2.0) and GLM-5.3-Flash (MIT). Caveat: weights still arrive eventually. OpenFace has no named operators and depends on Cloudflare, and the 654-point HN thread about an open-weights crackdown cites no actual bill.",
+        "future": "Watch whether M4 and GLM-5.4 weights ship at all, and whether US open models fill the gap. Opportunity: model provenance and licence-drift tooling, such as signed weight lineage, plus serving the remaining permissive models to cautious enterprises."
+      },
+      "sources": [
+        {
+          "name": "Crypto Briefing",
+          "title": "Chinese AI labs increasingly hold back open weights and tighten licenses, Artificial Analysis says",
+          "url": "https://cryptobriefing.com/chinese-ai-labs-delay-open-weights-licenses/"
+        },
+        {
+          "name": "Shattered",
+          "title": "MiniMax Holds M4 Weights as 2 Chinese Labs Rethink Open",
+          "url": "https://shattered.io/minimax-m4-weights-delayed-two-chinese-labs-rethink-open-source-dec-11/"
+        },
+        {
+          "name": "Global Eye 24",
+          "title": "OpenFace launches BitTorrent-based archive to preserve open-source AI models",
+          "url": "https://globaleye24.com/news/openface-launches-bittorrent-based-archive-to-preserve-open-source-ai-models-4958"
+        },
+        {
+          "name": "Hacker News",
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "url": "https://news.ycombinator.com/item?id=50847856"
+        }
+      ],
+      "tags": [
+        "Open weights",
+        "China",
+        "MiniMax",
+        "Licensing"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "funding",
+      "source": "Fortune",
+      "time": "Dec 11",
+      "headline": "Sequoia and a16z Co-Lead $48M for Tacit Labs, Which Builds Drug-Discovery Evaluations for Frontier Models, and a Day Later a16z Speedrun Backs Delightful AI's $12.5M Seed to Turn Failed Lab Experiments Into RL Training",
+      "dek": "Two December AI-for-science rounds back grading and data for frontier models, not new drugs or new models.",
+      "analysis": {
+        "happening": "Tacit Labs raised a $48M Series A on Dec 10, co-led by Sequoia and a16z, and co-published LifeSciBench with OpenAI. On Dec 11 Delightful AI, founded in August, came out of stealth with a $12.5M seed led by Nava Ventures, with a16z speedrun. It turns unpublished lab notebooks and records into graded RL environments.",
+        "now": "The thesis: science lacks the clean verification loop that made coding models good, so whoever owns graded, private failure data sells to the labs. Caveat: neither company has disclosed a valuation or revenue, and Delightful's benchmarks are still 'coming soon'.",
+        "future": "Watch whether labs pay for this data and whether revenue-sharing with data owners becomes standard. The same playbook (expert rubrics, de-identification, private-record connectors) could be built for law, insurance, or Japanese manufacturing logs."
+      },
+      "sources": [
+        {
+          "name": "Fortune",
+          "title": "Exclusive: Tacit Labs lands $48 million Series A, led by a16z and Sequoia",
+          "url": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/"
+        },
+        {
+          "name": "a16z",
+          "title": "Investing in Tacit Labs",
+          "url": "https://a16z.com/announcement/investing-in-tacit-labs/"
+        },
+        {
+          "name": "Unite.AI",
+          "title": "Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training",
+          "url": "https://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/"
+        }
+      ],
+      "tags": [
+        "AI for Science",
+        "RL Environments",
+        "Sequoia",
+        "a16z",
+        "Seed"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "EE Times Japan",
+      "time": "Dec 10",
+      "headline": "Rapidus Shows a Near-Product Chiplet With Two Logic Dies and Eight HBM Stacks on a 600mm Square Panel, Holding 121 Per Panel on About 5x a 300mm Wafer's Area",
+      "dek": "With 2nm logic slipping, Rapidus's most credible bid against TSMC is now advanced packaging, which is also the bottleneck in AI chip supply.",
+      "analysis": {
+        "happening": "At SEMICON Japan, CEO Atsuyoshi Koike showed a 50x52mm chiplet assembly on a 600mm RDL interposer panel holding two logic dies and eight HBM stacks, with 121 sites per panel. A square panel has about 5.09x the usable area of a 300mm wafer. Koike repeated the target of starting volume production in 2027.",
+        "now": "Compared with the US frontier, Japan is years behind in leading-edge logic but close to the front in packaging. Its materials share, about 50% globally, matters here before its 2nm logic does. Caveat: 121 is sites per panel, not yield. No HBM vendor or customer is named, and there's no comparison against TSMC's CoWoS.",
+        "future": "Watch for a named packaging-only customer. That would make Rapidus a CoWoS alternative even if its front end lags. Openings: inspection, metrology and design tools for large-panel RDL, and supplying the Chitose chiplet centre."
+      },
+      "sources": [
+        {
+          "name": "EE Times Japan",
+          "title": "Rapidus、600mm角RDLパネル活用チップレット初披露：SEMICON Japan 2026",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/10/news055.html"
+        },
+        {
+          "name": "japan.co.jp",
+          "title": "Beyond the Silicon Wafer: Rapidus Unveils Its Next Generation of AI Chip Packaging",
+          "url": "https://japan.co.jp/e/reports/rapidus-600mm-panel-chiplet-advanced-ai-semiconductor-packaging-2026.html"
+        },
+        {
+          "name": "President Online",
+          "title": "米中に出遅れても日本の勝機はある…半導体材料で世界シェア5割､｢AIの限界突破｣のカギを握る日本企業の名前",
+          "url": "https://president.jp/articles/-/122415"
+        }
+      ],
+      "tags": [
+        "Rapidus",
+        "Advanced packaging",
+        "HBM",
+        "Semiconductors"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "launches",
+      "source": "Business Insider Japan",
+      "time": "Dec 9",
+      "headline": "NEC Says Agents Pushed Its Internal Token Bill to Several Times Budget, Ships a Router That Cut One Demo to About a Third of the Cost, and Won't Open Its Own Model, as Cognition Reports 9x Growth for Devin in Japan",
+      "dek": "Japan's biggest IT integrators are making money by managing what US frontier models cost, not by competing with them.",
+      "analysis": {
+        "happening": "NEC COO Toshifumi Yoshizaki said agents pushed internal token costs to several times budget. NEC's cotomi Gateway masks confidential data and routes tasks across Anthropic models, cotomi and cheaper models. On 30 research tasks it cut cost from $4.71 to $1.30. NEC won't release cotomi's weights. Cognition says Devin's Japan enterprise revenue grew 9x.",
+        "now": "This is the gap in plain terms. Japan's flagship in-house model is a routing option, while the real work runs on US models (Mizuho Securities cut a multi-day vulnerability check to about an hour with Devin). Caveat: NEC's savings exclude Gateway fees and are self-tested, and Cognition's 9x has no stated base.",
+        "future": "Opportunity: token-cost management for Japanese enterprises, with per-agent budgets, masking for Japan's privacy law, and sovereignty-based routing. US gateways like LiteLLM lack the Japanese compliance layer. Also watch system integrators reprice contracts as agents cut billable hours."
+      },
+      "sources": [
+        {
+          "name": "Business Insider Japan",
+          "title": "NECで社内の「AIコスト」激増。それでも吉崎副社長が「使った金を返せ」と言わないワケ",
+          "url": "https://www.businessinsider.jp/article/2612-nec-ai-token-cost-cotomi/"
+        },
+        {
+          "name": "ITmedia AI+",
+          "title": "NEC says it has no plans to release weights for its own models (cotomi)",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/"
+        },
+        {
+          "name": "Mynavi TECH+",
+          "title": "生成AIのトークンコストを3分の1に、NECが披露した企業のAI活用を支える3つの技術",
+          "url": "https://news.mynavi.jp/techplus/article/20261209-5511063/"
+        },
+        {
+          "name": "ITmedia AI+",
+          "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で　日本でも広がる「AI駆動開発」",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/"
+        }
+      ],
+      "tags": [
+        "NEC",
+        "Token costs",
+        "Coding agents",
+        "Japan vs US"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "funding",
+      "source": "PR TIMES",
+      "time": "Dec 10",
+      "headline": "Robotruck Lifts Its Series A to ¥5.9B as Tokio Marine and NTT Docomo Ventures Buy In, While Japan's Three Megabanks Add ¥1.5B in Loans for Driverless Heavy Trucks",
+      "dek": "A Tokyo startup founded in 2024 is putting insurance, remote monitoring and bank debt into one package for Level 4 trucks.",
+      "analysis": {
+        "happening": "Robotruck closed a second Series A tranche on Dec 10. About ¥700M of equity came from Tokio Marine, NTT Docomo Ventures, Dentsu Ventures and DBJ Capital, plus about ¥1.5B in loans from SMBC, Mizuho and MUFG. That brings Series A equity to ¥5.9B. Nikkei reports a plan to offer unmanned operation commercially in FY2028.",
+        "now": "The difference from the US is in who funds it. US driverless-truck companies raise hundreds of millions of dollars in equity. Japan funds autonomy through incumbents (an insurer, a telecom, a policy bank) and debt. Caveat: Robotruck supplies only the driving software, and the release names no routes, truck maker or test results.",
+        "future": "Watch which logistics operator signs first, and whether Tokio Marine prices a Level 4 insurance product, which could become a reusable template. Builder openings: remote-operations tooling, incident response, and the data layer between autonomy vendors and carriers."
+      },
+      "sources": [
+        {
+          "name": "PR TIMES",
+          "title": "ロボトラック、物流事業者が自動運転トラックを「運用」するためのエコシステム構築へ 東京海上日動火災保険、NTTドコモ・ベンチャーズ、電通ベンチャーズ、DBJキャピタルが出資し、シリーズA総額59億円に",
+          "url": "https://prtimes.jp/main/html/rd/p/000000020.000159893.html"
+        },
+        {
+          "name": "LOGI-BIZ online",
+          "title": "自動運転トラック開発のロボトラック、東京海上日動やNTTドコモ・ベンチャーズなどから22億円調達",
+          "url": "https://online.logi-biz.com/154114/"
+        },
+        {
+          "name": "Nikkei",
+          "title": "自動運転のロボトラ、7億円を調達 NTTと遠隔監視で協力",
+          "url": "https://www.nikkei.com/article/DGXZQOUC101ZW0Q6A211C2000000/"
+        }
+      ],
+      "tags": [
+        "Autonomous trucks",
+        "Physical AI",
+        "Venture debt",
+        "Japan vs US"
+      ]
+    },
+    {
+      "id": "j4",
+      "region": "japan",
+      "cat": "funding",
+      "source": "PR TIMES / Nikkei",
+      "time": "Dec 8-10",
+      "headline": "Japan's Small AI Rounds Go to Phone Sales and City Halls: Nissay Capital Leads ¥300M for Digross's AI Cold-Caller, and UTEC and Z Venture Capital Lead ¥1.05B for PoliPoli",
+      "dek": "Two early-stage deals back AI for analog Japanese work that US startups skipped, using data only an incumbent operator has.",
+      "analysis": {
+        "happening": "Digross raised a ¥300M Series A led by Nissay Capital on Dec 10. Its AI Tele-Appo gets past receptionists to decision-makers and is trained on 3.6M calls a year from Digross's own BPO business. It reports ARR of several hundred million yen. PoliPoli raised ¥1.05B, about ¥350M of it debt, for AI in local-government policy work.",
+        "now": "Round sizes show the gap: comparable US agent seeds run $5-20M, while these are about $2-7M, with debt again a large share. The non-obvious advantage is proprietary data: a startup that owns a call centre has training data US entrants can't buy. Caveat: ARR and customer counts are self-reported.",
+        "future": "Watch Japan's 1,700+ municipalities as buyers once government AI procurement scales. Pitch angle: rolling up legacy BPO and call-centre firms to own their data is an underpriced Japan play."
+      },
+      "sources": [
+        {
+          "name": "PR TIMES",
+          "title": "営業AI『AIテレアポ』のディグロス、シリーズAで3億円を調達",
+          "url": "https://prtimes.jp/main/html/rd/p/000000018.000137600.html"
+        },
+        {
+          "name": "Sogyo Techo",
+          "title": "政策プラットフォームを展開する「PoliPoli」が10.5億円調達",
+          "url": "https://sogyotecho.jp/news/20261209polipoli/"
+        },
+        {
+          "name": "Nikkei",
+          "title": "12月7〜11日 スタートアップ資金調達まとめ読み",
+          "url": "https://www.nikkei.com/article/DGXZQOUC119LR0R11C26A2000000/"
+        }
+      ],
+      "tags": [
+        "Series A",
+        "Voice AI",
+        "GovTech",
+        "Japan VC"
+      ]
+    }
+  ]
+}

@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T20:11:04.000Z",
-  "dateLabel": "Sat · Dec 12 2026",
+  "generatedAt": "2026-12-12T20:30:00.000Z",
+  "dateLabel": "Sun · Dec 13 2026",
   "items": [
     {
       "id": "s1",
-      "sport": "basketball",
+      "sport": "golf",
       "status": "upcoming",
-      "event": "NBA Cup final: Spurs vs Celtics (Hinkle Fieldhouse, Indianapolis)",
-      "line": "The Spurs (20-5, best record in the league) are in their second straight Cup final and face a Celtics side playing their first. Wembanyama scored 35 in the semifinal but is listed as questionable, and Dylan Harper left that game early.",
-      "whenJst": "Sat Dec 12 · 10:00 JST",
+      "event": "Grant Thornton Invitational (PGA Tour/LPGA mixed teams), final round, Tiburón, Naples",
+      "line": "Akshay Bhatia and Ruoning Yin moved to the top at -17 during Saturday's alternate-shot round. Conners/Henderson and Alex Fitzpatrick's team were 3 back, so the lead is tight. Sunday's last round uses a modified fourball format, which favours late birdie runs.",
+      "whenJst": "Mon Dec 14 · ~01:00 JST (approx. tee-off; leaders later)",
       "sources": [
         {
-          "name": "NBA.com",
-          "title": "5 things to watch in Spurs-Celtics Emirates NBA Cup Championship",
-          "url": "https://www.nba.com/news/emirates-nba-cup-championship-celtics-spurs-5-things-to-watch"
+          "name": "Fox Sports",
+          "title": "Grant Thornton Invitational PGA Tour Dec 11 2026 Leaderboard",
+          "url": "https://www.foxsports.com/golf/grant-thornton-invitational-pga-tour-dec-11-2026-leaderboard-4837"
         },
         {
-          "name": "ESPN",
-          "title": "Pritchard, Wembanyama and more: Bets to make for the Spurs-Celtics NBA Cup Final",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50753335/nba-cup-betting-advice-odds-spurs-celtics-props-lines"
+          "name": "PGA Tour",
+          "title": "Grant Thornton Invitational 2026 Golf Leaderboard - PGA Tour - Tee Times",
+          "url": "https://www.pgatour.com/tournaments/2026/grant-thornton-invitational/R2026551/tee-times"
         }
       ]
     },
@@ -27,49 +27,39 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "Premier League: Man City vs Chelsea (Etihad)",
-      "line": "Second-placed City (27 pts) come in after losing to Barcelona in the Champions League in midweek. Chelsea (22 pts) arrive in form after wins over Crystal Palace and Liverpool. This is the headline game of Matchweek 15.",
-      "whenJst": "Sun Dec 13 · 02:30 JST",
+      "event": "Premier League: Arsenal vs Bournemouth",
+      "line": "Leaders Arsenal can pull further clear after Man City and Chelsea drew 3-3 and Liverpool were held 0-0 by Leeds on Saturday. Saka is still out, but Zubimendi could return from his hamstring injury. Bournemouth have won their last two visits to the Emirates.",
+      "whenJst": "Sun Dec 13 · 23:00 JST",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "Man City vs. Chelsea team news, injury updates",
-          "url": "https://www.espn.com/soccer/story/_/id/50740391/manchester-city-vs-chelsea-team-news-injury-updates"
+          "name": "Al Jazeera",
+          "title": "Arsenal vs Bournemouth: Premier League",
+          "url": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups"
         },
         {
-          "name": "Sky Sports",
-          "title": "Premier League fixtures on Sky Sports: Arsenal vs Man Utd, north London derby and Man City vs Chelsea live in December",
-          "url": "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
+          "name": "Flashscore",
+          "title": "Man City vs Chelsea: Live coverage of Premier League clash",
+          "url": "https://flashscore.com/news/soccer-premier-league-man-city-chelsea-live-coverage-december-12th-2026/CGZ6oEv2"
         }
       ]
     },
     {
       "id": "s3",
-      "sport": "golf",
-      "status": "upcoming",
-      "event": "Grant Thornton Invitational final round (mixed PGA/LPGA teams, Tiburon GC, Naples)",
-      "line": "In this 54-hole mixed team event, the final round is modified fourball. World No 1 Nelly Korda plays with Michael Brennan, and defending champions Novak/Coughlin are trying to become the first team to win it twice in a row.",
-      "whenJst": "Sun Dec 13 · 23:30 JST",
+      "sport": "basketball",
+      "status": "result",
+      "event": "Emirates NBA Cup final: Celtics 94, Spurs 84",
+      "line": "Boston won the NBA Cup at Hinkle Fieldhouse. Paul George scored 22, 15 of them in the fourth quarter, and Jayson Tatum was named tournament MVP. It was the Spurs' second straight loss in the final, and De'Aaron Fox left with a hamstring injury.",
+      "whenJst": "Sat Dec 12 · 10:00 JST (final)",
       "sources": [
         {
-          "name": "Sky Sports",
-          "title": "Grant Thornton Invitational: Format, field, schedule as Nelly Korda again headlines mixed LPGA Tour and PGA Tour team event",
-          "url": "https://skysports.com/golf/news/13622311/grant-thornton-invitational-format-field-schedule-as-nelly-korda-again-headlines-mixed-lpga-tour-and-pga-tour-team-event"
-        }
-      ]
-    },
-    {
-      "id": "s4",
-      "sport": "soccer",
-      "status": "upcoming",
-      "event": "FIFA Intercontinental Cup final: PSG vs Challenger Cup winner (Ahmad Bin Ali Stadium, Qatar)",
-      "line": "Champions League holder PSG defend the world club title they won in 2025. Their opponent is the winner of Saturday's Challenger Cup in Doha, where Mamelodi Sundowns play the Derby of the Americas winner (Sun Dec 13 · 02:00 JST).",
-      "whenJst": "Thu Dec 17 · 01:00 JST",
-      "sources": [
+          "name": "NBA.com",
+          "title": "5 takeaways: Paul George shines late to help Celtics win Emirates NBA Cup",
+          "url": "https://www.nba.com/news/takeaways-celtics-spurs-emirates-nba-cup-championship"
+        },
         {
-          "name": "FIFA",
-          "title": "Match schedule announced for FIFA Intercontinental Cup Qatar 2026™",
-          "url": "https://inside.fifa.com/news/match-schedule-announced-ntercontinental-cup-qatar-2026"
+          "name": "CBS Sports",
+          "title": "NBA Cup winners and losers: Celtics win title as Paul George shines; Wemby let down by Spurs supporting cast",
+          "url": "https://www.cbssports.com/nba/news/nba-cup-final-spurs-celtics/live/"
         }
       ]
     }
