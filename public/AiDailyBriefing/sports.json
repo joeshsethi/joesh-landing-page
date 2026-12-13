@@ -1,25 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:30:00.000Z",
-  "dateLabel": "Sun · Dec 13 2026",
+  "generatedAt": "2026-12-13T20:11:42.735Z",
+  "dateLabel": "Mon · Dec 14 2026",
   "items": [
     {
       "id": "s1",
       "sport": "golf",
-      "status": "upcoming",
-      "event": "Grant Thornton Invitational (PGA Tour/LPGA mixed teams), final round, Tiburón, Naples",
-      "line": "Akshay Bhatia and Ruoning Yin moved to the top at -17 during Saturday's alternate-shot round. Conners/Henderson and Alex Fitzpatrick's team were 3 back, so the lead is tight. Sunday's last round uses a modified fourball format, which favours late birdie runs.",
-      "whenJst": "Mon Dec 14 · ~01:00 JST (approx. tee-off; leaders later)",
+      "status": "live",
+      "event": "Grant Thornton Invitational, final round (Tiburón, Naples, FL)",
+      "line": "Lottie Woad and Alex Fitzpatrick took a 3-shot lead into Sunday at 21 under. Kiara Romero and Jackson Koivun are 18 under and Esther Henseleit and Jacob Bridgeman 17 under in the mixed PGA Tour/LPGA team event. The final group teed off at 10:35 ET, and NBC coverage runs to 4pm ET.",
+      "whenJst": "Mon Dec 14 · live now, finish ~06:00 JST",
       "sources": [
         {
-          "name": "Fox Sports",
-          "title": "Grant Thornton Invitational PGA Tour Dec 11 2026 Leaderboard",
-          "url": "https://www.foxsports.com/golf/grant-thornton-invitational-pga-tour-dec-11-2026-leaderboard-4837"
-        },
-        {
-          "name": "PGA Tour",
-          "title": "Grant Thornton Invitational 2026 Golf Leaderboard - PGA Tour - Tee Times",
-          "url": "https://www.pgatour.com/tournaments/2026/grant-thornton-invitational/R2026551/tee-times"
+          "name": "Central Oregon Daily",
+          "title": "2026 Grant Thornton Invitational final-round tee times, where to watch",
+          "url": "https://www.centraloregondaily.com/sports/2026-grant-thornton-invitational-final-round-tee-times-where-to-watch/article_fcd2256a-47f7-56ea-8823-aee4e79e738d.html"
         }
       ]
     },
@@ -27,39 +22,54 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "Premier League: Arsenal vs Bournemouth",
-      "line": "Leaders Arsenal can pull further clear after Man City and Chelsea drew 3-3 and Liverpool were held 0-0 by Leeds on Saturday. Saka is still out, but Zubimendi could return from his hamstring injury. Bournemouth have won their last two visits to the Emirates.",
-      "whenJst": "Sun Dec 13 · 23:00 JST",
+      "event": "FIFA Intercontinental Cup final: PSG vs Mamelodi Sundowns (Al Rayyan, Qatar)",
+      "line": "European champions PSG defend the title against Sundowns. The South African side beat Palmeiras 5-4 on penalties after a 0-0 draw to win the Challenger Cup, with goalkeeper Ronwen Williams the hero.",
+      "whenJst": "Thu Dec 17 · 01:00 JST",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "title": "Arsenal vs Bournemouth: Premier League",
-          "url": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups"
+          "name": "FIFA",
+          "title": "Mamelodi upset Palmeiras on penalties to seize PSG showdown",
+          "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/palmeiras-mamelodi-sundowns-match-report-highlights"
         },
         {
-          "name": "Flashscore",
-          "title": "Man City vs Chelsea: Live coverage of Premier League clash",
-          "url": "https://flashscore.com/news/soccer-premier-league-man-city-chelsea-live-coverage-december-12th-2026/CGZ6oEv2"
+          "name": "Al Jazeera",
+          "title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
+          "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
         }
       ]
     },
     {
       "id": "s3",
-      "sport": "basketball",
-      "status": "result",
-      "event": "Emirates NBA Cup final: Celtics 94, Spurs 84",
-      "line": "Boston won the NBA Cup at Hinkle Fieldhouse. Paul George scored 22, 15 of them in the fourth quarter, and Jayson Tatum was named tournament MVP. It was the Spurs' second straight loss in the final, and De'Aaron Fox left with a hamstring injury.",
-      "whenJst": "Sat Dec 12 · 10:00 JST (final)",
+      "sport": "soccer",
+      "status": "upcoming",
+      "event": "Premier League: Liverpool vs Tottenham (Anfield)",
+      "line": "Saturday's Sky Sports evening game is the start of a big pre-Christmas weekend in the Premier League.",
+      "whenJst": "Sun Dec 20 · 02:30 JST",
       "sources": [
         {
-          "name": "NBA.com",
-          "title": "5 takeaways: Paul George shines late to help Celtics win Emirates NBA Cup",
-          "url": "https://www.nba.com/news/takeaways-celtics-spurs-emirates-nba-cup-championship"
+          "name": "Dave Sport",
+          "title": "Premier League December TV fixtures confirmed with two derbies on one Sunday",
+          "url": "https://dave.sport/news/premier-league-december-tv-fixtures-2026/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "sport": "soccer",
+      "status": "upcoming",
+      "event": "Premier League: Arsenal vs Manchester United (Emirates)",
+      "line": "League leaders Arsenal host United in Sunday's late game on Sky Sports. Arsenal's form has dipped, with recent draws, and Man City are chasing them in the title race.",
+      "whenJst": "Mon Dec 21 · 01:30 JST",
+      "sources": [
+        {
+          "name": "Dave Sport",
+          "title": "Premier League December TV fixtures confirmed with two derbies on one Sunday",
+          "url": "https://dave.sport/news/premier-league-december-tv-fixtures-2026/"
         },
         {
-          "name": "CBS Sports",
-          "title": "NBA Cup winners and losers: Celtics win title as Paul George shines; Wemby let down by Spurs supporting cast",
-          "url": "https://www.cbssports.com/nba/news/nba-cup-final-spurs-celtics/live/"
+          "name": "The Analyst",
+          "title": "arsenal drawing too many matches premier league title hopes",
+          "url": "https://theanalyst.com/articles/arsenal-drawing-too-many-matches-premier-league-title-hopes"
         }
       ]
     }
