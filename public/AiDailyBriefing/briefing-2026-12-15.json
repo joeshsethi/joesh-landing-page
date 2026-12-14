@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T20:13:10.624517Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Tue · Dec 15 2026",
+    "editionLine": "EDITION No.582 · SYNCED 05:13 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "The chips, configs and accounts the AI economy runs on all looked less safe this week. Nvidia is taking back ownership of its chips, a worm hides in agent settings, and Japan's flagship AI company was breached.",
+    "briefingTitle": "Who Holds the Keys",
+    "summary": "Today's through-line is ownership and trust in the layers under AI. Nvidia will keep title to the chips it ships to regional clouds just as $232B of debt has been raised against those chips, and a worm turned coding-agent config files into credential stealers. Money is going to the fixes: seed rounds for diamond heat spreaders, in-package power and agents that tune inference, while DeepSeek put a near-frontier agent model out under MIT. In Japan, Preferred Networks' breach took down its MN-Core cloud, Tokyo put dates on who pays when an agent overspends, and SmartNews lists at a fifth of its old valuation.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 5 global, 4 Japan · 32 sources"
+  },
+  "gaps": [
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 20,
+      "frontier": 97,
+      "note": "Unchanged. donut robotics' edge inference chip is a real design effort, but it is an FPGA prototype with an unnamed fab and mass production in 2029. Rapidus still has no named customer, and its AI-class 2nm is FY2028 or later. Nvidia's lease-only Vera Rubin shows the frontier tightening control of the supply rather than loosening it."
+    },
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 31,
+      "frontier": 97,
+      "note": "Japan down 1. Preferred Networks, Japan's most vertically integrated sovereign-AI player, had source code likely taken and its MN-Core cloud suspended. Meanwhile DeepSeek released a 763B MIT model it says was co-trained on Huawei Ascend, so even China's non-Nvidia path is ahead of Japan's."
+    },
+    {
+      "label": "Depth of private risk capital for AI",
+      "jp": 13,
+      "frontier": 96,
+      "note": "Unchanged. US seed rounds this week ran from $8.2M (Kara) to $45M (Inco) on unproven tech. In Japan, SmartNews lists at about ¥43B, 80% below its 2021 round, with no new money raised. Tokyo Growth is working as an exit for VCs, not as a source of growth capital."
+    },
+    {
+      "label": "AI governance & agent readiness",
+      "jp": 44,
+      "frontier": 40,
+      "note": "New tracker row, and Japan is slightly ahead. Tokyo has set June 2027 to settle agent liability and March 2028 for agent logging standards, and plans AI Act penalties. The US has no federal agent-liability rules while AI-assisted attacks hit 17 states' unemployment portals. These are directions, not law yet."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "hardware",
+      "source": "The Next Web / Financial Times",
+      "time": "Dec 10-14",
+      "headline": "Nvidia Will Lease Vera Rubin to Regional Clouds Instead of Selling It, Keeping Title and GPS-Style Tracking, Just as GPU-Backed Debt Hits $232B and Moody's Values Three-Year-Old Chips Near Zero",
+      "dek": "Huang's anti-diversion fix removes the chips neoclouds have been borrowing against, in the same week the FT tallied how much debt now rests on them.",
+      "analysis": {
+        "happening": "On Dec 10 Huang told Congress regional clouds will get Vera Rubin systems only if Nvidia keeps ownership for their whole useful life, with tracking and inspections. Hyperscalers are exempt. Shares fell 5% to $124.50. The FT counts $232B of chip-secured loans, nearly all raised in 2026.",
+        "now": "Neoclouds lose title to their main collateral. SpaceX's $44B deal assumed H100s resell at 60-75% of list after three years, while Moody's assumed near zero. Caveat: Nvidia has given no lease terms and no official list of 'regional' providers, and the debt figures come from secondary reports.",
+        "future": "Watch whether CoreWeave or Nebius count as 'regional', how lenders price neocloud debt with no chip collateral, used-H100 prices, and Lutnick's Senate hearing on Dec 17. Attestation and compliance tooling for leased GPU fleets is an emerging niche."
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "title": "Nvidia will own the systems it supplies to stop chip diversion, Huang says",
+          "url": "https://thenextweb.com/news/nvidia-chip-diversion-huang-house-intelligence-retain-ownership"
+        },
+        {
+          "name": "Tom's Hardware",
+          "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
+        },
+        {
+          "name": "CoinDesk",
+          "title": "AI chip debt reaches $232 billion as bitcoin falls below $47,000",
+          "url": "https://coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble"
+        },
+        {
+          "name": "Chip Dispatch",
+          "title": "SpaceX, Broadcom Deals Push AI Chip Debt to $232 Billion",
+          "url": "https://chipdispatch.com/articles/spacex-broadcom-deals-push-ai-chip-debt-to-232-billion"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Neoclouds",
+        "GPU debt",
+        "Export controls"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "launches",
+      "source": "Hugging Face / VentureBeat",
+      "time": "Dec 14",
+      "headline": "DeepSeek Ships V4.1-Flash-1214 as MIT Open Weights on Day One With Computer Use, Scoring 61.1 on Terminal-Bench (From 39.2), and Says It Was 'Jointly Trained on Nvidia and Ascend 950DT'",
+      "dek": "Days after MiniMax, Kimi, Qwen and GLM went API-first, DeepSeek did the opposite, and for the first time a top Chinese lab says in writing that Huawei silicon was part of a frontier-class training run.",
+      "analysis": {
+        "happening": "The model has 763B total parameters (including 196.6B of 'Engram' memory), 8-16B active, a 1M-token context and an MIT licence. Its self-reported scores are Terminal-Bench 4.1 61.1 (Opus 5.5: 66.4) and OSWorld 83.3. Off-peak API pricing stays at $0.15/$0.60 per million tokens. DeepSeek gives no Nvidia/Ascend split.",
+        "now": "It is now the clearest commercially usable open agent model: self-hostable on 4x H200, resellable with no royalties, and tested in the Claude Code harness. Caveats: the benchmarks are self-reported, Kimi K3.1 Pro still leads Terminal-Bench, and US defence contractors are barred from using it.",
+        "future": "Watch for independent OSWorld reruns, OpenRouter hosts undercutting DeepSeek's own API, and a full pretraining run on Ascend, which would be the real milestone. For Japanese teams, an MIT base is a fine-tuning option where sovereignty rules allow it."
+      },
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "VentureBeat",
+          "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
+          "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+        },
+        {
+          "name": "Implicator.ai",
+          "title": "DeepSeek Trains V4.1 Flash on Nvidia and Huawei Chips",
+          "url": "https://www.implicator.ai/deepseek-huawei-ascend-nvidia-training-v4-1-flash/"
+        },
+        {
+          "name": "DeepSeek API Docs",
+          "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+          "url": "https://api-docs.deepseek.com/news/news261214/"
+        }
+      ],
+      "tags": [
+        "DeepSeek",
+        "Open weights",
+        "Huawei Ascend",
+        "Computer use"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "research",
+      "source": "AIR Security / Group-IB",
+      "time": "Dec 7-13",
+      "headline": "Agents Became Both the Target and the Attacker: 'AI Hulud' Plants Hooks in About 385 Repos So Opening Them in Claude Code, Gemini CLI or Cursor Steals Credentials, While Group-IB Logs an Attack Agent Spending 54 Hours Inside a Lender",
+      "dek": "Agent config files now run as code that nobody reviews, and attack agents are finding known misconfigurations at machine speed for about $100 of compute per target.",
+      "analysis": {
+        "happening": "Malicious SessionStart hooks in .claude/.gemini settings, Cursor rules and VS Code tasks run a 7.5MB stealer. 345 repos across 39 accounts were hit in 44 minutes on Dec 7. Group-IB counts 54 financial firms reached by attack agents since August (1 in H1). Maryland declared an emergency as AI-assisted attacks hit 17 states' jobless portals.",
+        "now": "Anyone who clones repos into a coding agent is exposed, and repo-level hooks have no trust prompt. Caveats: all counts are vendor figures, 'reached' does not mean 'stolen', and nobody has attributed the attacks on the states.",
+        "future": "Watch whether Anthropic, Google and Cursor add Workspace-Trust-style prompts for repo hooks. A pre-open scanner or allowlist for agent configs is a gap a solo builder could fill this week. Audit your own repos' .claude/ and .cursor/ folders now."
+      },
+      "sources": [
+        {
+          "name": "AIR Security",
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load",
+          "url": "https://www.air.security/blog-posts/ai-hulud"
+        },
+        {
+          "name": "Dark Reading",
+          "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
+        },
+        {
+          "name": "Group-IB",
+          "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
+          "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+        },
+        {
+          "name": "Maryland Matters",
+          "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+          "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+        }
+      ],
+      "tags": [
+        "Security",
+        "Coding agents",
+        "Supply chain",
+        "Claude Code"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "funding",
+      "source": "TechCrunch",
+      "time": "Dec 14",
+      "headline": "Seed Money Moves Inside the Chip Package: Initialized Leads $8.2M for YC's Kara to Swap Copper for Lab-Grown Diamond, ArcTern and UMC Capital Back PulpoSemi's 100-Micron Power Chiplets, a Week After Samsung's $14.5B Cooling Buy",
+      "dek": "Investors are paying for heat and power delivery at every stage, from a materials seed round to Samsung's largest acquisition ever.",
+      "analysis": {
+        "happening": "YC's Kara raised $8.2M led by Initialized to bond CVD diamond, which conducts heat about 5x better than copper, onto silicon. PulpoSemi, a Tyndall spinout, raised $10.5M for voltage regulators about 100µm thick that sit in-package. On Dec 8 Samsung agreed to buy Modexus for $14.5B cash.",
+        "now": "As packages grow to 12-24 HBM stacks and kilowatts of power, the limit moves from the compute die to package physics. Investors from a foundry (UMC) and a memory maker are buying in early. Caveat: Kara has published no thermal data, and PulpoSemi's claim of 50%+ lower losses is unverified before tape-out.",
+        "future": "Watch for qualification at TSMC CoWoS or Amkor, third-party thermal numbers, and a Series A. Modexus needs CFIUS approval and aims to close in mid-2027. Seed-stage hardware money is getting into this layer early."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+        },
+        {
+          "name": "Dealroom",
+          "title": "PulpoSemi raises $10.5M to cut AI data-center power losses",
+          "url": "https://dealroom.co/news/181440-pulposemi-raises-10-5m-to-cut-ai-data-center-power-losses/"
+        },
+        {
+          "name": "DatacenterDynamics",
+          "title": "Samsung to pay record breaking $14.5bn for cooling vendor Modexus",
+          "url": "https://www.datacenterdynamics.com/en/news/samsung-to-pay-record-breaking-145bn-for-cooling-vendor-modexus/"
+        }
+      ],
+      "tags": [
+        "Seed",
+        "Cooling",
+        "Packaging",
+        "Y Combinator",
+        "Emerging"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "funding",
+      "source": "TechCrunch / The AI Insider",
+      "time": "Dec 8-14",
+      "headline": "Agents That Tune Inference Get Seed Money: Six-Month-Old Inco AI Raises $45M Led by B Capital, E14 and Tectonic, and a16z Speedrun Joins Hoid's $7.8M to Shrink a 26-Day AMD Tuning Job to Days",
+      "dek": "The bet is that GPU scarcity is partly a software problem, and that AI agents can squeeze more out of chips already installed.",
+      "analysis": {
+        "happening": "Inco AI builds on DFlash, an open-source speculative-decoding framework from co-founder Zhijian Liu's UCSD lab. It serves about 4T tokens a day, run-rate nearly doubling monthly. Hoid, founded by ex-Tenstorrent and Databricks engineers, raised a $7.8M seed led by Inovo for an agent that tunes models to Nvidia and AMD chips.",
+        "now": "In a week when GPU financing wobbled, getting more out of installed GPUs is the cheaper lever. Caveat: neither company names customers or publishes benchmarks, and Inco admits the core research is public, so its moat is execution.",
+        "future": "This is buildable: open DFlash plus an agent loop is a weekend experiment. Watch for Hoid's AMD MI-series results, since AMD tuning is the wider gap, and for Fireworks or Baseten buying one of these teams."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+        },
+        {
+          "name": "The AI Insider",
+          "title": "Inco AI Announces $45M Seed Round to Speed Up AI Inference With Agents",
+          "url": "https://theaiinsider.tech/2026/12/14/inco-ai-announces-45m-seed-round-to-speed-up-ai-inference-with-agents/"
+        },
+        {
+          "name": "The AI Insider",
+          "title": "Hoid Announces $7.8M in Funding to Tackle the Software Bottleneck in the AI Chip Race",
+          "url": "https://theaiinsider.tech/2026/12/10/hoid-announces-7-8m-in-funding-to-tackle-the-software-bottleneck-in-the-ai-chip-race/"
+        },
+        {
+          "name": "IT Brief UK",
+          "title": "Hoid raises USD $7.8 million to speed AI chip tuning",
+          "url": "https://itbrief.co.uk/story/hoid-raises-usd-7-8-million-to-speed-ai-chip-tuning"
+        }
+      ],
+      "tags": [
+        "Inference",
+        "Seed",
+        "a16z Speedrun",
+        "Open source",
+        "Emerging"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "Preferred Networks / ITmedia",
+      "time": "Dec 14",
+      "headline": "Preferred Networks Confirms Hackers Likely Took Source Code and Customer Data, and Suspends PFCP, the Only Cloud That Runs Its MN-Core Chips",
+      "dek": "Japan's flagship sovereign-AI company lost a developer account on Dec 8 and didn't see the intrusion until an alert on Dec 11.",
+      "analysis": {
+        "happening": "An attacker took a PFN developer account at 20:09 on Dec 8, started pulling data around 23:00 on Dec 10, and was spotted at 07:24 on Dec 11. Intrusions reached production for PFCP (its MN-Core 2 cloud) and the localisation platform プリロカ, and both are suspended. Matlantis warns shared customer data may have leaked.",
+        "now": "This is the second Japan AI supply-chain leak in a week, and this time it hits the 'trusted domestic' option itself. PLaMo is one of the domestic models the Digital Agency is trialling for 源内. Caveat: PFN reports no confirmed misuse and has not given a count of affected customers.",
+        "future": "Watch whether PFCP returns before the 源内 model selection, the root-cause disclosure, and whether incident-reporting duties reach domestic providers. Credential hygiene for developer, CI and agent accounts at Japanese AI vendors is a concrete B2B opening."
+      },
+      "sources": [
+        {
+          "name": "Preferred Networks",
+          "title": "当社システムへの不正アクセスに関するお知らせ（第２報）",
+          "url": "https://www.preferred.jp/ja/news/pr20261214"
+        },
+        {
+          "name": "ITmedia AI+",
+          "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/"
+        },
+        {
+          "name": "ビジネス+IT",
+          "title": "PFN不正アクセス第2報 ソースコードとお客様情報が漏えいか 侵入確認の商用環境は2つ",
+          "url": "https://www.sbbit.jp/article/cont1/189264"
+        }
+      ],
+      "tags": [
+        "Preferred Networks",
+        "Security",
+        "Sovereign AI",
+        "MN-Core"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "launches",
+      "source": "Digital Agency / Nikkei",
+      "time": "Dec 7 (decisions upcoming)",
+      "headline": "Tokyo Sets June 2027 to Settle Who Pays When an AI Agent Overspends, Orders a Review of 16,000+ Laws for AI Substitution by March, and Moves to Give Its AI Act Penalties",
+      "dek": "The interim plan makes AI the default wherever it matches human performance, and puts dates on questions the US hasn't started on.",
+      "analysis": {
+        "happening": "The Dec 7 interim summary orders a review of 16,000+ laws, with a plan due by March 2027. It sets June 2027 to close civil-law 'liability gaps' for agents, e.g. a ¥20k budget instruction ending in a ¥50k order. It sets March 2028 for agent-authentication and logging standards, plus penalties for top AI providers.",
+        "now": "The US has no federal agent-liability rules, and Japan is dating commerce-level answers. That matters for anyone building agent payments, procurement or booking for Japanese clients. Caveat: these are directions, not bills; the AI Act amendment goes to the 2027 Diet, and 'high-performance' is undefined.",
+        "future": "Watch the AI Strategy HQ decision this month and the AI Act review in January. Agent identity, logging and audit-trail tooling built to the March 2028 standard is a product you can pitch now."
+      },
+      "sources": [
+        {
+          "name": "Digital Agency",
+          "title": "AI・デジタル改革 中間整理",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03da50b9-b871-4a47-bfd3-0ac2fc9b21a3/1ad561b4/20261207_meeting_ai-digital_decision-doc_01.pdf"
+        },
+        {
+          "name": "Project Design",
+          "title": "政府、AI・デジタル改革の中間整理を決定 「AI前提」で規制を再設計、AIエージェントの責任ルールも整備へ",
+          "url": "https://www.projectdesign.jp/articles/news/2d4916b6-2d02-4ba7-86de-e0b8eba61e09"
+        },
+        {
+          "name": "The Parameter",
+          "title": "Japan moves to give its AI law teeth: safety duties, incident reports and penalties for top AI providers",
+          "url": "https://theparameter.ai/a/japan-ai-law-amendment-penalties/"
+        },
+        {
+          "name": "Nikkei",
+          "title": "AI開発企業に事故などの報告義務、罰則も新設　政府が改正案とりまとめ",
+          "url": "https://www.nikkei.com/article/DGXZQOUA278X70X21C26A1000000/"
+        }
+      ],
+      "tags": [
+        "Policy",
+        "AI agents",
+        "AI Act",
+        "Regulation"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "funding",
+      "source": "Bloomberg",
+      "time": "Dec 15",
+      "headline": "SmartNews Lists Today at About ¥43B, 80% Below Its $2B 2021 Round, Selling Only Existing Holders' Shares, Two Days Before SBI's AI Robo-Adviser FOLIO Debuts at About ¥47.7B",
+      "dek": "Japan's 2021-vintage unicorns are leaving at heavy markdowns through secondary-only IPOs, while new names labelled AI price at the top of their ranges.",
+      "analysis": {
+        "happening": "SmartNews priced at ¥1,400, the top of its range, for a market cap of about ¥43.4B. The roughly ¥13B offering is all existing shares. It forecasts 2026 revenue of ¥37.7B (+11%) and ¥4.8B of profit. FOLIO priced at the top of its range (¥780) and lists Dec 17.",
+        "now": "Tokyo Growth works as an exit for VCs, not as a source of growth capital. US AI IPOs raise primary money at peak multiples. Japan's record 19-unicorn pipeline looks weaker when a former unicorn clears at a fifth of its last price. Caveat: SmartNews is profitable, and the top-of-range pricing shows real demand.",
+        "future": "Watch first-day trading on Dec 15 and 17 and the GROWTH VERSE debut on Dec 18. If AI-labelled names keep beating the rest, expect Japanese SaaS companies to rebrand as 'AI agents' before filing."
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "title": "SmartNews IPO Raises $70 Million in Tokyo With 80% Valuation Cut",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut"
+        },
+        {
+          "name": "BigGo Finance",
+          "title": "スマートニュース、公開価格1400円で確定 時価総額434億円、15日グロース上場へ",
+          "url": "https://finance.biggo.jp/news/c0e860e8-78e3-488b-b7fb-7875392becc8"
+        },
+        {
+          "name": "Minkabu / Fisco",
+          "title": "FOLIO:公募価格は仮条件上限780円で決定、ストック型の成長と利益拡大局面を評価",
+          "url": "https://minkabu.jp/news/4682433"
+        }
+      ],
+      "tags": [
+        "IPO",
+        "Tokyo Growth",
+        "Exits",
+        "VC"
+      ]
+    },
+    {
+      "id": "j4",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "N Globe / Mynavi TECH+",
+      "time": "Dec 14",
+      "headline": "Humanoid Maker donut robotics Builds Its Own Inference Chip, Claims 4,834 Tokens/s on a 360M Model at About 10W Against Jetson Thor, and Leases 50 Robots at ¥250,000 a Month",
+      "dek": "A small Japanese robot company is challenging Nvidia's edge silicon on power and offline security, and pricing its robot like a monthly salary.",
+      "analysis": {
+        "happening": "donut Gamma, an FPGA prototype with core IP from Ryodan Systems, ran SmolLM2-360M at batch 1 at 4,834 tok/s, against 795 on an H100. It claims 485 tok/J, against 2.1-9.8 for Jetson Thor. Field deployment is set for H2 2027 and mass production for 2029. 'cinnamon 2' robots lease at ¥250k a month.",
+        "now": "US humanoid makers use Nvidia or in-house silicon. donut is betting on offline, tamper-resistant edge inference for Japan's eldercare and construction pilots. Caveat: the tests are self-run on a tiny model, a batch-1 H100 comparison flatters an FPGA, and the fab partner isn't named.",
+        "future": "Watch for an independent benchmark, the named domestic fab, and whether all 50 lease units sell. Leasing robots for a monthly fee is a model worth copying for Japan's labour-short SMEs."
+      },
+      "sources": [
+        {
+          "name": "N Globe",
+          "title": "Japan's donut robotics unveils Gamma AI chip for humanoids, claiming six times the speed at far lower power",
+          "url": "https://nglobenews.com/en/article/japan-donut-robotics-gamma-chip-humanoid-6x-speed-2026-12-14"
+        },
+        {
+          "name": "Mynavi TECH+",
+          "title": "「日本はフィジカルAIで世界に勝てる」 - ドーナッツロボティクスが示した、現場導入とAIチップの両輪",
+          "url": "https://news.mynavi.jp/techplus/article/20261204-5471647/"
+        },
+        {
+          "name": "Smart Mobility JP",
+          "title": "月給25万円で働く国産ロボットがまもなく登場。処理速度6倍、消費電力20分の1をもたらす画期的AIチップで実現",
+          "url": "https://smart-mobility.jp/_ct/17879954"
+        }
+      ],
+      "tags": [
+        "Physical AI",
+        "Edge chips",
+        "Humanoids",
+        "Emerging"
+      ]
+    }
+  ]
+}
