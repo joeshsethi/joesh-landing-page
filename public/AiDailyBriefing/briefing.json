@@ -1,393 +1,410 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T20:07:56Z",
+  "generatedAt": "2026-12-16T20:11:02.086Z",
   "meta": {
     "brandLabel": "AI Briefing — World & Japan",
-    "dateLabel": "Wed · Dec 16 2026",
-    "editionLine": "EDITION No.583 · SYNCED 05:07 JST",
+    "dateLabel": "Thu · Dec 17 2026",
+    "editionLine": "EDITION No.584 · SYNCED 05:11 JST",
     "greeting": "Good morning, Joesh.",
-    "intro": "Access decided the day: who can buy Nvidia's chips, who can reach WhatsApp's users, and which countries got Google's new agent. Japan was left off that list.",
-    "briefingTitle": "Who Gets Let In",
-    "summary": "Today's through-line is access. Nvidia stopped shipping even its rule-compliant chips to China, which hands that $35B+ of orders to Huawei, and the UK forced Meta to let rival agents back onto WhatsApp. Startup money went to agent-native rebuilds of professional software, ad-funded agents on open weights, and Irregular, the red-team lab that tests frontier models. In Japan, Google's free Gemini agent launched in Korea but not Tokyo, Sakana open-sourced a coding harness that runs on foreign models, and the state signed up OpenAI for cyber defense, while startup rounds stay small and lean on bank loans.",
+    "intro": "Today's money went to what surrounds the models: agent security, power and debt, and the integrators that sell AI into Japan.",
+    "briefingTitle": "Paying for the Plumbing",
+    "summary": "Today's through-line is that the value is collecting around the models, not in them. Google and OpenAI showed cyber models that find and exploit bugs faster than defenders can patch, and investors put $1B into Cyera to police what agents can touch. Anthropic is reportedly paying its landlord's junk-bond interest to keep a data center funded, and the biggest early checks went to teams of agents, not new models. In Japan, Anthropic is selling Claude through NEC and NRI, data-center builders are chasing sites that already have power, and new funds plan to buy retiring owners' businesses and run them on AI.",
     "footerLeft": "Delivered daily · 05:00 JST",
-    "footerRight": "9 stories · 5 global, 4 Japan · 30 sources"
+    "footerRight": "9 stories · 5 global, 4 Japan · 34 sources"
   },
   "gaps": [
     {
       "label": "Domestic leading-edge chip manufacturing",
       "jp": 19,
       "frontier": 97,
-      "note": "Japan down 1. Rapidus has officially pushed AI-class 2nm to FY2028-29 while TSMC already ships N2. A 37-firm CORE alliance and a reported ¥550B METI guarantee keep it funded, not on schedule. Huawei claiming 1M+ Ascend chips in 2026 shows even China is ahead on AI-silicon volume."
+      "note": "Unchanged. SK Hynix is weighing a Miyagi plant, but only for back-end packaging and test, with no HBM wafers. TSMC picked Texas for a $22.6B second US campus, and Taipei says nodes below 1.6nm stay in Taiwan through 2030. Rapidus's AI-class 2nm is still FY2028 or later."
     },
     {
       "label": "Sovereign frontier-model pretraining",
-      "jp": 32,
+      "jp": 31,
       "frontier": 97,
-      "note": "Japan up 1. Hitachi chose Sakana's in-house Sawara for sovereign industrial AI, the first real buyer pull for a Japanese-pretrained model. But Sawara is small and unreleased, and Sakana's new flagship Fugu Max v2 routes work to foreign models instead of replacing them."
+      "note": "Japan down 1. Anthropic now sells Claude through NEC, NRI and KDDI iret and says Japanese enterprise users are up 10x in a year. Japan's biggest integrators are reselling a US model rather than pushing a domestic one. Google's Gemini Titanium and OpenAI's GPT-6 Cyber widen the capability lead."
     },
     {
       "label": "Depth of private risk capital for AI",
       "jp": 13,
       "frontier": 96,
-      "note": "Unchanged. Japan's unicorn pipeline hit a record 19, but Craif's ¥1.5B round was ¥1.3B in loans and FLIGHTS' Series A was ¥1.2B. In the US, Irregular raised $200M, Spectral $27M and a single physical-AI seed $31M in the same week."
+      "note": "Unchanged. A new Alto fund targets ¥15B (~$97M) for AI-led SME buyouts and FwC raised ¥200M. In the US, the same week brought a $180M round for four-month-old All Purpose, a $60M seed for Hyperagent and a $1B round for Cyera."
     },
     {
       "label": "AI governance & agent readiness",
-      "jp": 42,
+      "jp": 43,
       "frontier": 41,
-      "note": "Japan down 2, US up 1. Tokyo signed a cyber MoU with OpenAI, but Google launched its free consumer Gemini agent in the US, Canada, Australia and Korea and left Japan out. The UK and EU now force WhatsApp open to rival agents. Japan's agent-liability rules still don't arrive until June 2027."
+      "note": "Japan up 1. The FSA will add a conversational AI inspector to bank examinations, an early government use of agents. In the US, a bipartisan Senate bill would let Commerce issue temporary halt orders to big closed labs, but it is only introduced. Japan's agent-liability rules still arrive in June 2027."
     }
   ],
   "items": [
     {
       "id": "g1",
       "region": "global",
-      "cat": "hardware",
-      "source": "Reuters via CNBC / TrendForce",
-      "time": "Dec 14-15",
-      "headline": "Nvidia Halts China Shipments of Its Export-Compliant L20 and RTX Pro Chips, Putting $35B+ of Orders at Risk, as Huawei Says It Shipped 1M+ Ascend Chips and Pulls Its 960DT Forward to Q1 2027",
-      "dek": "Nvidia's China workaround stalls two days before Lutnick testifies to the Senate, and Huawei is speeding up its roadmap to fill the gap.",
+      "cat": "launches",
+      "source": "CNBC / OpenAI via AI Parabellum",
+      "time": "Dec 15-16",
+      "headline": "Google's Gated Gemini Titanium Finds 140 New Chrome Bugs and 100+ Zero-Days in a 48-Hour Test, as OpenAI Shows GPT-6 Cyber Re-Planning a Live NGINX Exploit Mid-Run",
+      "dek": "Frontier cyber models are now sold as gated enterprise products, and they find and exploit bugs faster than patch triage assumes.",
       "analysis": {
-        "happening": "Reuters sources say Nvidia suspended the L20, RTX Pro 5000 and 6000D and cancelled December trial shipments of the RTX Pro 5500. ByteDance, Alibaba and Tencent had ordered 3M+ of those cards, worth over $35B. Huawei says it shipped 1M+ Ascend chips in 2026 and moved the 960DT (288GB HBM) to Q1 2027.",
-        "now": "Nvidia's China upside heads toward zero and the backlog shifts to Huawei and Cambricon. Supply is China's limit: Nomura estimates domestic foundries are about 53% short of accelerator demand. Caveats: Nvidia hasn't confirmed and gave no reason or duration, and Huawei's '1M units' isn't broken down by product.",
-        "future": "Lutnick's Senate Banking testimony on Dec 17. Huawei's custom 4,096-bit HBM paper at ISSCC in February. Whether Chinese hyperscalers move their 2027 capex to domestic chips. Japan's tool makers are exposed if the MATCH Act forces allies to match US controls."
+        "happening": "Google's Gemini Titanium, gated to vetted partners at $6/$30 per million tokens and sold mainly through Wiz, found 140 new Chromium bugs. Outside researchers logged 100+ zero-days in 48 hours. OpenAI showed GPT-6 Cyber re-planning a live NGINX HTTP/2 heap exploit while it ran, succeeding in every run where a fixed script failed every time.",
+        "now": "Frontier cyber capability is becoming a gated product sold through tools like Wiz, not an open API, and bugs once rated 'too hard to exploit' need re-scoring. Caveat: all the numbers are the vendors' own. OpenAI's demo is one bug on one setup, and Google publishes no regression rates for its patches.",
+        "future": "Watch for Wiz Red Agent leaving private preview, a jump in open-source CVE volume, and a response from the CVSS/EPSS scoring bodies. Tokyo's Ikotas Labs found the NGINX bug using Codex. Tools for fixing the flood of AI-found bugs are the gap to build."
       },
       "sources": [
         {
           "name": "CNBC",
-          "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
-          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+          "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+          "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
         },
         {
-          "name": "TrendForce",
-          "title": "[News] NVIDIA Reportedly Halts Shipments of Export-Compliant AI Chips to China, Including RTX Pro 5000",
-          "url": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-halts-shipments-of-export-compliant-ai-chips-to-china-including-rtx-pro-5000/"
+          "name": "The New Stack",
+          "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+          "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
         },
         {
-          "name": "TrendForce",
-          "title": "[News] Huawei Sees Ascend Shipments Growing 10X in Five Years, China's AI Models Reaching 10T Parameters in 2027",
-          "url": "https://trendforce.com/news/2026/12/14/news-huawei-sees-ascend-shipments-growing-10x-in-five-years-chinas-ai-models-reaching-10t-parameters-in-2027"
+          "name": "AI Parabellum",
+          "title": "OpenAI Shows GPT-6 Cyber Can Adapt a Live Exploit to Each Target",
+          "url": "https://aiparabellum.com/openai-gpt-6-cyber-adaptive-nginx-exploit-research/"
         },
         {
-          "name": "SCMP",
-          "title": "Huawei's surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
-          "url": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura"
+          "name": "Cybersecurity News",
+          "title": "OpenAI Unveils GPT-6's Real-Time AI Adaptation to Exploit NGINX HTTP/2 Vulnerability",
+          "url": "https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/"
         }
       ],
       "tags": [
-        "Nvidia",
-        "Huawei",
-        "China",
-        "Export controls"
+        "Google DeepMind",
+        "OpenAI",
+        "Cybersecurity",
+        "Gated models"
       ]
     },
     {
       "id": "g2",
       "region": "global",
       "cat": "funding",
-      "source": "Tech Startups / GitHub",
-      "time": "Dec 15",
-      "headline": "Engineering Software Gets Rebuilt for Agents: Khosla Leads $20M for Spectral Labs' Agent-Run CAD, While Sculta, a 1.2MB Rust 'Headless Blender' With an MCP Server, Passes 28k GitHub Stars in Two Weeks",
-      "dek": "Venture money and open-source developers are making the same bet: agents work better in a small, fast, scriptable copy of a professional app than in the desktop GUI.",
+      "source": "TechCrunch / Forbes",
+      "time": "Dec 15-16",
+      "headline": "Agent-Security Money Stacks Up in 48 Hours: Cyera Raises $1B at $20B, Cognition Buys Zellic and Its V12 Hacking Agent, and Aurascape Takes a $55M Series B",
+      "dek": "Policing what agents can touch now attracts money at every stage, from Series B rounds to $20B megarounds and coding-agent M&A.",
       "analysis": {
-        "happening": "Spectral Labs came out of stealth with $27M: a $20M Series A led by Khosla, plus a $7M seed from Pebblebed. Its Quartz CAD claims 1-3ms per step against 25-90ms for SOLIDWORKS driven through its API. Sculta (GPL-3.0, created Dec 2) claims a 15ms cold start against 1,307ms for headless Blender.",
-        "now": "Agent-native copies of heavy creative and engineering tools are an emerging category. Caveats: every benchmark is the makers' own, Spectral's SOLIDWORKS-exam pass is self-reported and it has no named customers, and Sculta is GPL and doesn't accept pull requests.",
-        "future": "There is a repeatable recipe to copy: take a slow legacy app (EDA, PLM, CAM, PDF layout), build a small headless core and an MCP server. Watch whether Dassault, Autodesk or Figma respond with official agent APIs."
+        "happening": "Cyera raised $1B at $20B, up from $12B in June. The pitch is real-time approval of what data agents can access. Cognition is buying Zellic and its V12 hacking agent. Aurascape raised a $55M Series B co-led by Seligman and Mayfield.",
+        "now": "Agent permissioning is becoming its own budget line, and coding-agent makers are buying offensive-security teams instead of partnering with them. Caveat: Cyera's growth leans on acquisitions (it paid $1B for Oasis in September). Zellic's price and Aurascape's revenue are undisclosed.",
+        "future": "Expect seed rounds for narrow agent-permission tools: short-lived credentials, audit trails, MCP firewalls. With Cyera and Cognition buying, acquisition is the likely exit. Attack tools are getting free too: Decepticon, an open-source 16-agent red-team kit, added about 5,700 GitHub stars this week."
       },
       "sources": [
         {
-          "name": "Tech Startups",
-          "title": "Spectral Labs emerges from stealth with $27M to automate engineering design with AI agents",
-          "url": "https://techstartups.com/2026/12/15/spectral-labs-emerges-from-stealth-with-27m-to-automate-engineering-design-with-ai-agents/"
+          "name": "TechCrunch",
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
         },
         {
-          "name": "AI.info",
-          "title": "Spectral Labs launches Quartz CAD tool with $27 million raised",
-          "url": "https://ai.info/news/spectral-labs-quartz-cad-27-million-funding"
+          "name": "Cognition",
+          "title": "Cognition is acquiring Zellic and V12",
+          "url": "https://cognition.com/blog/zellic-joining-cognition"
         },
         {
-          "name": "GitHub",
-          "title": "wrong-nebula/sculta",
-          "url": "https://github.com/wrong-nebula/sculta"
+          "name": "PR Newswire",
+          "title": "Aurascape Unveils Industry's First Zero Bypass AI Security Platform and Raises $55 Million Series B, Co-Led by Seligman Ventures and Mayfield",
+          "url": "https://www.prnewswire.com/news-releases/aurascape-unveils-industrys-first-zero-bypass-ai-security-platform-and-raises-55-million-series-b-co-led-by-seligman-ventures-and-mayfield-302967461.html"
         },
         {
-          "name": "Startup Corners",
-          "title": "GitHub Trending: AI Agent Skills and CAD Tools",
-          "url": "https://startupcorners.com/digest/devtools-digest-2026-12-15"
+          "name": "Blockchain.News",
+          "title": "BitterSecurity's Decepticon Gains 1,689 Stars in 24 Hours on GitHub",
+          "url": "https://blockchain.news/news/bittersecurity-decepticon-github-trending"
         }
       ],
       "tags": [
-        "Khosla",
-        "CAD",
-        "MCP",
-        "Open source",
-        "Emerging"
+        "Agent security",
+        "Cyera",
+        "Cognition",
+        "M&A"
       ]
     },
     {
       "id": "g3",
       "region": "global",
-      "cat": "funding",
-      "source": "TechCrunch",
-      "time": "Dec 15",
-      "headline": "Freebuff Raises a $13.3M Series A Led by Standard Capital to Run Free, Ad-Funded AI Agents on DeepSeek Open Weights, Claiming a $7.5M Run Rate Growing 10% a Week",
-      "dek": "A YC startup that nearly folded after Claude Code beat it is testing whether ads can replace $20-a-month AI subscriptions.",
+      "cat": "hardware",
+      "source": "Bloomberg / DCD",
+      "time": "Dec 14-16",
+      "headline": "Anthropic Will Reportedly Cover Its Landlord's Junk-Bond Interest Above 8.6% on a $5.25B Kentucky Build, While a $7M Seed Bets Neuralwatt Can Free 23% of Power Already Paid For",
+      "dek": "Capital and megawatts, not chips, are what limit AI buildouts now, and money is going to both sides of that problem.",
       "analysis": {
-        "happening": "Standard Capital led, with YC, Vercel and Pioneer joining; $15M raised in total. The CEO reports 1M+ users, about 300K monthly and 50K daily actives. Text ads above the prompt box pay for DeepSeek V4 Flash/Pro. Usage is unlimited in 16 countries and capped at five hours a day elsewhere. 10 staff in SF.",
-        "now": "This only works because open-weight inference got cheap enough for ads to cover it, and frontier labs selling subscriptions can't easily copy that. Caveat: every metric is self-reported, and the founder lost their co-founder and only employee during the pivot.",
-        "future": "Watch 'agentic ads', where with the user's permission the agent calls an advertiser's API. That is a new ad format and a new distribution channel for devtools. It is also a template for a Japan-localized, ad-funded consumer agent."
+        "happening": "TeraWulf proposed $5.25B of secured notes due 2031 for a 401MW Kentucky campus on a 20-year Anthropic lease. Bloomberg says Anthropic covers yield above about 8.6%, with buyers asking about 11%. Separately, Blue Bear led a $7M seed for Neuralwatt, which retunes GPU power every 100ms and bills inference by measured energy.",
+        "now": "Bloomberg calls this the first known case of an AI tenant paying its landlord's borrowing costs. It comes days after Nscale paused Anthropic's West Virginia site. Caveat: the terms rest on anonymous sources and the bond hasn't priced. Neuralwatt's 23.3% fleet power saving comes from its own utility pilot.",
+        "future": "Watch the final coupon, Nscale's Q1 2027 financing close, and whether other labs copy the subsidy. Billing inference by energy used is a new pricing model worth tracking. A BIPROGY-linked Japanese fund joined Neuralwatt's round, giving it a route into power-short Japanese data centers."
       },
       "sources": [
         {
-          "name": "TechCrunch",
-          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+          "name": "Bloomberg",
+          "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project"
         },
         {
-          "name": "SiliconANGLE",
-          "title": "After almost folding, Freebuff gets a second lease on life with $13.3M in funding",
-          "url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/"
+          "name": "Gizmodo",
+          "title": "Anthropic to Reportedly Pay the Interest on Its Data Center Landlord's Junk-Bond Financing",
+          "url": "https://gizmodo.com/anthropic-to-reportedly-pay-the-interest-on-its-data-center-landlords-junk-bond-financing-2000852690"
+        },
+        {
+          "name": "DCD",
+          "title": "GPU power management start-up Neuralwatt raises $7m in seed funding",
+          "url": "https://www.datacenterdynamics.com/en/news/gpu-power-management-start-up-neuralwatt-raises-7m-in-seed-funding/"
+        },
+        {
+          "name": "PR Newswire",
+          "title": "Neuralwatt Secures $7M Seed Round to Take On AI's Power Crisis by Unlocking Capacity in Existing Data Centers",
+          "url": "https://prnewswire.com/news-releases/neuralwatt-secures-7m-seed-round-to-take-on-ais-power-crisis-by-unlocking-capacity-in-existing-data-centers-302967098.html"
         }
       ],
       "tags": [
-        "YC",
-        "Standard Capital",
-        "Ad-funded AI",
-        "Open weights",
-        "Emerging"
+        "Data centers",
+        "Debt",
+        "Anthropic",
+        "Power"
       ]
     },
     {
       "id": "g4",
       "region": "global",
       "cat": "funding",
-      "source": "Calcalist (CTech) / The Next Web",
+      "source": "SiliconANGLE / WSJ via TNW",
       "time": "Dec 15",
-      "headline": "Irregular, Which Red-Teams Frontier Models for the Labs, Raises $200M at $1.5B Led by Greenoaks, More Than Triple Its 2025 Value, Months After Its Test Environments Were Linked to Rogue-Agent Incidents",
-      "dek": "Sequoia, Thrive and Redpoint are doubling down on the company OpenAI, Anthropic and DeepMind pay to find out what their models can break.",
+      "headline": "Investors Pay Up for 'Agents as Staff': NEA Leads a $1B+ Round in Its Own Partner's Four-Month-Old All Purpose, Hyperagent Gets a $60M Seed, and Work-Bench Backs Aesona",
+      "dek": "The early money is going to coordinating agent teams and modelling the person they work for, not to new models.",
       "analysis": {
-        "happening": "$200M Series B led by Greenoaks, with Thrive, Sequoia, Redpoint and Swish; $280M raised in total. Valuation is up from a reported ~$450M in Sept 2025. Irregular runs closed cyber-attack simulations for OpenAI, Anthropic, Google DeepMind, Meta and governments. Founded Nov 2023, 60+ staff, mostly in Israel.",
-        "now": "Investors are treating evaluation and containment as compute-heavy infrastructure, not consulting, and they paid up even after the summer's rogue-agent incidents. Caveat: the figures trace to the company's own release, and lab revenue is concentrated in a handful of buyers.",
-        "future": "The bigger market is enterprises deploying agents, not the labs. The opening for smaller players is affordable agent-sandbox and containment tooling for mid-market companies that will never hire Irregular."
+        "happening": "All Purpose, founded in August, pre-revenue and run by an NEA partner, has raised $180M at just over $1B. Airtable's Howie Liu spun Hyperagent out before Bending Spoons' $1.285B Airtable deal, then raised a $60M seed from Benchmark, Thrive, Coatue, Greenoaks and YC. In New York, Work-Bench led Aesona's $6.2M seed for personal models.",
+        "now": "NEA leading a round in its own partner's company is incubation at neolab prices. Caveats: All Purpose's valuation comes from WSJ sources and it has only design partners. Hyperagent 2.0 is waitlist-only with no pricing, and Aesona has shipped no product.",
+        "future": "Watch whether Hyperagent prices per agent, like a salary, or per seat, and whether All Purpose names a paying customer by mid-2027. While these products sit behind waitlists, builders still have room in multi-agent memory, supervision tooling and per-user preference layers."
       },
       "sources": [
         {
-          "name": "Calcalist (CTech)",
-          "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
-          "url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w"
+          "name": "SiliconANGLE",
+          "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+          "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/"
         },
         {
           "name": "The Next Web",
-          "title": "AI testing lab Irregular more than triples its valuation to $1.5bn",
-          "url": "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation"
+          "title": "All Purpose raises $180M for AI agent teams at $1bn valuation, WSJ reports",
+          "url": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
         },
         {
-          "name": "PYMNTS",
-          "title": "Irregular Raises $200 Million for AI Defenses",
-          "url": "https://pymnts.com/news/investment-tracker/2026/irregular-raises-200-million-for-ai-defenses"
+          "name": "WOWTALE",
+          "title": "Hyperagent, Spun Out of Airtable, Raises $60M Seed to Run AI Agents as a Team",
+          "url": "https://en.wowtale.net/2026/12/16/236480/"
+        },
+        {
+          "name": "SiliconANGLE",
+          "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn't exist",
+          "url": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/"
         }
       ],
       "tags": [
-        "AI security",
-        "Evals",
-        "Sequoia",
-        "Greenoaks"
+        "Agents",
+        "NEA",
+        "Seed",
+        "New York"
       ]
     },
     {
       "id": "g5",
       "region": "global",
       "cat": "launches",
-      "source": "GOV.UK (CMA)",
-      "time": "Dec 14",
-      "headline": "UK Regulator Orders Meta to Reopen WhatsApp to Rival AI Agents While It Investigates Whether Meta Favoured Its Own Muse Agent, Six Months After a Similar EU Order",
-      "dek": "Third-party agents are now protected on WhatsApp in both the UK and the EU, but not in the US.",
+      "source": "VentureBeat / GitHub",
+      "time": "Dec 14-15",
+      "headline": "OpenAI's Skydive Streams Live Screen Video Into GPT-6.1 Terra to Drive Macs for Pro Users Only, and Within a Day an MIT-Licensed Any-Model Clone, Freefall, Hit About 17,000 Stars",
+      "dek": "Streaming makes computer-use agents fast enough to use, and the gated interface was copied in the open within about 24 hours.",
       "analysis": {
-        "happening": "On Dec 14 the CMA imposed interim measures under the Competition Act 1998. Meta must restore the access terms rival agents had before the Dec 9 investigation opened. Fines can reach 5% of worldwide turnover. The EU issued a similar order in June 2026.",
-        "now": "For agent startups, the biggest messaging channel outside China is a protected route to users in Europe and closed in the US. Caveat: the measures are interim, nothing has been found against Meta yet, and Meta calls the case misguided.",
-        "future": "Watch whether Meta adds paid API tiers that technically comply, whether US agencies pick up the theory, and whether Japan's JFTC looks at LINE, which matters more than WhatsApp there."
+        "happening": "Skydive, launched Dec 14 in ChatGPT for macOS, streams live screen video and voice into GPT-6.1 Terra. OpenAI says OSWorld tasks drop from about 11 minutes to 2. It is limited to Pro (not in the EEA, UK or Switzerland) and Business Premium. On Dec 15, Freefall (MIT) shipped the same idea for any model, including local ones.",
+        "now": "Latency, more than accuracy, made computer-use agents impractical, and streaming addresses it. An open clone arrived in a day, so the moat is model speed, not the interface. Caveats: the speed figures are OpenAI's own. Freefall is unsigned and unbenchmarked, its MCP HTTP mode lacks authentication, and clone star counts can be inflated.",
+        "future": "Watch the Windows and EU rollouts, API access to Skydive's model, and whether Freefall's stars turn into contributors. With Skydive capped at 5-25 hours a week, a Japanese-language voice and desktop agent on local models is an open gap."
       },
       "sources": [
         {
-          "name": "GOV.UK",
-          "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
-          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+          "name": "VentureBeat",
+          "title": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+          "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
         },
         {
-          "name": "The Next Web",
-          "title": "UK opens Meta probe over WhatsApp AI curbs weeks after Muse launch",
-          "url": "https://thenextweb.com/news/cma-investigates-meta-whatsapp-rival-ai-agents-muse"
+          "name": "9to5Mac",
+          "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+          "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
         },
         {
-          "name": "Engadget",
-          "title": "EU orders Meta to stop blocking rival AI chatbots on WhatsApp",
-          "url": "https://www.engadget.com/2191213/eu-orders-meta-to-stop-blocking-rival-ai-chatbots"
+          "name": "AY Automate",
+          "title": "OpenAI Skydive Alternative: Freefall, the Open-Source Voice and Screen Agent for Any Model",
+          "url": "https://www.ayautomate.com/blog/openai-skydive-alternative"
+        },
+        {
+          "name": "GitHub",
+          "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive",
+          "url": "https://github.com/walidboulanouar/freefall"
         }
       ],
       "tags": [
-        "Meta",
-        "Agents",
-        "Regulation",
-        "Distribution"
+        "Computer use",
+        "OpenAI",
+        "Open source",
+        "Agents"
       ]
     },
     {
       "id": "j1",
       "region": "japan",
       "cat": "launches",
-      "source": "Sakana AI / ITmedia AI+",
-      "time": "Dec 15",
-      "headline": "Sakana Open-Sources 'Sakana Code', an Apache-2.0 Rust Coding-Agent Harness It Says Matches Codex at $0.33 a Task, but Its Default Fugu Max v2 Router Stays Closed at $1/$4.50 per Million Tokens",
-      "dek": "Japan's best-funded lab is competing with Claude Code and Codex on the harness and on cost per task, routing work across US and Chinese models rather than pretraining its own frontier model.",
+      "source": "Anthropic / PR TIMES",
+      "time": "Dec 14-15",
+      "headline": "Anthropic Lets NEC, NRI, KDDI iret, Classmethod and Serverworks Resell Claude on Yen Contracts, Saying Japanese Enterprise Users Are Up 10x Since October 2025",
+      "dek": "Japan gets frontier AI the way it has always bought IT, through system integrators, which puts the value in deployment rather than models.",
       "analysis": {
-        "happening": "Released Dec 15: a Rust core and CLI under Apache 2.0, a macOS app, and a Linux CLI, with no Windows yet. The agent loop and tools can be swapped out. In Sakana's own runs it scored 72.1% at $0.33 per task, against Codex's 72.2% at $0.38. The first 5,000 accounts get $10 of credit.",
-        "now": "Japan is closing the gap through orchestration, not pretraining: Fugu runs on top of foreign models. Caveats: the benchmarks are Sakana's own, the repo is labelled experimental, and code context goes to Sakana's cloud API.",
-        "future": "Watch independent Terminal-Bench and SWE results, and forks that swap Fugu for other models. Opening: Japanese-language plugins, on-prem connectors and permission tiers for enterprises that want a domestic-vendor alternative to Claude Code."
+        "happening": "On Dec 14 Anthropic opened a reseller tier of its Claude Partner Network in Japan and Korea. Japan's five resellers are NEC, Nomura Research Institute, KDDI iret, Classmethod and Serverworks. They own the customer relationship, billing in yen. Anthropic says Japanese enterprise users are up 10x since October 2025, backed by $100M.",
+        "now": "US enterprises mostly buy models directly or through cloud marketplaces. Japan still buys through SIers, so Anthropic is renting that channel. The closable gap is the vertical agent and integration work these resellers now need. Caveat: margins and targets are undisclosed, and resale runs only via Amazon Bedrock at launch.",
+        "future": "Watch for yen-billed reseller programs from OpenAI or Google, and whether TIS, SCSK or BIPROGY sign up. If NRI or NEC disclose Claude revenue, it will be the first hard number on how much Japanese enterprise AI spending flows through integrators."
       },
       "sources": [
         {
-          "name": "Sakana AI",
-          "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
-          "url": "https://sakana.ai/sakana-code-release/"
+          "name": "Claude (Anthropic)",
+          "title": "Introducing the reseller program for the Claude Partner Network",
+          "url": "https://claude.com/resources/articles/introducing-reseller-program"
         },
         {
-          "name": "ITmedia AI+",
-          "title": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/"
+          "name": "PR TIMES (NEC)",
+          "title": "NEC、Claude Partner Networkの正規リセラーとして、Claudeの提供から業務への定着までを一貫して支援",
+          "url": "https://prtimes.jp/main/html/rd/p/000001512.000078149.html"
         },
         {
-          "name": "Unite.AI",
-          "title": "Sakana AI Releases Open-Source Coding Agent and Fugu Max V2",
-          "url": "https://www.unite.ai/sakana-ai-releases-open-source-coding-agent-and-fugu-max-v2/"
-        },
-        {
-          "name": "DEV Community",
-          "title": "Sakana Code Is Open Source, Fugu Max v2 Is Not: The Cost-per-Task Math",
-          "url": "https://dev.to/paullovelace/sakana-code-is-open-source-fugu-max-v2-is-not-the-cost-per-task-math-520l"
+          "name": "Crypto Briefing",
+          "title": "Anthropic launches Claude reseller program in Japan and South Korea",
+          "url": "https://cryptobriefing.com/anthropic-claude-reseller-program-japan-korea/"
         }
       ],
       "tags": [
-        "Sakana",
-        "Coding agents",
-        "Open source",
-        "Japan vs US"
+        "Anthropic",
+        "NEC",
+        "SIers",
+        "Enterprise AI"
       ]
     },
     {
       "id": "j2",
       "region": "japan",
-      "cat": "launches",
-      "source": "ITmedia AI+ / BRIDGE",
-      "time": "Dec 15",
-      "headline": "Google's Free Consumer Gemini Agent Launches in the US, Canada, Australia and South Korea, but Not Japan",
-      "dek": "Korea gets Google's proactive Gmail/Calendar/Pay agent on day one and Japan does not, a concrete measure of Japan's lag in consumer agents.",
+      "cat": "hardware",
+      "source": "PR TIMES / Kabutan / DCD",
+      "time": "Dec 15-16",
+      "headline": "Japan's AI Data Centers Chase Existing Power Hookups: Datasection Jumps 9.7% on a 100MW Site at a Former Ehime Paper Mill, as RHAELM Names a Japan CEO for a ¥2.3T, 400MW Campus at a JERA Plant",
+      "dek": "With grid connections taking years, Japan's data-center race is turning into a hunt for sites that already have power rights.",
       "analysis": {
-        "happening": "Google opened a free 'Agent' tab in Gemini that handles multi-step tasks, sends daily inbox and calendar briefs, pays with Google Pay and asks approval before purchases. Web tasks run in isolated VMs. ITmedia notes Japan is 'not included for now'. Wider rollout is planned for early 2027.",
-        "now": "Google gives no reason. Likely factors are Japanese-language agent quality, payments integration and Tokyo's unsettled agent-liability rules, which don't take effect until June 2027. Caveat: the delay may last only weeks.",
-        "future": "There is a window, probably months, for local agents built on LINE, PayPay and Japanese calendar and invoice workflows before Google arrives. Track when Japan is added to the country list."
+        "happening": "On Dec 15 TSE Growth-listed Datasection signed an exclusive deal with US-based Checkmate, which may transfer the former Marusumi Paper Ohe mill and its Shikoku Electric power rights for a roughly 100MW first phase. Shares rose up to 9.7%. RHAELM named ex-BP Japan head Masatake Okada to lead its JERA/Dell campus, targeted for around 2028.",
+        "now": "Japan, at roughly 3-4GW and aiming for 10GW+ by FY2031, is copying US behind-the-meter builds, making old industrial sites with grid rights tradable. Caveat: Datasection disclosed no GPUs, customers or capex, and the transfer is only 'under consideration'. RHAELM's project is still an MoU.",
+        "future": "For Datasection, watch for a capex figure and a named anchor tenant. A hyperscaler contract would re-rate this micro-cap. Also watch whether JERA repeats the model at its other plants, and the government's data-center growth plan due with the FY2027 budget."
       },
       "sources": [
         {
-          "name": "ITmedia AI+",
-          "title": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/"
+          "name": "PR TIMES (Datasection)",
+          "title": "データセクション、米Checkmateグループと日本のソブリンAIインフラ構築に向けた独占的パートナーシップに合意",
+          "url": "https://prtimes.jp/main/html/rd/p/000000095.000036921.html"
         },
         {
-          "name": "BRIDGE",
-          "title": "Google、1つの会話で用事を任せられる個人向けGeminiエージェントを米国など4カ国で無料提供",
-          "url": "https://thebridge.jp/2026/12/google-gemini-agent-consumer"
+          "name": "Kabutan",
+          "title": "データセク反発、ソブリンＡＩインフラの構築に向け米社とパートナーシップで合意",
+          "url": "https://kabutan.jp/news/marketnews/?b=n202612160302"
+        },
+        {
+          "name": "PR TIMES (RHAELM)",
+          "title": "RHAELM、日本代表取締役社長に岡田正毅が就任",
+          "url": "https://prtimes.jp/main/html/rd/p/000000003.000195224.html"
+        },
+        {
+          "name": "DCD",
+          "title": "Jera, Dell Technologies, and Rhaelm team up for behind-the-meter AI infrastructure in Japan",
+          "url": "https://www.datacenterdynamics.com/en/news/jera-dell-technologies-and-rhaelm-team-up-for-behind-the-meter-ai-infrastructure-in-japan/"
         }
       ],
       "tags": [
-        "Google",
-        "Agents",
-        "Japan gap",
-        "Consumer AI"
+        "Data centers",
+        "Power",
+        "Datasection",
+        "JERA"
       ]
     },
     {
       "id": "j3",
       "region": "japan",
-      "cat": "research",
-      "source": "Kyodo / ITmedia AI+",
-      "time": "Dec 11-15",
-      "headline": "Tokyo Signs an OpenAI Cyber MoU to Share Unpatched Vulnerabilities and Embed OpenAI Experts, Days After Hitachi Chose Sakana's In-House 'Sawara' Model for Sovereign Industrial AI",
-      "dek": "For frontier cyber capability, Japan's government is buying from a US lab. Its infrastructure operators are starting to pay for a domestically pretrained model.",
+      "cat": "hardware",
+      "source": "Nikkei via Seoul Economic Daily / DigiTimes",
+      "time": "Dec 15",
+      "headline": "SK Hynix Weighs Its First Japan Plant, a Back-End Packaging and Test Fab in Miyagi Worth Several Hundred Billion Yen, Plus an R&D Base Near Tokyo",
+      "dek": "Japan is courting the AI-memory leader's back-end work, not its wafer fabs, which suits the equipment and materials cluster Japan already has.",
       "analysis": {
-        "happening": "Dec 15: Cyber Security Minister Furukawa and OpenAI's Jason Kwon signed a non-binding MoU on AI-abuse intel, vulnerabilities vendors don't know about, and seconding OpenAI experts to the National Cyber Office. Dec 11: Hitachi and Sakana agreed on Fugu Cyber for OT vulnerabilities and on Sawara, Sakana's first fully in-house pretrained model.",
-        "now": "Japan has no domestic lab with frontier-grade cyber models, so the state imports one. Hitachi's AI lead says customers want 'transparent, domestically pretrained' models, the first real buyer pull for one. Caveats: the MoU has no money or model-access terms, and Sawara is small and unreleased.",
-        "future": "Watch whether model access reaches grid and railway operators, and Sawara's early-2027 release and benchmarks. Gap to fill: OT-specific security agents for Japanese infrastructure."
+        "happening": "Nikkei reported Dec 14-15 that SK Hynix is weighing a dicing, packaging and test plant on a roughly 300,000 m² site in Ohira, Miyagi. It would be its first in Japan, worth an estimated ¥200-500B ($1.2-3.1B), plus an R&D base near Tokyo. An announcement could come in 2027. SK Hynix says nothing is final.",
+        "now": "Korea controls the HBM that AI accelerators depend on, and Japan makes none at scale. Seoul's leakage worries kept the plan to back-end work. Japan's gain would go to its suppliers: nearby test, dicing, substrate and materials firms. Caveat: the report is unconfirmed, has no timeline, and needs both governments to agree.",
+        "future": "Watch for a METI subsidy line, whether HBM stacking is in scope rather than conventional packaging, and R&D hiring with the University of Tokyo. The plant would revive the Ohira park, where the PSMC-SBI fab plan collapsed in 2024."
       },
       "sources": [
         {
-          "name": "Yahoo!ニュース (ANN)",
-          "title": "政府 オープンAIと覚書 AIの悪用情報や未公開の脆弱性を共有",
-          "url": "https://news.yahoo.co.jp/articles/76c340078f92371ba0c5e7234c562b68202dc3a0"
+          "name": "Seoul Economic Daily",
+          "title": "Nikkei: SK hynix to Build Chip Packaging Plant in Japan's Miyagi",
+          "url": "https://en.sedaily.com/world/2026/12/15/nikkei-sk-hynix-to-build-chip-packaging-plant-in-japans"
         },
         {
-          "name": "新潟日報 (Kyodo)",
-          "title": "政府、オープンＡＩとサイバー防御で覚書",
-          "url": "https://www.niigata-nippo.co.jp/articles/-/962140"
-        },
-        {
-          "name": "ITmedia AI+",
-          "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/"
+          "name": "DigiTimes",
+          "title": "SK Hynix eyes first chip packaging plant in Japan",
+          "url": "https://digitimes.com/news/a20261215VL204/sk-hynix-plant-packaging-investment-manufacturing.html"
         },
         {
           "name": "Crypto Briefing",
-          "title": "Japan signs cybersecurity memorandum of understanding with OpenAI",
-          "url": "https://cryptobriefing.com/japan-signs-cybersecurity-mou-with-openai/"
+          "title": "SK Hynix reportedly eyes up to $3.1 billion for its first Japan chip packaging plant",
+          "url": "https://cryptobriefing.com/sk-hynix-japan-chip-packaging-plant/"
         }
       ],
       "tags": [
-        "OpenAI",
-        "Sakana",
-        "Hitachi",
-        "Cybersecurity",
-        "Sovereign AI"
+        "SK Hynix",
+        "Packaging",
+        "HBM",
+        "Miyagi"
       ]
     },
     {
       "id": "j4",
       "region": "japan",
       "cat": "funding",
-      "source": "Nikkei Asia / PR TIMES",
-      "time": "Dec 12-14",
-      "headline": "Japan's Unicorn Pipeline Hits a Record 19, With 7 of the Top 10 in AI, but This Week's Rounds Show How Thin the Equity Is: Craif's ¥1.5B Is ¥1.3B of Loans",
-      "dek": "Valuations are rising while the checks stay small and lean on bank debt. A Japanese Series A is about a quarter of a US physical-AI seed.",
+      "source": "Nikkei / PR TIMES",
+      "time": "Dec 16",
+      "headline": "Silicon Valley's AI Roll-Up Playbook Meets Japan's Succession Crisis: FwC Raises ¥200M to Buy Insurance Agencies and Run Them on AI, as the New Alto Fund Targets ¥15B for SME Buyouts",
+      "dek": "The US idea of buying old service businesses and running them on AI is being adapted to Japan's wave of owners retiring without successors.",
       "analysis": {
-        "happening": "Nikkei counts 19 unicorns and near-unicorns, up 5 in a year. Bio-AI startup Craif raised about ¥1.5B, only about ¥200M of it equity. Nagoya's FLIGHTS closed a ¥1.2B Series A (Pegasus Tech, Mizuho, Shinkin funds) for AI on 3D construction-site data. The same week, LatentWorlds raised a $31M seed (about ¥4.7B).",
-        "now": "Debt-heavy rounds keep founders' stakes intact but cap how fast they can hire. The money that does arrive goes to vertical AI built on proprietary field data, where Japan has an edge. Caveat: the unicorn count includes near-unicorns and private valuations.",
-        "future": "Watch whether US and Asian VCs such as Pegasus fill Japan's Series B gap. Opening: a Japan-focused growth-equity vehicle for AI companies that already have bank-backed revenue."
+        "happening": "On Dec 16 FwC, founded in 2025, raised ¥200M from ALPHA to buy life-insurance agencies and rebuild their sales around AI. The same day Alto announced Fund No. 1. It first closed Dec 1, with Classmethod and Shizuoka Shimbun among its LPs, and targets ¥15B for succession buyouts and carve-outs, embedding engineers to install AI.",
+        "now": "In the US, General Catalyst has put about $1.5B into AI roll-ups, with Thrive and Lightspeed following. Japan's cheques are far smaller, but it has more targets: a huge pool of SMEs with retiring, successor-less owners. Caveat: Alto hasn't disclosed its first-close size, and the real edge may be distribution and data, not AI.",
+        "future": "Watch whether FwC discloses its first acquisition and the margin gain, and whether a Japanese PE major such as Advantage or Integral launches an AI-buyout fund. Fragmented trades such as insurance agencies, tax offices and staffing firms are open for an AI-native succession pitch."
       },
       "sources": [
         {
-          "name": "Nikkei Asia",
-          "title": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
-          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies"
+          "name": "Nikkei",
+          "title": "保険代理店業務をAIで効率化、FwCが2億円調達 事業承継も検討",
+          "url": "https://www.nikkei.com/article/DGXZQOUC151BU0V11C26A2000000/"
         },
         {
-          "name": "PR TIMES",
-          "title": "バイオAIのCraif、約15億円の資金調達を実施",
-          "url": "https://prtimes.jp/main/html/rd/p/000000490.000041883.html"
+          "name": "PR TIMES (FwC)",
+          "title": "AIネイティブな生命保険代理店を運営するFwC株式会社、ALPHAより2億円の資金調達を実施",
+          "url": "https://prtimes.jp/main/html/rd/p/000000008.000171553.html"
         },
         {
-          "name": "PR TIMES",
-          "title": "FLIGHTS、シリーズA ファイナルクローズで総額約12億円の資金調達を完了",
-          "url": "https://prtimes.jp/main/html/rd/p/000000206.000018381.html"
+          "name": "PR TIMES (Alto)",
+          "title": "Alto、AI活用伴走型の成長支援ファンドを設立",
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000195555.html"
         },
         {
-          "name": "BRIDGE",
-          "title": "物理AIのデータ基盤を開発するLatentWorlds、シードで3,100万ドルを調達",
-          "url": "https://thebridge.jp/2026/12/latentworlds-seed-31m"
+          "name": "Newcomer",
+          "title": "Inside the VC Roll-up Craze That Has Taken Silicon Valley by Storm",
+          "url": "https://www.newcomer.co/p/inside-the-vc-roll-up-craze-that"
         }
       ],
       "tags": [
-        "Japan VC",
-        "Follow the money",
-        "Vertical AI",
-        "Startups"
+        "AI roll-ups",
+        "Succession",
+        "New funds",
+        "Seed"
       ]
     }
   ]
