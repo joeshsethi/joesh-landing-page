@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:06:02Z",
-  "dateLabel": "Thu · Dec 17 2026",
+  "generatedAt": "2026-12-17T20:30:00Z",
+  "dateLabel": "Fri · Dec 18 2026",
   "items": [
     {
       "id": "s1",
       "sport": "soccer",
-      "status": "result",
-      "event": "FIFA Intercontinental Cup final: PSG 2-0 Mamelodi Sundowns",
-      "line": "PSG beat Mamelodi Sundowns 2-0 in Doha to keep the Intercontinental Cup. Ferran Torres scored on 44' and substitute Quentin Ndjantou added the second on 87'. Sundowns had made history as only the third African club to reach a FIFA club final.",
-      "whenJst": "Thu Dec 17 · 01:00 JST",
+      "status": "upcoming",
+      "event": "Premier League: Arsenal v Manchester United",
+      "line": "Arsenal lead the league with 34 points from 15 games and host a United side with 11 points (2W-5D-8L). United are stuck near the bottom of the table, so this is a lopsided version of the old rivalry. Arsenal are heavy favourites.",
+      "whenJst": "Mon Dec 21 · 01:30 JST",
       "sources": [
         {
           "name": "ESPN",
-          "title": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
-          "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+          "title": "Arsenal vs. Man Utd (Dec 20, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal"
         },
         {
-          "name": "ESPN",
-          "title": "PSG 2-0 M Sundowns (Dec 16, 2026) Game Analysis - ESPN",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401931554"
+          "name": "Sky Sports",
+          "title": "Premier League fixtures on Sky Sports: Arsenal vs Man Utd, north London derby and Man City vs Chelsea live in December",
+          "url": "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
         }
       ]
     },
@@ -27,39 +27,29 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "Premier League: Arsenal vs Manchester United",
-      "line": "League leaders Arsenal host a Man United side in crisis. United are 19th and two points from safety under Pochettino, who is considering double training sessions in their free week. This is the headline game of the weekend at the Emirates.",
-      "whenJst": "Mon Dec 21 · 01:30 JST",
+      "event": "Premier League: Liverpool v Tottenham",
+      "line": "This is Saturday's late kick-off at Anfield. Liverpool are in the chasing pack behind leaders Arsenal and need a win to keep up, while Spurs are still looking for their first league win of 2026.",
+      "whenJst": "Sun Dec 20 · 02:30 JST",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "Mauricio Pochettino considering double training sessions for Man United",
-          "url": "https://www.espn.com/football/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united"
-        },
-        {
-          "name": "ESPN",
-          "title": "If Man United keep defending this way, relegation from Premier League is certain",
-          "url": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis"
+          "name": "Sky Sports",
+          "title": "Premier League fixtures on Sky Sports: Arsenal vs Man Utd, north London derby and Man City vs Chelsea live in December",
+          "url": "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
         }
       ]
     },
     {
       "id": "s3",
-      "sport": "soccer",
+      "sport": "golf",
       "status": "upcoming",
-      "event": "Premier League: Man City vs Hull City",
-      "line": "Second-placed City are chasing Arsenal after a chaotic 3-3 draw with Chelsea, and they had won just once in eight. They need three points at the Etihad against Hull, who come in off a 2-0 win over Spurs.",
-      "whenJst": "Sun Dec 20 · 00:00 JST",
+      "event": "PNC Championship (final round)",
+      "line": "This is the last event of the US golf year, a 36-hole family scramble in Orlando. Matt Kuchar is defending with his son Carson, and Brooks Koepka plays for the first time with his father. Tiger and Charlie Woods are not playing.",
+      "whenJst": "Mon Dec 21 · 01:30 JST",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "Man City, Chelsea play out six-goal draw featuring VAR drama and bizarre own goal",
-          "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league"
-        },
-        {
-          "name": "Sky Sports",
-          "title": "Form and head to head stats Man City vs Hull City",
-          "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/7406770667331740232"
+          "name": "GolfMagic",
+          "title": "PNC Championship 2026: Field, tee times, prize money, how to watch",
+          "url": "https://www.golfmagic.com/tour/pga-tour/pnc-championship-2026-field-tee-times-prize-money-how-watch"
         }
       ]
     }
