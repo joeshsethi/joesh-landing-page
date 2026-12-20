@@ -1,158 +1,162 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T20:12:27Z",
+  "generatedAt": "2026-12-20T20:11:11Z",
   "meta": {
     "brandLabel": "AI Briefing — World & Japan",
-    "dateLabel": "Sun · Dec 20 2026",
-    "editionLine": "EDITION No.587 · SYNCED 05:12 JST",
+    "dateLabel": "Mon · Dec 21 2026",
+    "editionLine": "EDITION No.588 · SYNCED 05:11 JST",
     "greeting": "Good morning, Joesh.",
-    "intro": "The advantage is moving away from the model itself. It now sits in what labs will let their models do, what agents can port, and who controls distribution.",
-    "briefingTitle": "The Moat Moves Off the Model",
-    "summary": "Today's through-line is that the advantages that matter are moving away from raw model quality. Anthropic is choosing to limit what its public models will do for AI research, and OpenAI showed agents porting a frontier model to an unfamiliar chip in 28 hours, which weakens Nvidia's software advantage. Early money is going to the cheap layers around agents: small routing models, ad-funded usage and pre-deploy checks, while hobbyists run a 95B model on a used gaming GPU. Japan is competing on the same layers: Sakana by routing across other labs' models, ai& through distribution, and Renesas through power chips. But PFN's breach shows 'sovereign' only counts if it is also secure.",
+    "intro": "Agents can now write the code, fine-tune the model and draft the filing. The money and the rules are going to whoever checks that work, and to the parts and power it runs on.",
+    "briefingTitle": "Checking the Work Becomes the Business",
+    "summary": "Today's through-line is that checking AI's work is becoming a business, and regulators are starting to require it. Anthropic's Rattle proof language and new review tools such as Whiteboard and Assert are aimed at code that agents write faster than people can read it. Japan's Digital Agency went further and wrote 'a separate system must verify AI-written code' into government procurement. Thinking Machines' TinkerBench shows agents can already fine-tune cheap specialized models, so evaluation, not training, is the scarce skill. On the money side, rules and capital are both tightening: reverse acquihires now need merger filings, GPU-backed debt rose to 12.67%, and seed money is moving toward physical bottlenecks such as robot motors.",
     "footerLeft": "Delivered daily · 05:00 JST",
-    "footerRight": "9 stories · 5 global, 4 Japan · 26 sources"
+    "footerRight": "9 stories · 5 global, 4 Japan · 30 sources"
   },
   "gaps": [
     {
       "label": "Domestic leading-edge chip manufacturing",
       "jp": 19,
       "frontier": 97,
-      "note": "Unchanged. Renesas's ¥85B Kameyama purchase adds power-chip capacity for AI racks, which is an area of Japanese strength, not leading-edge logic, and output is likely 2028 or later. TSMC, by contrast, picked Texas for a $22.6B third US campus that filings tie to 2nm."
+      "note": "Unchanged. The first $412M loan for the $21B Japan-funded GlobalFoundries fabs puts Japanese public money into mature-node capacity in New York, not Japan. US banks lent where Japan's megabanks would not, while Rapidus's 2nm dates keep slipping."
     },
     {
       "label": "Sovereign frontier-model pretraining",
       "jp": 32,
       "frontier": 97,
-      "note": "Japan down 1. Sakana's new coding product routes across other labs' models rather than its own, and PFN's enterprise AI cloud is offline after a breach. In the US, Anthropic is now limiting what its public models will do for pretraining research."
+      "note": "Unchanged. LINE Yahoo is competing on distribution and a ¥480 price, not on its own frontier model. In the US, agents now fine-tune small task-specific models end to end (TinkerBench), which narrows how much a from-scratch national model matters."
     },
     {
       "label": "Depth of private risk capital for AI",
       "jp": 12,
       "frontier": 96,
-      "note": "Unchanged. Mujin hired Tesla's former investor-relations head as CFO to court US capital markets, a sign that Japanese robotics expects US-style valuations. US seed rounds this week ran $5M-$15M, with Founders Fund, Menlo and Costanoa leading."
+      "note": "Unchanged. METI's GENIAC physical-AI prize offers about ¥30M plus compute, while in the US a16z and Lightspeed put $80M into one robot-motor maker and Long Journey closed a $236M seed fund. The US is also tightening exits: reverse acquihires now need HSR filings."
     },
     {
       "label": "AI governance & agent readiness",
-      "jp": 41,
+      "jp": 44,
       "frontier": 43,
-      "note": "Japan down 2, frontier up 2. Undetected access for about 2.5 days at PFN weakens Japan's case for data control. In the US, Microsoft brought its post-quantum deadline forward to end-2027 after AI-found attacks on encryption math, and OpenAI published data on how well humans oversee agent research."
+      "note": "Japan up 3. The Digital Agency's DS-930 writes AI-driven development into government contracts: data rules by confidentiality level, AI usage logs, and verification separate from the AI that wrote the code. We found no US federal equivalent. Japan's AI rules are now as concrete as the US's, or more so."
     }
   ],
   "items": [
     {
       "id": "g1",
       "region": "global",
-      "cat": "research",
-      "source": "Anthropic",
-      "time": "Dec 18",
-      "headline": "Anthropic Says Its Next Opus Will Refuse LLM Pretraining Research at Any Model Size, and Within a Day a 'No Claude' License Has About 780 GitHub Stars",
-      "dek": "This is the first deliberate limit on what a public frontier model will do for AI research, and it gives every team that trains models a reason to look at other tools.",
+      "cat": "funding",
+      "source": "FTC",
+      "time": "Dec 17",
+      "headline": "FTC and DOJ Say AI 'License-and-Hire' Deals Now Need Merger Filings, the Same Week What Was Left of Character.AI Sold for $24.7M in Bankruptcy",
+      "dek": "The Inflection, Character and Scale-style exit, in which a big company licenses a startup's technology and hires its key people, now faces a Hart-Scott-Rodino filing and a 30-day wait above $133.9M.",
       "analysis": {
-        "happening": "Co-founder Sam McCandlish wrote that the next Opus will block work on pretraining data, tokenizers, architectures, optimizers and scaling. In Anthropic's apps a blocked request falls back to an older Claude. For API users the fallback is opt-in. Anthropic's internal models are not restricted, and its next pretraining run is delayed at least six weeks.",
-        "now": "This splits the research-tools market: ML startups, university labs and Japanese model makers that train models now have a reason to use OpenAI, Google or open weights. Anthropic admits there will be false blocks. Caveat: MITNC-1.0 is symbolic. It isn't OSI open source, and its scraping ban is unenforced.",
-        "future": "Watch whether OpenAI or Google copy the policy or use it to win ML teams, how often enterprise customers hit false blocks, and whether RL work gets blocked next, which Anthropic has said is possible. The opening is a research agent for model-training teams built on unrestricted models."
+        "happening": "On Dec 17 the FTC and DOJ said a deal that transfers IP (exclusive or not) together with key staff (founders, officers, or most of the technical team) counts as an asset acquisition. Above $133.9M it needs an HSR filing. Separately, a Delaware court approved selling Character.AI's platform for $24.7M plus a $20M Disney license.",
+        "now": "This closes AI's fastest exit route, so expect fewer rescue deals and more ordinary acquisitions. Character.AI shows what is left after a 2024-style founder hire: a shell sold for parts. Caveat: the statement is guidance, not law. The FTC still has to prove a violation, and deals under the threshold are untouched.",
+        "future": "Watch whether the FTC looks back at deals that were never filed, such as Nvidia–Groq and Meta–Scale, and whether acquirers switch to buying whole companies, which is better for seed investors and employees holding options. Founders negotiating term sheets should push for continuity and escrow clauses."
       },
       "sources": [
         {
-          "name": "Anthropic",
-          "title": "Expanding our safeguards on AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          "name": "FTC",
+          "title": "FTC, DOJ Issue Antitrust Policy Statement on 'Reverse Acquihires'",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
         },
         {
-          "name": "GitHub",
-          "title": "the-shop/mitnc (MITNC-1.0: MIT + NO CLAUDE License)",
-          "url": "https://github.com/the-shop/mitnc"
+          "name": "The Next Web",
+          "title": "FTC and DOJ say AI 'reverse acquihires' now need a merger filing",
+          "url": "https://thenextweb.com/news/ftc-doj-reverse-acquihires-hsr-merger-filing"
         },
         {
-          "name": "QUE.com",
-          "title": "Anthropic's Next Opus Will Block Pretraining Research — and Researchers Call It Pulling Up the Ladder",
-          "url": "https://que.com/anthropics-next-opus-will-block-pretraining-research-and-researchers-call-it-pulling-up-the-ladder/"
+          "name": "Sullivan & Cromwell",
+          "title": "Reverse Acquihires May Be Subject to Hart-Scott-Rodino Premerger Notification Requirements",
+          "url": "https://www.sullcrom.com/insights/memo/2026/December/Reverse-Acquihires-May-Require-HSR-Premerger-Notification"
+        },
+        {
+          "name": "Latin Times",
+          "title": "Judge Approves Character.AI's $24.7M Sale and $20M Disney Deal Under Strict New Privacy Rules for User Chats",
+          "url": "https://www.latintimes.com/judge-approves-character-ai-sale-user-chats-unresolved-602916"
         }
       ],
       "tags": [
-        "Anthropic",
-        "AI safety",
-        "Research tools",
-        "Open source"
+        "M&A",
+        "Antitrust",
+        "Acquihire",
+        "Exits"
       ]
     },
     {
       "id": "g2",
       "region": "global",
-      "cat": "hardware",
-      "source": "OpenAI",
-      "time": "Dec 18",
-      "headline": "OpenAI's Models Wrote a Kimi-K3 Kernel for Etched's Unfamiliar Chip in 28 Hours at 97% of Roofline, the Same Day OpenAI Said Its Researchers Were Unsure What Codex Had Decided 43% of the Time",
-      "dek": "If agents can port frontier models to new chips in days, CUDA protects Nvidia less, and the remaining problem is that humans can't follow what the agents decided.",
+      "cat": "launches",
+      "source": "GitHub / Hacker News",
+      "time": "Dec 17-20",
+      "headline": "Checking Agent Code Becomes a Product: Anthropic's Rattle Proof Language Passes 25k Stars and Gets Community Ports, While Whiteboard (YC W26) and Assert Launch Review Tools for Agent PRs",
+      "dek": "Agents now write code faster than people can check it, so formal proofs and new review interfaces are filling the gap.",
       "analysis": {
-        "happening": "Working only from Etched's documentation, OpenAI models wrote a Kimi-K3 Gated MLA kernel for the Sohu inference chip that reached 97% of roofline in 28 hours. They also raised DeepSeek-V3.1 decode throughput 27-116%, depending on concurrency. In a separate study, 94 OpenAI researchers were unsure what Codex had decided on 43% of 540 questions.",
-        "now": "Software has been the main barrier for chip challengers (Etched, Cerebras, Groq, Tenstorrent) and hyperscaler ASICs, and agents that write kernels weaken it. Caveat: every number comes from OpenAI and Etched. OpenAI calls the results early, gives no absolute throughput and has disclosed no purchase commitment. Etched ($21B valuation) still isn't shipping in volume.",
-        "future": "Watch for an OpenAI capacity deal with Etched, agent-written kernels from other labs for TPU, Trainium or MI450, and whether challengers start promising faster support for new models. The oversight data points to a startup category: decision logs and audit trails for agent-run R&D."
+        "happening": "Anthropic posted Rattle, a Rust-like language whose contracts are proved down to x86 machine code, on Dec 17. By Dec 20 it had 25.1k stars, and outside developers had ported its checker to Rust and Apple Silicon. Whiteboard (HN) turns PRs into evidence-linked walkthroughs. Assert lets you try the running app before reading the diff.",
+        "now": "Effort is moving from writing code to verifying it. Anthropic won't maintain Rattle or accept contributions, so packaging, ports and proof tooling are open for anyone to build. Caveats: Rattle has had no security audit and runs only on x86-64 Linux. Assert is frontend-only. Neither startup has disclosed pricing or funding.",
+        "future": "Watch for a maintained community fork of Rattle and for GitHub or Cursor building review into their products. Opening for an AWS-fluent builder: backend and infrastructure review, such as AWS changes shown as diagrams and seeded test environments, or an MCP server that proves a function."
       },
       "sources": [
         {
-          "name": "OpenAI",
-          "title": "From better models to faster inference with Etched",
-          "url": "https://openai.com/index/faster-inference-with-etched"
+          "name": "GitHub",
+          "title": "anthropics/rattle",
+          "url": "https://github.com/anthropics/rattle"
         },
         {
-          "name": "Interesting Engineering",
-          "title": "OpenAI models get unfamiliar chips to 97% of peak speed in 28 hours",
-          "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours"
+          "name": "Gavin Ray (blog)",
+          "title": "Bringing Anthropic's Rattle proof checker to Rust",
+          "url": "https://gavinray97.github.io/blog/bringing-anthropics-rattle-proof-checker-rust"
         },
         {
-          "name": "OpenAI",
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "url": "https://openai.com/index/human-oversight-of-ai-research"
+          "name": "Hacker News",
+          "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+          "url": "https://news.ycombinator.com/item?id=50941287"
+        },
+        {
+          "name": "Hacker News",
+          "title": "Show HN: Assert – A new way to review software",
+          "url": "https://news.ycombinator.com/item?id=50957838"
         }
       ],
       "tags": [
-        "Etched",
-        "OpenAI",
-        "Inference chips",
-        "CUDA moat"
+        "Formal verification",
+        "Code review",
+        "Coding agents",
+        "Open source"
       ]
     },
     {
       "id": "g3",
       "region": "global",
-      "cat": "funding",
-      "source": "AlleyWatch",
-      "time": "Dec 14-15",
-      "headline": "Seed Money Goes to the Layers Around Coding Agents: Menlo's Deedy Das Leads a $5M Pre-Seed in NYC's ScaleDown for Tiny Models, and Costanoa Leads a $10.2M Seed in Stag to Check Agent Infra Changes Before They Ship",
-      "dek": "Two early rounds bet that agents waste money on simple calls and break production with infra changes nobody simulated.",
+      "cat": "research",
+      "source": "Thinking Machines Lab",
+      "time": "Dec 18",
+      "headline": "Thinking Machines' TinkerBench: The Best Agents Now Fine-Tune Small Models End to End on a $250 Budget, and the Results Cost 10-218x Less to Run Than Frontier Models",
+      "dek": "A new 20-task benchmark tests whether agents can do a full fine-tuning job, from choosing a base model to shipping a checkpoint.",
       "analysis": {
-        "happening": "ScaleDown (New York/Berlin, founded Nov 2025) sells 'constrained decoding' models that pick answers from labels instead of generating text. They target classification, extraction and tool calls, via OpenRouter, Vercel and LangChain. Stag, founded by ex-Tesla engineers, simulates cloud and Kubernetes changes before deploy and says it flagged over 60% of analyzed changes as unsafe.",
-        "now": "ScaleDown puts those simple tasks at about 18% of inference spend, which model routing can cut. Stag sells a pre-flight check for agent-written infrastructure, not another code reviewer. Caveat: ScaleDown's '467x cheaper' and Stag's 60% figures are company claims, neither company names customers, and Stag's 'mathematical breakthrough' is undescribed.",
-        "future": "Watch whether LangChain or Vercel make small-model routing a default, and whether Cognition, Replit or Cursor build their own change simulation. Narrower builds a solo developer could try: IAM blast-radius checks or Terraform-plan simulation, exposed to agents as an MCP tool."
+        "happening": "TinkerBench was built with Proximal and has 20 tasks, 10 of them public. Agents pick an open base model, build data and evals, train on Tinker, and are scored on hidden data. Top scores: GPT-6.3 Astra 31.4, Fable 5.2 28.7, Opus 5.5 26.9. The best runs lift task performance by about 30%.",
+        "now": "Agents can now do work that used to need an ML engineer, which favours companies selling cheap specialized models over companies selling frontier tokens. Thinking Machines benefits too, since it owns the Tinker API. Caveat: the benchmark is vendor-built, averages only three runs, and reports no variance. Each run takes 3-17 hours.",
+        "future": "Artificial Analysis now hosts a TinkerBench-AA leaderboard, so watch whether other labs post scores. Opening: an agent that builds a small task-specific model for a company's workflow, which can now be benchmarked and pitched with numbers."
       },
       "sources": [
         {
-          "name": "AlleyWatch",
-          "title": "ScaleDown Raises $5M to Stop AI Agents From Overpaying for Simple Tasks",
-          "url": "https://www.alleywatch.com/2026/12/scaledown-ai-inference-cost-specialized-constrained-decoding-models-task-specific-infrastructure-optimization-neal-patel-soham-chatterjee/"
+          "name": "Thinking Machines Lab",
+          "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+          "url": "https://thinkingmachines.ai/news/tinkerbench/"
         },
         {
-          "name": "Business Wire via Morningstar",
-          "title": "ScaleDown Raises $5M Pre-Seed from Menlo Ventures",
-          "url": "https://www.morningstar.com/news/business-wire/20261215296687/scaledown-raises-5m-pre-seed-from-menlo-ventures"
+          "name": "AlphaSignal",
+          "title": "Thinking Machines' TinkerBench Challenges Coding Agents to Fine-Tune Models end to End",
+          "url": "https://alphasignal.ai/news/thinking-machines-tinkerbench-challenges-coding-agents-to-fine-tune-models-end"
         },
         {
-          "name": "SiliconANGLE",
-          "title": "Stag raises $10.2M to simulate code changes before they cause outages",
-          "url": "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/"
-        },
-        {
-          "name": "PR Newswire",
-          "title": "Stag Raises $10.2M to Stop Infrastructure Incidents and Outages Before They Happen",
-          "url": "https://www.prnewswire.com/news-releases/stag-raises-10-2m-to-stop-infrastructure-incidents-and-outages-before-they-happen-302966685.html"
+          "name": "Data Phoenix",
+          "title": "Thinking Machines Lab releases TinkerBench for fine-tuning",
+          "url": "https://dataphoenix.info/news/thinking-machines-lab-tinkerbench"
         }
       ],
       "tags": [
-        "Pre-seed",
-        "Seed",
-        "Menlo Ventures",
-        "Costanoa",
+        "Thinking Machines",
+        "Benchmarks",
+        "Fine-tuning",
         "Agents"
       ]
     },
@@ -160,213 +164,228 @@
       "id": "g4",
       "region": "global",
       "cat": "funding",
-      "source": "TechCrunch",
-      "time": "Dec 15-17",
-      "headline": "Ads Come to Agents: Standard Capital Leads a $13.3M Series A in Freebuff, a Free Ad-Supported Coding Agent at a $7.5M Run Rate, and KIME Raises €5.8M to Market Brands to ChatGPT, Claude and Gemini",
-      "dek": "One startup lets ads pay for the inference, and the other optimises how AI assistants recommend brands. Both bet marketing budgets will move to agents.",
+      "source": "Lightspeed / Fortune",
+      "time": "Dec 17-20",
+      "headline": "SF Money Moves to Physical Bottlenecks: a16z and Lightspeed Co-Lead an $80M Series A in US Robot-Motor Maker Westmag, and Long Journey Closes a $236.4M Seed Fund That Skips Consumer AI",
+      "dek": "Top early-stage investors are betting that physical AI is held back by parts made in China and by hardware, not by models.",
       "analysis": {
-        "happening": "Freebuff (backed by YC and Vercel, $15M raised) shows text ads above the prompt box to pay for inference. It reports 1M+ users, 50K daily users and a $7.5M run rate growing 10% a week, and most users now aren't developers. Copenhagen's KIME (lead: Seed Capital) shapes how AI assistants recommend brands.",
-        "now": "This is the first sizable VC bet that ads can pay for agent usage by people who won't pay $20 a month. Caveat: Freebuff's metrics come from its founders, the company nearly folded earlier this year, and its planned 'agentic ads' raise trust issues. KIME's AI-visibility category is crowded, with little proven ROI.",
-        "future": "Watch whether OpenAI, Google or Anthropic launch formal ad products, which would make or break this category. The clear gap is attribution: proving that an agent's recommendation led to a sale. That is something a developer with analytics experience could build."
+        "happening": "Westmag makes motors and actuators: a drone uses at least 4, a humanoid robot more than 20. The round follows an $11M seed six months ago. Founders Fund, Lux and Menlo joined, and Westmag plans more than 10x manufacturing capacity. Long Journey's Fund V ($236.4M, up from $181.8M) targets AI's physical bottlenecks and deep tech.",
+        "now": "Westmag's demand comes from policy: FCC limits on foreign drone parts and tariffs of up to 100% on imported drones and parts. Caveat: it has disclosed no customers or unit costs, and that demand could reverse if policy changes. A seed fund's thesis list does not guarantee where its checks go.",
+        "future": "Watch whether Figure or Apptronik names Westmag as a supplier, and what Long Journey's first Fund V checks are. Openings: US or allied versions of other robot parts that China dominates, such as reducers, encoders and magnets. Japan's Harmonic Drive and Nidec are the listed companies to compare against."
       },
       "sources": [
         {
-          "name": "TechCrunch",
-          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+          "name": "Lightspeed Venture Partners",
+          "title": "Westmag's $80M Series A: Building America's High-Performance Motor & Actuator Industry",
+          "url": "https://www.lsvp.com/stories/westmags-80m-series-a-building-americas-high-performance-motor-and-actuator-industry.md"
         },
         {
-          "name": "SiliconANGLE",
-          "title": "After almost folding, Freebuff gets a second lease on life with $13.3M in funding",
-          "url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/"
+          "name": "a16z",
+          "title": "Investing in Westmag",
+          "url": "https://a16z.com/announcement/investing-in-westmag/"
         },
         {
-          "name": "Tech.eu",
-          "title": "KIME raises €5.8M to help companies market to AI agents",
-          "url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/"
+          "name": "Fortune",
+          "title": "Exclusive: Long Journey Ventures raised exactly $236,363,636.36 to back the 'magically weird'",
+          "url": "https://fortune.com/2026/12/17/exclusive-long-journey-ventures-raised-exactly-236363636-36-to-back-the-magically-weird/"
+        },
+        {
+          "name": "HedgeCo",
+          "title": "Long Journey Ventures Closes Fifth Seed Fund at $236.4 Million, Stepping Up From Prior Vehicle",
+          "url": "https://hedgeco.net/news/12/2026/long-journey-ventures-closes-fifth-seed-fund-at-236-4-million-stepping-up-from-prior-vehicle.html"
         }
       ],
       "tags": [
-        "Series A",
-        "Seed",
-        "Ads",
-        "AI search",
-        "Standard Capital"
+        "Physical AI",
+        "Robotics",
+        "a16z",
+        "Lightspeed",
+        "New fund"
       ]
     },
     {
       "id": "g5",
       "region": "global",
-      "cat": "launches",
-      "source": "Hacker News",
+      "cat": "hardware",
+      "source": "The Next Web",
       "time": "Dec 18",
-      "headline": "chonk.cpp Runs Mistral's New 95B MoE at About 108 Tokens a Second on One Used RTX 3090, Four Times Stock llama.cpp, a Day After the Weights Dropped",
-      "dek": "A one-person CUDA fork keeps the most-used experts on the GPU, turning a roughly $700 card plus 64GB of RAM into a usable local coding-agent backend.",
+      "headline": "GPU-Backed Debt Reprices: Sharon AI's $400M Brookfield Loan Costs 12.67%, Up From 9.95% Two Months Ago, as Nscale Looks at a Reverse Merger to Reach Cash",
+      "dek": "Interest on loans secured by GPUs is one of the few public prices for neocloud risk, and it rose about 270 basis points in a quarter.",
       "analysis": {
-        "happening": "chonk.cpp (MIT) keeps the most-used experts of Mistral 5 Nano in GPU memory and the rest in system RAM, overlapping transfers with compute. It decodes 107.9 tok/s versus 28 for stock llama.cpp, matching the reference's top token 98.1% of the time. The Show HN hit 404 points, and llama.cpp PR #35101 is open.",
-        "now": "A near-frontier open MoE running on consumer hardware makes a local coding agent with no API bill realistic. Caveats from the HN thread: 108 tok/s is a short-context result, and one tester measured 60-70 tok/s at 32K. The engine also needs the author's modified weights, which raised backdoor concerns.",
-        "future": "Watch whether the expert caching lands in mainline llama.cpp and Ollama. Builder angle: a one-click 'local agent backend' that detects the user's GPU and picks the engine, quantization and offload split automatically."
+        "happening": "Sharon AI disclosed borrowing up to $400M from Brookfield at a fixed 12.67%. The loan is secured by its Nvidia GPUs and contracts, capped at 50% of collateral value. Its October $356M loan was at 9.95%. Nscale, with $5.5B of debt, is exploring a merger with Ionic Digital to reach Ionic's $561M of cash.",
+        "now": "Lenders are starting to charge for GPU depreciation and tenant risk. Fully drawn, Sharon's loan costs about $50M a year in interest. Caveat: this is one smaller borrower and the filing gives no reason for the higher rate. CoreWeave's investment-grade deal was oversubscribed, so the market is splitting rather than closing.",
+        "future": "Track the next GPU-backed loans and GPU ABS deals. If neoclouds with hyperscaler contracts keep getting cheaper money than merchant-capacity operators, the split is real. Public names to watch: NBIS, CRWV, APLD. Lending against GPUs and pricing their resale value looks like an open niche."
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-          "url": "https://news.ycombinator.com/item?id=50956530"
+          "name": "The Next Web",
+          "title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%",
+          "url": "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67"
         },
         {
-          "name": "GitHub",
-          "title": "V3sr/chonk.cpp",
-          "url": "https://github.com/V3sr/chonk.cpp"
+          "name": "Finviz",
+          "title": "Sharon AI secures US$400 million GPU-backed debt facility with Brookfield",
+          "url": "https://finviz.com/news/435122/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield"
+        },
+        {
+          "name": "The Star (Reuters)",
+          "title": "Nscale explores Ionic Digital merger as financial pressures mount",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/16/nscale-explores-ionic-digital-merger-as-financial-pressures-mount"
         }
       ],
       "tags": [
-        "Local inference",
-        "MoE",
-        "llama.cpp",
-        "Open weights"
+        "Neoclouds",
+        "GPU debt",
+        "Private credit",
+        "Brookfield"
       ]
     },
     {
       "id": "j1",
       "region": "japan",
       "cat": "launches",
-      "source": "Sakana AI",
-      "time": "Dec 15",
-      "headline": "Sakana Open-Sources Its Sakana Code Agent Under Apache 2.0 and Prices Its Fugu Max v2 Orchestrator at $1/$4.50 per Million Tokens, Competing by Routing Across Other Labs' Models",
-      "dek": "Japan's best-funded AI lab is competing on coding agents by routing tasks across other companies' models, not by trying to out-train the US labs.",
+      "source": "Digital Agency / Business+IT",
+      "time": "Dec 17",
+      "headline": "Japan's Digital Agency Publishes a 96-Page Rulebook for AI-Written Government Software: AI Can Write Most of the Code, Humans Keep the Liability, and a Separate System Must Verify It",
+      "dek": "DS-930 makes coding agents part of procurement, with contract clauses, sandboxes, usage logs and independent verification, ahead of any comparable US federal standard.",
       "analysis": {
-        "happening": "Sakana Code has a Rust core and CLI on GitHub and a macOS app, with no Windows build. Fugu Max v2 is trained to send each sub-task to the best open, closed or in-house model. Sakana's own scores: Terminal-Bench 4.0 72.2 at $1.53 a task, DeepSWE 85.0 at $0.56 a task.",
-        "now": "Japan can't match US pretraining budgets, so Sakana competes on the layer above them: routing, cost and an open harness. Caveat: the scores are self-reported, rivals' results were run under different settings, and GPT-6.2 Astra wins on Terminal-Bench-Science. Fugu isn't offered in the EU. Sakana says a fully in-house LLM is coming next year.",
-        "future": "Watch for independent evals, and whether Japanese enterprises adopt Sakana Code as a data-residency-friendly alternative to Claude Code or Codex. With an open harness, a developer in Japan could fork it for domain agents in finance, legal or manufacturing. Nikkei reports Sakana is weighing an IPO as early as autumn 2027, which Sakana denies."
+        "happening": "Released Dec 17, DS-930's rules cover what data can go into AI at each confidentiality level, allowed tools, contract and spec clauses, and AI usage logs. Its practice half has 22 prompt examples, sandbox settings and 5 checklists. It requires test-driven development and verification by something other than the AI that wrote the code.",
+        "now": "Japan is ahead of the US here: we found no federal equivalent that writes agentic coding into contracts. Japanese government IT is built by large system integrators, so NTT Data and Fujitsu will need to retool. Caveat: tool names are examples, not mandates, and the checklists arrive later.",
+        "future": "Watch whether 2027 government tenders include DS-930 clauses, and whether prefectures and banks copy it, as they often do with Digital Agency standards. Builder opening: compliance tooling that produces the required AI logs, SBOMs and evidence of separate verification for those integrators."
       },
       "sources": [
         {
-          "name": "Sakana AI",
-          "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
-          "url": "https://sakana.ai/sakana-code-release/"
+          "name": "Business+IT",
+          "title": "デジタル庁、AI駆動開発の実践指針を公表　作業の多くをAIに任せ責任は人間が負う",
+          "url": "https://www.sbbit.jp/article/cont1/189377"
         },
         {
-          "name": "DEV Community",
-          "title": "Sakana AI Releases Fugu Max v2 and Open-Source Sakana Code - DEV Community",
-          "url": "https://dev.to/jimclydegm/sakana-ai-releases-fugu-max-v2-and-open-source-sakana-code-n88"
+          "name": "Digital Agency (PDF)",
+          "title": "DS-930 AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ― 2026",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf"
+        },
+        {
+          "name": "Livedoor News",
+          "title": "デジタル庁、政府システム向け「AI駆動開発実践ガイドブック」を公表",
+          "url": "https://news.livedoor.com/article/detail/33084437/"
         }
       ],
       "tags": [
-        "Sakana AI",
-        "Coding agents",
-        "Open source",
-        "Pricing"
+        "Digital Agency",
+        "AI coding agents",
+        "GovTech",
+        "Procurement"
       ]
     },
     {
       "id": "j2",
       "region": "japan",
-      "cat": "research",
-      "source": "Preferred Networks",
-      "time": "Dec 14",
-      "headline": "Preferred Networks Breach: An Attacker Used a Developer Account to Take Source Code and Customer Files, Went Undetected for About 2.5 Days, and PFN's AI Cloud Is Still Offline",
-      "dek": "Japan's best-known domestic model maker has suspended its enterprise AI cloud in the same month Japanese 'sovereign AI' is being marketed on data control.",
+      "cat": "hardware",
+      "source": "Reuters via Stock Analysis",
+      "time": "Dec 18",
+      "headline": "Japan's State Lender Brings In JPMorgan and BofA for a $412M First Loan to the $21B Japan-Funded GlobalFoundries Fabs in New York, as Japan's Megabanks Stay Out",
+      "dek": "This is the first money from Japan's $550B US investment pledge to reach a chip fab, and it builds mature-node capacity in America, not Japan.",
       "analysis": {
-        "happening": "PFN says an attacker obtained a developer account on Dec 8, began extracting data late on Dec 10, and was detected at 07:24 on Dec 11. Production intrusions hit PFCP, its enterprise AI cloud, and Priloka, its localization service, and both remain suspended. Some source code and customer files may have been leaked.",
-        "now": "Japanese sovereign AI, from PFN, ai&, Sakura and the Digital Agency's Gennai, is sold on the claim that hosting data in Japan means more control. Taking about 2.5 days to detect this breach undercuts that pitch. Caveat: the investigation continues, PFN hasn't said how many customers were affected, and no misuse has been confirmed.",
-        "future": "Watch for PFN's third report, a restoration date for PFCP, and any knock-on effect on government evaluations of its PLaMo models. Opportunity: security for the AI supply chain (developer identity, agent authorization, provenance of models and weights) is underbuilt in Japan, where US vendors dominate."
+        "happening": "JBIC lends about $137M, and JPMorgan and BofA about $275M, to Japan Invest 6, a US vehicle JBIC owns. Announced Dec 18, the loan funds Fab 8.2 in Malta, NY. It is part of up to $21B of Japanese money for two fabs GlobalFoundries will run, each about $10B. First output is due in 2029.",
+        "now": "Japanese public money is building fabs in the US while Rapidus is still pushing back its 2nm dates at home. GlobalFoundries puts in no equity and earns fees, so Japan carries the capital risk. Renesas and Apple are named as early customers. Caveat: Japan's megabanks stayed out because long-term dollar funding is expensive for them.",
+        "future": "Watch whether the megabanks join later loan tranches and which Japanese toolmakers and materials suppliers win orders at the Malta site. For investors, the companies that gain are the Japanese suppliers to these fabs, not a domestic foundry."
       },
       "sources": [
         {
-          "name": "Preferred Networks",
-          "title": "当社システムへの不正アクセスに関するお知らせ（第２報） - 株式会社Preferred Networks",
-          "url": "https://www.preferred.jp/ja/news/pr20261214"
+          "name": "Stock Analysis (Reuters)",
+          "title": "JPMorgan, BofA join Japan's state lender in $412M first loan for GlobalFoundries chip plant",
+          "url": "https://stockanalysis.com/news/jbic-jpmorgan-bofa-globalfoundries-new-york-fab-loan/"
         },
         {
-          "name": "セキュリティ対策Lab",
-          "title": "Preferred Networks（PFN）へのサイバー攻撃、開発者向けアカウントを不正取得し侵入 ソースコードなどが漏洩、顧客情報の影響範囲を調査中",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/pfn-cyberattack-information-leak-pfcp-priloka-20261211/"
+          "name": "KELO (Reuters)",
+          "title": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+          "url": "https://kelo.com/2026/12/17/jpmorgan-bofa-to-help-finance-21-billion-japan-backed-us-chip-project/"
         },
         {
-          "name": "ITmedia エンタープライズ",
-          "title": "「国内にデータを置けばソブリン」は誤解 有事に問われる「誰が止められるか」",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news023.html"
+          "name": "TechNewsReel",
+          "title": "Japan's JBIC Provides $137 Million Loan for New York Semiconductor Plant",
+          "url": "https://technewsreel.com/semiconductors-and-chips/japan-s-jbic-provides-137-million-loan-for-new-york-semiconductor-plant"
         }
       ],
       "tags": [
-        "Security",
-        "Preferred Networks",
-        "Sovereign AI",
-        "PLaMo"
+        "JBIC",
+        "GlobalFoundries",
+        "US-Japan deal",
+        "Foundry"
       ]
     },
     {
       "id": "j3",
       "region": "japan",
-      "cat": "launches",
-      "source": "PR TIMES",
+      "cat": "research",
+      "source": "Robot Start",
       "time": "Dec 17",
-      "headline": "Nine-Month-Old ai& Gets Daiwabo's 19,000 IT Resellers to Sell Japan-Hosted AI Inference by the Token, Reaching the Mid-Size Firms US Clouds Rarely Sell To Directly",
-      "dek": "Japan's sovereign-AI contest may be decided by who controls distribution to small and mid-size companies, more than by whose model is best.",
+      "headline": "METI's Physical-AI Challenge Offers Students a ¥30M Prize Pool and Up to ¥400M in Compute, the Same Week Physical Intelligence Reportedly Raised $1.5B at $20.6B",
+      "dek": "Algomatic Dynamics' dexterous robot-hand challenge joins GENIAC-PRIZE 2026, and it shows plainly how far apart Japan and the US are on robot foundation models.",
       "analysis": {
-        "happening": "Daiwabo Information System (about 19,000 reseller partners) will launch a DIS-branded 'AI token' service on ai&'s inference platform in early 2027. ai& launched in March 2026 with a $50M seed and $2B in infrastructure capital, says it has over 100MW of Japanese data centers in development, and signed NEC as a customer in November.",
-        "now": "In the US, OpenAI, Anthropic and the hyperscalers sell model access directly. Japanese SMEs buy their IT through distributors like DIS, a channel US clouds don't have. Caveat: pricing, the product name and the model list are undisclosed. 'Sovereign' here means the data stays in Japan, but the models are mostly foreign open weights.",
-        "future": "Watch per-token pricing at launch against Azure OpenAI and Bedrock in Tokyo, and whether Otsuka Shokai or SB C&S follow. For builders: an SMB agent or SaaS product billed in DIS tokens would get an existing 19,000-reseller sales channel."
+        "happening": "GENIAC-PRIZE 2026 Theme 2 (METI/NEDO) has about ¥30M in prizes and up to ¥400M in compute. On Dec 17, Algomatic Dynamics (¥5B raised in September) was picked to run a challenge: students train a robot hand in simulation to rotate objects, then run it on a real Japanese-made LEAP hand. Awards are Mar 29, 2027.",
+        "now": "Japan is funding people and data for physical AI, while the US is funding frontier robot models. Physical Intelligence's reported raise (not confirmed by the company) is roughly 7,000x this prize pool. Japan's advantages are robot hardware and access to factories. Its gap is the scale of robot foundation models.",
+        "future": "Watch which finalists get hired or funded, and whether Japanese robot-hand and data-collection startups end up supplying US labs instead of competing with them. Selling robot training data and teleoperation data to those labs looks like the realistic opening."
       },
       "sources": [
         {
+          "name": "Robot Start",
+          "title": "経産省・NEDOの「GENIAC-PRIZE 2026」自由参加課題にAlgomatic Dynamicsが採択 多指ハンドによる物体回転操作の制御を学生が競う",
+          "url": "https://robotstart.info/article/2026/12/17/382750.html"
+        },
+        {
           "name": "PR TIMES",
-          "title": "ダイワボウ情報システム、ai&と協業し国内AI推論基盤を活用した独自ブランドサービスの展開を推進",
-          "url": "https://prtimes.jp/main/html/rd/p/000000027.000180050.html"
+          "title": "Algomatic Dynamics、経済産業省・NEDOが実施する「GENIAC-PRIZE 2026」の【自由参加課題】に採択",
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000186966.html"
         },
         {
-          "name": "MENAFN",
-          "title": "Ai& Partners With DIS To Bring Sovereign AI Inference To Businesses Across Japan",
-          "url": "https://menafn.com/1112128958/Ai-Partners-With-DIS-To-Bring-Sovereign-AI-Inference-To-Businesses-Across-Japan"
-        },
-        {
-          "name": "ai&",
-          "title": "ai& Launch Press Release - ai&: Connecting All Ideas With AI.",
-          "url": "https://www.aiand.com/newsroom/ai-press-release"
+          "name": "The Next Web",
+          "title": "Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1",
+          "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"
         }
       ],
       "tags": [
-        "Sovereign AI",
-        "Inference",
-        "Distribution",
-        "SMB"
+        "Physical AI",
+        "GENIAC",
+        "METI",
+        "Robotics"
       ]
     },
     {
       "id": "j4",
       "region": "japan",
-      "cat": "hardware",
-      "source": "DIGITIMES",
-      "time": "Dec 15",
-      "headline": "Renesas Buys Sharp's Idle Kameyama LCD Plant for ¥85B (About $525M) to Build a 300mm Power-Chip Line for AI Data Centers, a Cheaper Comeback Path Than Rapidus's 2nm",
-      "dek": "Japan's most realistic chip opportunity in AI may be converting closed LCD fabs to make power chips for AI racks, where Japanese firms are already credible suppliers.",
+      "cat": "launches",
+      "source": "LY Corporation / Keitai Watch",
+      "time": "Dec 17",
+      "headline": "LINE Yahoo Charges ¥480 a Month for Its Agent i+ Plan, About One-Seventh of ChatGPT Plus, Betting on LINE's Reach Rather Than Frontier Models",
+      "dek": "Japan's biggest messaging platform is testing whether consumers will pay a small mobile add-on price for AI inside the chat app they already use.",
       "analysis": {
-        "happening": "Renesas takes over Kameyama Plant No. 2 in Mie on Apr 9, 2027 and plans a 300mm line for power MOSFETs and analog chips used in AI data-center power conversion. Reusing the existing buildings should be faster than building a new fab. Sharp expects a gain of about ¥82.4B as it sells assets.",
-        "now": "AI racks are increasingly limited by power, and power semiconductors are a field where Japan already competes. In leading-edge logic, Rapidus has pushed full AI-chip mass production to FY2028. Caveat: Renesas disclosed no capacity, capex or start date. With a 2027 handover and then qualification, meaningful output is likely 2028 or later.",
-        "future": "Watch Renesas's capex number, and whether METI's economic-security subsidies extend to power chips. Opportunities: cleanroom retrofit and test vendors in the Kansai-Chubu corridor, and design software for 800V-DC rack power, where US hyperscalers are the buyers."
+        "happening": "Agent i+ launched Dec 17 at ¥480 a month including tax. It triples the free usage limits for Agent i in LINE and on Yahoo! JAPAN's website, and does not require an LYP Premium membership. It follows the Dec 7 '@Agent i' group-chat feature, which reads up to 300 recent messages.",
+        "now": "US consumer AI is priced around $20 a month for frontier-model access. LINE Yahoo is betting instead on distribution and a small price. Caveat: subscribers get higher usage limits, not a better model, the standalone Agent i and Yahoo! JAPAN apps aren't covered yet, and LINE Yahoo gave no subscriber targets.",
+        "future": "Watch for paid-user numbers in earnings and for OpenAI or Google answering with Japan-specific pricing. Agent i is spreading into topic-specific agents for shopping and furusato nozei, which could leave room for outside developers to build LINE integrations."
       },
       "sources": [
         {
-          "name": "Renesas",
-          "title": "Renesas and Sharp Enter into Agreement for Renesas to Acquire Sharp's Kameyama Plant No. 2 and Begin Exploring Collaboration",
-          "url": "https://www.renesas.com/en/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring"
+          "name": "LY Corporation",
+          "title": "LINEでAI機能を無料ユーザーの3倍使える！月額480円の「Agent i+ プラン」をLYPプレミアムで提供開始",
+          "url": "https://www.lycorp.co.jp/ja/news/release/021063/"
         },
         {
-          "name": "DIGITIMES",
-          "title": "Renesas to buy Sharp's idle Kameyama No. 2 plant for JPY85 billion to make AI power chips",
-          "url": "https://www.digitimes.com/news/a20261216VL208/renesas-sharp-lcd-panel-plant-power-semiconductors-chips.html"
+          "name": "Keitai Watch",
+          "title": "LINEヤフー、AIを無料版の3倍使える「Agent i+ プラン」開始――月額480円、単独契約も可能",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2165568.html"
         },
         {
-          "name": "DCD",
-          "title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp - DCD",
-          "url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/"
+          "name": "Techno Edge",
+          "title": "LINEのAIを無料版の3倍使える「Agent i+ プラン」、月額480円で開始 LYPプレミアム非会員も単独で加入可能",
+          "url": "https://www.techno-edge.net/article/2026/12/17/6048.html"
         }
       ],
       "tags": [
-        "Power semiconductors",
-        "Renesas",
-        "AI data centers",
-        "Fabs"
+        "LINE Yahoo",
+        "Consumer AI",
+        "Pricing",
+        "Agents"
       ]
     }
   ]

@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T20:30:00Z",
-  "dateLabel": "Sun · Dec 20 2026",
+  "generatedAt": "2026-12-20T20:30:00Z",
+  "dateLabel": "Mon · Dec 21 2026",
   "items": [
     {
       "id": "s1",
       "sport": "soccer",
-      "status": "upcoming",
-      "event": "Premier League — Arsenal vs Manchester United",
-      "line": "Leaders Arsenal (34 pts from 15) host a United side 19th with two wins all season under new boss Pochettino. Man City (31) and Liverpool (29, after beating Spurs 2-1 on Saturday) have each played a game more, so a home win would put Arsenal six points clear.",
-      "whenJst": "Mon Dec 21 · 01:30 JST",
+      "status": "result",
+      "event": "Premier League — Arsenal 3-2 Manchester United",
+      "line": "Havertz scored the winner after Bruno Fernandes got two back. Arsenal stay top, six points clear of Man City. United will be bottom at Christmas on 11 points, only the third time in the club's history.",
+      "whenJst": "Mon Dec 21 · 01:30 JST (finished)",
       "sources": [
         {
           "name": "Sky Sports",
-          "title": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
-          "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more"
+          "title": "Arsenal 3-2 Man Utd: Kai Havertz goal decisive as Gunners leave Red Devils bottom of Premier League at Christmas",
+          "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594"
         },
         {
-          "name": "Sky Sports",
-          "title": "Matheus Cunha: Confidence issues behind Man Utd's nightmare season - but we can win at Arsenal",
-          "url": "https://www.skysports.com/football/news/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal"
+          "name": "ESPN",
+          "title": "Arsenal vs. Man Utd (Dec 20, 2026) Live Score - ESPN",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879204"
         }
       ]
     },
@@ -27,19 +27,54 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "LaLiga — Deportivo La Coruna vs Real Madrid",
-      "line": "Second-placed Real Madrid (40 pts from 17) go to Riazor nine points behind leaders Barcelona (49 from 18). Mbappe and Vinicius Jr are in the squad, and Madrid need the win to keep the title race close before the winter break.",
-      "whenJst": "Mon Dec 21 · 05:00 JST",
+      "event": "Premier League — Chelsea vs Aston Villa",
+      "line": "This Monday night game closes Matchweek 16. Villa are trying to stretch their unbeaten league run to 12 games before Christmas. Villa are without Goretzka and Lindelof, and Chelsea's Joao Pedro is a doubt.",
+      "whenJst": "Tue Dec 22 · 05:00 JST",
       "sources": [
         {
-          "name": "Sky Sports",
-          "title": "Deportivo La Coruna vs Real Madrid; Spanish La Liga",
-          "url": "https://www.skysports.com/football/deportivo-la-coruna-vs-real-madrid/563088"
+          "name": "Aston Villa FC",
+          "title": "Team news for Chelsea clash",
+          "url": "https://www.avfc.co.uk/news/2026/december/18/prematch-team-news-for-chelsea-clash/"
         },
         {
-          "name": "Real Madrid",
-          "title": "Final training session before visiting Deportivo",
-          "url": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-real-madrid-se-esta-entrenando-19-12-2026"
+          "name": "FIFPlay",
+          "title": "Premier League 2026-2027 - Matchday 16",
+          "url": "https://www.fifplay.com/premier-league-2026-2027-matchday-16/"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "sport": "soccer",
+      "status": "upcoming",
+      "event": "Supercoppa Italiana Final — Inter vs Lazio",
+      "line": "A one-game final at San Siro, the first Supercoppa played in Italy in four years after the Saudi editions. It is a rematch of last season's Coppa Italia final, which Inter won 2-0. Chivu's Inter face Gattuso's Lazio.",
+      "whenJst": "Wed Dec 23 · 05:00 JST",
+      "sources": [
+        {
+          "name": "LiveScore",
+          "title": "The best football games in Italy in December 2026",
+          "url": "https://www.livescore.com/en/news/football/more/the-best-football-games-in-italy-in-december-2026-football-italia/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "sport": "tennis",
+      "status": "result",
+      "event": "Stan Wawrinka farewell exhibition — 'One Last Backhand', Geneva",
+      "line": "Wawrinka, 41, ended his 24-year career by beating Monfils 6-4 in a one-set match. He then teamed with Roger Federer, his 2008 Olympic doubles partner, to beat Andy Murray and Monfils 6-3, 6-2 in front of about 10,000 fans.",
+      "whenJst": "Sun Dec 20 · early morning JST (finished)",
+      "sources": [
+        {
+          "name": "ESPN",
+          "title": "Federer reunites with retiring Wawrinka for winning send-off in Geneva",
+          "url": "https://www.espn.com/tennis/story/_/id/50831531/roger-federer-stan-wawrinka-team-one-last-doubles-win"
+        },
+        {
+          "name": "The Japan Times",
+          "title": "Three-time Grand Slam champion Stan Wawrinka says final farewell to tennis - The Japan Times",
+          "url": "https://japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand"
         }
       ]
     }

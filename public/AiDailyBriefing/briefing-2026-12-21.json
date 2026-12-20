@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-20T20:11:11Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Mon · Dec 21 2026",
+    "editionLine": "EDITION No.588 · SYNCED 05:11 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "Agents can now write the code, fine-tune the model and draft the filing. The money and the rules are going to whoever checks that work, and to the parts and power it runs on.",
+    "briefingTitle": "Checking the Work Becomes the Business",
+    "summary": "Today's through-line is that checking AI's work is becoming a business, and regulators are starting to require it. Anthropic's Rattle proof language and new review tools such as Whiteboard and Assert are aimed at code that agents write faster than people can read it. Japan's Digital Agency went further and wrote 'a separate system must verify AI-written code' into government procurement. Thinking Machines' TinkerBench shows agents can already fine-tune cheap specialized models, so evaluation, not training, is the scarce skill. On the money side, rules and capital are both tightening: reverse acquihires now need merger filings, GPU-backed debt rose to 12.67%, and seed money is moving toward physical bottlenecks such as robot motors.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 5 global, 4 Japan · 30 sources"
+  },
+  "gaps": [
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 19,
+      "frontier": 97,
+      "note": "Unchanged. The first $412M loan for the $21B Japan-funded GlobalFoundries fabs puts Japanese public money into mature-node capacity in New York, not Japan. US banks lent where Japan's megabanks would not, while Rapidus's 2nm dates keep slipping."
+    },
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 32,
+      "frontier": 97,
+      "note": "Unchanged. LINE Yahoo is competing on distribution and a ¥480 price, not on its own frontier model. In the US, agents now fine-tune small task-specific models end to end (TinkerBench), which narrows how much a from-scratch national model matters."
+    },
+    {
+      "label": "Depth of private risk capital for AI",
+      "jp": 12,
+      "frontier": 96,
+      "note": "Unchanged. METI's GENIAC physical-AI prize offers about ¥30M plus compute, while in the US a16z and Lightspeed put $80M into one robot-motor maker and Long Journey closed a $236M seed fund. The US is also tightening exits: reverse acquihires now need HSR filings."
+    },
+    {
+      "label": "AI governance & agent readiness",
+      "jp": 44,
+      "frontier": 43,
+      "note": "Japan up 3. The Digital Agency's DS-930 writes AI-driven development into government contracts: data rules by confidentiality level, AI usage logs, and verification separate from the AI that wrote the code. We found no US federal equivalent. Japan's AI rules are now as concrete as the US's, or more so."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "funding",
+      "source": "FTC",
+      "time": "Dec 17",
+      "headline": "FTC and DOJ Say AI 'License-and-Hire' Deals Now Need Merger Filings, the Same Week What Was Left of Character.AI Sold for $24.7M in Bankruptcy",
+      "dek": "The Inflection, Character and Scale-style exit, in which a big company licenses a startup's technology and hires its key people, now faces a Hart-Scott-Rodino filing and a 30-day wait above $133.9M.",
+      "analysis": {
+        "happening": "On Dec 17 the FTC and DOJ said a deal that transfers IP (exclusive or not) together with key staff (founders, officers, or most of the technical team) counts as an asset acquisition. Above $133.9M it needs an HSR filing. Separately, a Delaware court approved selling Character.AI's platform for $24.7M plus a $20M Disney license.",
+        "now": "This closes AI's fastest exit route, so expect fewer rescue deals and more ordinary acquisitions. Character.AI shows what is left after a 2024-style founder hire: a shell sold for parts. Caveat: the statement is guidance, not law. The FTC still has to prove a violation, and deals under the threshold are untouched.",
+        "future": "Watch whether the FTC looks back at deals that were never filed, such as Nvidia–Groq and Meta–Scale, and whether acquirers switch to buying whole companies, which is better for seed investors and employees holding options. Founders negotiating term sheets should push for continuity and escrow clauses."
+      },
+      "sources": [
+        {
+          "name": "FTC",
+          "title": "FTC, DOJ Issue Antitrust Policy Statement on 'Reverse Acquihires'",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
+        },
+        {
+          "name": "The Next Web",
+          "title": "FTC and DOJ say AI 'reverse acquihires' now need a merger filing",
+          "url": "https://thenextweb.com/news/ftc-doj-reverse-acquihires-hsr-merger-filing"
+        },
+        {
+          "name": "Sullivan & Cromwell",
+          "title": "Reverse Acquihires May Be Subject to Hart-Scott-Rodino Premerger Notification Requirements",
+          "url": "https://www.sullcrom.com/insights/memo/2026/December/Reverse-Acquihires-May-Require-HSR-Premerger-Notification"
+        },
+        {
+          "name": "Latin Times",
+          "title": "Judge Approves Character.AI's $24.7M Sale and $20M Disney Deal Under Strict New Privacy Rules for User Chats",
+          "url": "https://www.latintimes.com/judge-approves-character-ai-sale-user-chats-unresolved-602916"
+        }
+      ],
+      "tags": [
+        "M&A",
+        "Antitrust",
+        "Acquihire",
+        "Exits"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "launches",
+      "source": "GitHub / Hacker News",
+      "time": "Dec 17-20",
+      "headline": "Checking Agent Code Becomes a Product: Anthropic's Rattle Proof Language Passes 25k Stars and Gets Community Ports, While Whiteboard (YC W26) and Assert Launch Review Tools for Agent PRs",
+      "dek": "Agents now write code faster than people can check it, so formal proofs and new review interfaces are filling the gap.",
+      "analysis": {
+        "happening": "Anthropic posted Rattle, a Rust-like language whose contracts are proved down to x86 machine code, on Dec 17. By Dec 20 it had 25.1k stars, and outside developers had ported its checker to Rust and Apple Silicon. Whiteboard (HN) turns PRs into evidence-linked walkthroughs. Assert lets you try the running app before reading the diff.",
+        "now": "Effort is moving from writing code to verifying it. Anthropic won't maintain Rattle or accept contributions, so packaging, ports and proof tooling are open for anyone to build. Caveats: Rattle has had no security audit and runs only on x86-64 Linux. Assert is frontend-only. Neither startup has disclosed pricing or funding.",
+        "future": "Watch for a maintained community fork of Rattle and for GitHub or Cursor building review into their products. Opening for an AWS-fluent builder: backend and infrastructure review, such as AWS changes shown as diagrams and seeded test environments, or an MCP server that proves a function."
+      },
+      "sources": [
+        {
+          "name": "GitHub",
+          "title": "anthropics/rattle",
+          "url": "https://github.com/anthropics/rattle"
+        },
+        {
+          "name": "Gavin Ray (blog)",
+          "title": "Bringing Anthropic's Rattle proof checker to Rust",
+          "url": "https://gavinray97.github.io/blog/bringing-anthropics-rattle-proof-checker-rust"
+        },
+        {
+          "name": "Hacker News",
+          "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+          "url": "https://news.ycombinator.com/item?id=50941287"
+        },
+        {
+          "name": "Hacker News",
+          "title": "Show HN: Assert – A new way to review software",
+          "url": "https://news.ycombinator.com/item?id=50957838"
+        }
+      ],
+      "tags": [
+        "Formal verification",
+        "Code review",
+        "Coding agents",
+        "Open source"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "research",
+      "source": "Thinking Machines Lab",
+      "time": "Dec 18",
+      "headline": "Thinking Machines' TinkerBench: The Best Agents Now Fine-Tune Small Models End to End on a $250 Budget, and the Results Cost 10-218x Less to Run Than Frontier Models",
+      "dek": "A new 20-task benchmark tests whether agents can do a full fine-tuning job, from choosing a base model to shipping a checkpoint.",
+      "analysis": {
+        "happening": "TinkerBench was built with Proximal and has 20 tasks, 10 of them public. Agents pick an open base model, build data and evals, train on Tinker, and are scored on hidden data. Top scores: GPT-6.3 Astra 31.4, Fable 5.2 28.7, Opus 5.5 26.9. The best runs lift task performance by about 30%.",
+        "now": "Agents can now do work that used to need an ML engineer, which favours companies selling cheap specialized models over companies selling frontier tokens. Thinking Machines benefits too, since it owns the Tinker API. Caveat: the benchmark is vendor-built, averages only three runs, and reports no variance. Each run takes 3-17 hours.",
+        "future": "Artificial Analysis now hosts a TinkerBench-AA leaderboard, so watch whether other labs post scores. Opening: an agent that builds a small task-specific model for a company's workflow, which can now be benchmarked and pitched with numbers."
+      },
+      "sources": [
+        {
+          "name": "Thinking Machines Lab",
+          "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+          "url": "https://thinkingmachines.ai/news/tinkerbench/"
+        },
+        {
+          "name": "AlphaSignal",
+          "title": "Thinking Machines' TinkerBench Challenges Coding Agents to Fine-Tune Models end to End",
+          "url": "https://alphasignal.ai/news/thinking-machines-tinkerbench-challenges-coding-agents-to-fine-tune-models-end"
+        },
+        {
+          "name": "Data Phoenix",
+          "title": "Thinking Machines Lab releases TinkerBench for fine-tuning",
+          "url": "https://dataphoenix.info/news/thinking-machines-lab-tinkerbench"
+        }
+      ],
+      "tags": [
+        "Thinking Machines",
+        "Benchmarks",
+        "Fine-tuning",
+        "Agents"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "funding",
+      "source": "Lightspeed / Fortune",
+      "time": "Dec 17-20",
+      "headline": "SF Money Moves to Physical Bottlenecks: a16z and Lightspeed Co-Lead an $80M Series A in US Robot-Motor Maker Westmag, and Long Journey Closes a $236.4M Seed Fund That Skips Consumer AI",
+      "dek": "Top early-stage investors are betting that physical AI is held back by parts made in China and by hardware, not by models.",
+      "analysis": {
+        "happening": "Westmag makes motors and actuators: a drone uses at least 4, a humanoid robot more than 20. The round follows an $11M seed six months ago. Founders Fund, Lux and Menlo joined, and Westmag plans more than 10x manufacturing capacity. Long Journey's Fund V ($236.4M, up from $181.8M) targets AI's physical bottlenecks and deep tech.",
+        "now": "Westmag's demand comes from policy: FCC limits on foreign drone parts and tariffs of up to 100% on imported drones and parts. Caveat: it has disclosed no customers or unit costs, and that demand could reverse if policy changes. A seed fund's thesis list does not guarantee where its checks go.",
+        "future": "Watch whether Figure or Apptronik names Westmag as a supplier, and what Long Journey's first Fund V checks are. Openings: US or allied versions of other robot parts that China dominates, such as reducers, encoders and magnets. Japan's Harmonic Drive and Nidec are the listed companies to compare against."
+      },
+      "sources": [
+        {
+          "name": "Lightspeed Venture Partners",
+          "title": "Westmag's $80M Series A: Building America's High-Performance Motor & Actuator Industry",
+          "url": "https://www.lsvp.com/stories/westmags-80m-series-a-building-americas-high-performance-motor-and-actuator-industry.md"
+        },
+        {
+          "name": "a16z",
+          "title": "Investing in Westmag",
+          "url": "https://a16z.com/announcement/investing-in-westmag/"
+        },
+        {
+          "name": "Fortune",
+          "title": "Exclusive: Long Journey Ventures raised exactly $236,363,636.36 to back the 'magically weird'",
+          "url": "https://fortune.com/2026/12/17/exclusive-long-journey-ventures-raised-exactly-236363636-36-to-back-the-magically-weird/"
+        },
+        {
+          "name": "HedgeCo",
+          "title": "Long Journey Ventures Closes Fifth Seed Fund at $236.4 Million, Stepping Up From Prior Vehicle",
+          "url": "https://hedgeco.net/news/12/2026/long-journey-ventures-closes-fifth-seed-fund-at-236-4-million-stepping-up-from-prior-vehicle.html"
+        }
+      ],
+      "tags": [
+        "Physical AI",
+        "Robotics",
+        "a16z",
+        "Lightspeed",
+        "New fund"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "hardware",
+      "source": "The Next Web",
+      "time": "Dec 18",
+      "headline": "GPU-Backed Debt Reprices: Sharon AI's $400M Brookfield Loan Costs 12.67%, Up From 9.95% Two Months Ago, as Nscale Looks at a Reverse Merger to Reach Cash",
+      "dek": "Interest on loans secured by GPUs is one of the few public prices for neocloud risk, and it rose about 270 basis points in a quarter.",
+      "analysis": {
+        "happening": "Sharon AI disclosed borrowing up to $400M from Brookfield at a fixed 12.67%. The loan is secured by its Nvidia GPUs and contracts, capped at 50% of collateral value. Its October $356M loan was at 9.95%. Nscale, with $5.5B of debt, is exploring a merger with Ionic Digital to reach Ionic's $561M of cash.",
+        "now": "Lenders are starting to charge for GPU depreciation and tenant risk. Fully drawn, Sharon's loan costs about $50M a year in interest. Caveat: this is one smaller borrower and the filing gives no reason for the higher rate. CoreWeave's investment-grade deal was oversubscribed, so the market is splitting rather than closing.",
+        "future": "Track the next GPU-backed loans and GPU ABS deals. If neoclouds with hyperscaler contracts keep getting cheaper money than merchant-capacity operators, the split is real. Public names to watch: NBIS, CRWV, APLD. Lending against GPUs and pricing their resale value looks like an open niche."
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%",
+          "url": "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67"
+        },
+        {
+          "name": "Finviz",
+          "title": "Sharon AI secures US$400 million GPU-backed debt facility with Brookfield",
+          "url": "https://finviz.com/news/435122/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield"
+        },
+        {
+          "name": "The Star (Reuters)",
+          "title": "Nscale explores Ionic Digital merger as financial pressures mount",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/16/nscale-explores-ionic-digital-merger-as-financial-pressures-mount"
+        }
+      ],
+      "tags": [
+        "Neoclouds",
+        "GPU debt",
+        "Private credit",
+        "Brookfield"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "launches",
+      "source": "Digital Agency / Business+IT",
+      "time": "Dec 17",
+      "headline": "Japan's Digital Agency Publishes a 96-Page Rulebook for AI-Written Government Software: AI Can Write Most of the Code, Humans Keep the Liability, and a Separate System Must Verify It",
+      "dek": "DS-930 makes coding agents part of procurement, with contract clauses, sandboxes, usage logs and independent verification, ahead of any comparable US federal standard.",
+      "analysis": {
+        "happening": "Released Dec 17, DS-930's rules cover what data can go into AI at each confidentiality level, allowed tools, contract and spec clauses, and AI usage logs. Its practice half has 22 prompt examples, sandbox settings and 5 checklists. It requires test-driven development and verification by something other than the AI that wrote the code.",
+        "now": "Japan is ahead of the US here: we found no federal equivalent that writes agentic coding into contracts. Japanese government IT is built by large system integrators, so NTT Data and Fujitsu will need to retool. Caveat: tool names are examples, not mandates, and the checklists arrive later.",
+        "future": "Watch whether 2027 government tenders include DS-930 clauses, and whether prefectures and banks copy it, as they often do with Digital Agency standards. Builder opening: compliance tooling that produces the required AI logs, SBOMs and evidence of separate verification for those integrators."
+      },
+      "sources": [
+        {
+          "name": "Business+IT",
+          "title": "デジタル庁、AI駆動開発の実践指針を公表　作業の多くをAIに任せ責任は人間が負う",
+          "url": "https://www.sbbit.jp/article/cont1/189377"
+        },
+        {
+          "name": "Digital Agency (PDF)",
+          "title": "DS-930 AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ― 2026",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf"
+        },
+        {
+          "name": "Livedoor News",
+          "title": "デジタル庁、政府システム向け「AI駆動開発実践ガイドブック」を公表",
+          "url": "https://news.livedoor.com/article/detail/33084437/"
+        }
+      ],
+      "tags": [
+        "Digital Agency",
+        "AI coding agents",
+        "GovTech",
+        "Procurement"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "Reuters via Stock Analysis",
+      "time": "Dec 18",
+      "headline": "Japan's State Lender Brings In JPMorgan and BofA for a $412M First Loan to the $21B Japan-Funded GlobalFoundries Fabs in New York, as Japan's Megabanks Stay Out",
+      "dek": "This is the first money from Japan's $550B US investment pledge to reach a chip fab, and it builds mature-node capacity in America, not Japan.",
+      "analysis": {
+        "happening": "JBIC lends about $137M, and JPMorgan and BofA about $275M, to Japan Invest 6, a US vehicle JBIC owns. Announced Dec 18, the loan funds Fab 8.2 in Malta, NY. It is part of up to $21B of Japanese money for two fabs GlobalFoundries will run, each about $10B. First output is due in 2029.",
+        "now": "Japanese public money is building fabs in the US while Rapidus is still pushing back its 2nm dates at home. GlobalFoundries puts in no equity and earns fees, so Japan carries the capital risk. Renesas and Apple are named as early customers. Caveat: Japan's megabanks stayed out because long-term dollar funding is expensive for them.",
+        "future": "Watch whether the megabanks join later loan tranches and which Japanese toolmakers and materials suppliers win orders at the Malta site. For investors, the companies that gain are the Japanese suppliers to these fabs, not a domestic foundry."
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis (Reuters)",
+          "title": "JPMorgan, BofA join Japan's state lender in $412M first loan for GlobalFoundries chip plant",
+          "url": "https://stockanalysis.com/news/jbic-jpmorgan-bofa-globalfoundries-new-york-fab-loan/"
+        },
+        {
+          "name": "KELO (Reuters)",
+          "title": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+          "url": "https://kelo.com/2026/12/17/jpmorgan-bofa-to-help-finance-21-billion-japan-backed-us-chip-project/"
+        },
+        {
+          "name": "TechNewsReel",
+          "title": "Japan's JBIC Provides $137 Million Loan for New York Semiconductor Plant",
+          "url": "https://technewsreel.com/semiconductors-and-chips/japan-s-jbic-provides-137-million-loan-for-new-york-semiconductor-plant"
+        }
+      ],
+      "tags": [
+        "JBIC",
+        "GlobalFoundries",
+        "US-Japan deal",
+        "Foundry"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "research",
+      "source": "Robot Start",
+      "time": "Dec 17",
+      "headline": "METI's Physical-AI Challenge Offers Students a ¥30M Prize Pool and Up to ¥400M in Compute, the Same Week Physical Intelligence Reportedly Raised $1.5B at $20.6B",
+      "dek": "Algomatic Dynamics' dexterous robot-hand challenge joins GENIAC-PRIZE 2026, and it shows plainly how far apart Japan and the US are on robot foundation models.",
+      "analysis": {
+        "happening": "GENIAC-PRIZE 2026 Theme 2 (METI/NEDO) has about ¥30M in prizes and up to ¥400M in compute. On Dec 17, Algomatic Dynamics (¥5B raised in September) was picked to run a challenge: students train a robot hand in simulation to rotate objects, then run it on a real Japanese-made LEAP hand. Awards are Mar 29, 2027.",
+        "now": "Japan is funding people and data for physical AI, while the US is funding frontier robot models. Physical Intelligence's reported raise (not confirmed by the company) is roughly 7,000x this prize pool. Japan's advantages are robot hardware and access to factories. Its gap is the scale of robot foundation models.",
+        "future": "Watch which finalists get hired or funded, and whether Japanese robot-hand and data-collection startups end up supplying US labs instead of competing with them. Selling robot training data and teleoperation data to those labs looks like the realistic opening."
+      },
+      "sources": [
+        {
+          "name": "Robot Start",
+          "title": "経産省・NEDOの「GENIAC-PRIZE 2026」自由参加課題にAlgomatic Dynamicsが採択 多指ハンドによる物体回転操作の制御を学生が競う",
+          "url": "https://robotstart.info/article/2026/12/17/382750.html"
+        },
+        {
+          "name": "PR TIMES",
+          "title": "Algomatic Dynamics、経済産業省・NEDOが実施する「GENIAC-PRIZE 2026」の【自由参加課題】に採択",
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000186966.html"
+        },
+        {
+          "name": "The Next Web",
+          "title": "Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1",
+          "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"
+        }
+      ],
+      "tags": [
+        "Physical AI",
+        "GENIAC",
+        "METI",
+        "Robotics"
+      ]
+    },
+    {
+      "id": "j4",
+      "region": "japan",
+      "cat": "launches",
+      "source": "LY Corporation / Keitai Watch",
+      "time": "Dec 17",
+      "headline": "LINE Yahoo Charges ¥480 a Month for Its Agent i+ Plan, About One-Seventh of ChatGPT Plus, Betting on LINE's Reach Rather Than Frontier Models",
+      "dek": "Japan's biggest messaging platform is testing whether consumers will pay a small mobile add-on price for AI inside the chat app they already use.",
+      "analysis": {
+        "happening": "Agent i+ launched Dec 17 at ¥480 a month including tax. It triples the free usage limits for Agent i in LINE and on Yahoo! JAPAN's website, and does not require an LYP Premium membership. It follows the Dec 7 '@Agent i' group-chat feature, which reads up to 300 recent messages.",
+        "now": "US consumer AI is priced around $20 a month for frontier-model access. LINE Yahoo is betting instead on distribution and a small price. Caveat: subscribers get higher usage limits, not a better model, the standalone Agent i and Yahoo! JAPAN apps aren't covered yet, and LINE Yahoo gave no subscriber targets.",
+        "future": "Watch for paid-user numbers in earnings and for OpenAI or Google answering with Japan-specific pricing. Agent i is spreading into topic-specific agents for shopping and furusato nozei, which could leave room for outside developers to build LINE integrations."
+      },
+      "sources": [
+        {
+          "name": "LY Corporation",
+          "title": "LINEでAI機能を無料ユーザーの3倍使える！月額480円の「Agent i+ プラン」をLYPプレミアムで提供開始",
+          "url": "https://www.lycorp.co.jp/ja/news/release/021063/"
+        },
+        {
+          "name": "Keitai Watch",
+          "title": "LINEヤフー、AIを無料版の3倍使える「Agent i+ プラン」開始――月額480円、単独契約も可能",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2165568.html"
+        },
+        {
+          "name": "Techno Edge",
+          "title": "LINEのAIを無料版の3倍使える「Agent i+ プラン」、月額480円で開始 LYPプレミアム非会員も単独で加入可能",
+          "url": "https://www.techno-edge.net/article/2026/12/17/6048.html"
+        }
+      ],
+      "tags": [
+        "LINE Yahoo",
+        "Consumer AI",
+        "Pricing",
+        "Agents"
+      ]
+    }
+  ]
+}
