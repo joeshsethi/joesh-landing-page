@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T20:30:00Z",
-  "dateLabel": "Mon · Dec 21 2026",
+  "generatedAt": "2026-12-21T20:04:45Z",
+  "dateLabel": "Tue · Dec 22 2026",
   "items": [
     {
       "id": "s1",
       "sport": "soccer",
-      "status": "result",
-      "event": "Premier League — Arsenal 3-2 Manchester United",
-      "line": "Havertz scored the winner after Bruno Fernandes got two back. Arsenal stay top, six points clear of Man City. United will be bottom at Christmas on 11 points, only the third time in the club's history.",
-      "whenJst": "Mon Dec 21 · 01:30 JST (finished)",
+      "status": "upcoming",
+      "event": "Supercoppa Italiana final — Inter vs Lazio",
+      "line": "One-game final at San Siro. Inter won both Serie A and the Coppa Italia last season; Lazio are in as the beaten cup finalists, so this is a rematch of that final. Set the alarm for early Wednesday.",
+      "whenJst": "Wed Dec 23 · 05:00 JST",
       "sources": [
         {
-          "name": "Sky Sports",
-          "title": "Arsenal 3-2 Man Utd: Kai Havertz goal decisive as Gunners leave Red Devils bottom of Premier League at Christmas",
-          "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594"
+          "name": "Inter",
+          "title": "Supercoppa Italiana: Inter vs. Lazio on 22 December at San Siro",
+          "url": "https://www.inter.it/en/news/supercoppa-italiana-inter-lazio-22-december-2026-san-siro"
         },
         {
-          "name": "ESPN",
-          "title": "Arsenal vs. Man Utd (Dec 20, 2026) Live Score - ESPN",
-          "url": "https://www.espn.com/soccer/match/_/gameId/401879204"
+          "name": "Paramount+",
+          "title": "How To Watch Inter vs. Lazio In The 2026 Italian Supercup",
+          "url": "https://www.paramountplus.com/sneak-peak/how-to-watch-inter-vs-lazio-italian-supercup-2026/"
         }
       ]
     },
@@ -27,54 +27,79 @@
       "id": "s2",
       "sport": "soccer",
       "status": "upcoming",
-      "event": "Premier League — Chelsea vs Aston Villa",
-      "line": "This Monday night game closes Matchweek 16. Villa are trying to stretch their unbeaten league run to 12 games before Christmas. Villa are without Goretzka and Lindelof, and Chelsea's Joao Pedro is a doubt.",
-      "whenJst": "Tue Dec 22 · 05:00 JST",
+      "event": "Premier League title race — Newcastle vs Man City, then Crystal Palace vs Arsenal",
+      "line": "Leaders Arsenal are six points clear of City after 16 games. City go first at Newcastle on Boxing Day and can halve the gap before Arsenal visit Palace (Mon Dec 28, 04:00 JST). Bottom club Man Utd host Nott'm Forest just before that, at 01:30 JST Monday.",
+      "whenJst": "Sun Dec 27 · 05:00 JST",
       "sources": [
         {
-          "name": "Aston Villa FC",
-          "title": "Team news for Chelsea clash",
-          "url": "https://www.avfc.co.uk/news/2026/december/18/prematch-team-news-for-chelsea-clash/"
+          "name": "Premier League",
+          "title": "SEVEN Boxing Day matches confirmed as festive fixtures are released",
+          "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
         },
         {
-          "name": "FIFPlay",
-          "title": "Premier League 2026-2027 - Matchday 16",
-          "url": "https://www.fifplay.com/premier-league-2026-2027-matchday-16/"
+          "name": "Al Jazeera",
+          "title": "Arsenal leave Man United bottom of the table for Christmas – key takeaways",
+          "url": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino"
         }
       ]
     },
     {
       "id": "s3",
-      "sport": "soccer",
+      "sport": "tennis",
       "status": "upcoming",
-      "event": "Supercoppa Italiana Final — Inter vs Lazio",
-      "line": "A one-game final at San Siro, the first Supercoppa played in Italy in four years after the Saudi editions. It is a rematch of last season's Coppa Italia final, which Inter won 2-0. Chivu's Inter face Gattuso's Lazio.",
-      "whenJst": "Wed Dec 23 · 05:00 JST",
+      "event": "Six Kings Slam, Riyadh — Alcaraz, Djokovic, Zverev",
+      "line": "Exhibition on Netflix. Zverev-Fritz opens; Alcaraz plays the winner Tue Dec 29, 01:30 JST, with Djokovic's semi to follow. Final Thu Dec 31, not before 03:00 JST. Medvedev is listed in the sixth spot; Sinner is out after knee surgery and will also miss the Australian Open.",
+      "whenJst": "Mon Dec 28 · 01:30 JST",
       "sources": [
         {
-          "name": "LiveScore",
-          "title": "The best football games in Italy in December 2026",
-          "url": "https://www.livescore.com/en/news/football/more/the-best-football-games-in-italy-in-december-2026-football-italia/"
+          "name": "Netflix Tudum",
+          "title": "Six Kings Slam 2026: Date, Players, Matches, Schedule, Start Times, and How to Watch on Netflix",
+          "url": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Jannik Sinner ruled out of 2027 Australian Open after knee surgery",
+          "url": "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis"
         }
       ]
     },
     {
       "id": "s4",
       "sport": "tennis",
-      "status": "result",
-      "event": "Stan Wawrinka farewell exhibition — 'One Last Backhand', Geneva",
-      "line": "Wawrinka, 41, ended his 24-year career by beating Monfils 6-4 in a one-set match. He then teamed with Roger Federer, his 2008 Olympic doubles partner, to beat Andy Murray and Monfils 6-3, 6-2 in front of about 10,000 fans.",
-      "whenJst": "Sun Dec 20 · early morning JST (finished)",
+      "status": "upcoming",
+      "event": "United Cup 2027 — Perth and Sydney",
+      "line": "The mixed-team season opener starts New Year's Day at Japan-friendly hours, with Coco Gauff, Holger Rune and Emma Raducanu among the names. Final in Sydney on Sun Jan 10, a week before the Australian Open begins on Jan 17.",
+      "whenJst": "Fri Jan 1 – Sun Jan 10 · session times vary",
+      "sources": [
+        {
+          "name": "TSN",
+          "title": "2027 United Cup Tennis Schedule",
+          "url": "https://www.tsn.ca/tennis/article/2027-united-cup-tennis-schedule/"
+        },
+        {
+          "name": "Tennis Up To Date",
+          "title": "United Cup 2027 groups confirmed as Coco Gauff, Holger Rune and Emma Raducanu headline star-studded field",
+          "url": "https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "sport": "soccer",
+      "status": "upcoming",
+      "event": "AFC Asian Cup — Japan vs Indonesia",
+      "line": "Japan open their Asian Cup in Jeddah, in a group with Thailand and defending champions Qatar. It is a prime-time evening kickoff in Japan, though ESPN still listed the time as TBD. The tournament starts Jan 7 in Saudi Arabia.",
+      "whenJst": "Mon Jan 11 · 19:30 JST (reported)",
       "sources": [
         {
           "name": "ESPN",
-          "title": "Federer reunites with retiring Wawrinka for winning send-off in Geneva",
-          "url": "https://www.espn.com/tennis/story/_/id/50831531/roger-federer-stan-wawrinka-team-one-last-doubles-win"
+          "title": "AFC Asian Cup: Japan drawn to face Qatar, Thailand, Indonesia; South Korea play Vietnam",
+          "url": "https://www.espn.com/soccer/story/_/id/48727844"
         },
         {
-          "name": "The Japan Times",
-          "title": "Three-time Grand Slam champion Stan Wawrinka says final farewell to tennis - The Japan Times",
-          "url": "https://japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand"
+          "name": "RRI",
+          "title": "Indonesia Faces Tough Group-Stage Tests at Asian Cup 2027",
+          "url": "https://rri.co.id/en/sport/2843681/indonesia-faces-tough-group-stage-tests-at-asian-cup-2027"
         }
       ]
     }

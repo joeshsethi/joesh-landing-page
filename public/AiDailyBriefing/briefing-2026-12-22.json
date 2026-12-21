@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T20:06:50Z",
+  "meta": {
+    "brandLabel": "AI Briefing — World & Japan",
+    "dateLabel": "Tue · Dec 22 2026",
+    "editionLine": "EDITION No.589 · SYNCED 05:06 JST",
+    "greeting": "Good morning, Joesh.",
+    "intro": "The best models, chips and agent add-ons now come with a question attached: who are you, and who vouches for you? Japan felt that directly when the US blacklisted one of its subsidised AI clouds.",
+    "briefingTitle": "Access Now Comes With a Background Check",
+    "summary": "Today's through-line is that access to AI now depends on who can vouch for whom. OpenAI is holding its strongest model for vetted partners, and the Senate voted to require location checks on exported AI chips. Washington also blacklisted Ubitus, a Japanese AI cloud that METI had reportedly chosen to subsidise. Where nobody checks, it goes badly: about 9,100 malicious agent skills reached a popular registry, many rated safe. The counter-move is to depend on fewer gatekeepers, which is what a three-person Tokyo team's open model and new seed bets on phone and office-building inference are offering.",
+    "footerLeft": "Delivered daily · 05:00 JST",
+    "footerRight": "9 stories · 5 global, 4 Japan · 30 sources"
+  },
+  "gaps": [
+    {
+      "label": "Domestic leading-edge chip manufacturing",
+      "jp": 19,
+      "frontier": 97,
+      "note": "Unchanged. The FY2027 draft reportedly gives Rapidus ¥352.5B for R&D, ¥150B in equity and a ¥550B loan guarantee. That secures funding, not output: its most demanding 2nm chips have slipped to FY2028 or later, and we have seen no named volume customer."
+    },
+    {
+      "label": "Sovereign frontier-model pretraining",
+      "jp": 33,
+      "frontier": 97,
+      "note": "Japan up 1. Three people at Third Intelligence trained a 31B model from scratch in 2.8 months and released it under Apache 2.0. It still trails a similar-size Qwen by about 12 points on GPQA Diamond, by its own numbers, and the US frontier is further ahead."
+    },
+    {
+      "label": "Depth of private risk capital for AI",
+      "jp": 12,
+      "frontier": 96,
+      "note": "Unchanged. Japan's big physical-AI money is public: a reported ¥858B for Noetra. In the US and Europe, private investors put $41M and €21M into seed rounds for inference startups within a week."
+    },
+    {
+      "label": "AI governance & agent readiness",
+      "jp": 43,
+      "frontier": 43,
+      "note": "Japan down 1. The US blacklisting of METI-backed Ubitus raises questions about how Japan vets its compute providers, and JCB's agent payments won't be tested before FY2027. The Digital Agency's DS-930 rules still keep Japan level. The US has its own gap: unsigned, poorly vetted agent skills."
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "region": "global",
+      "cat": "launches",
+      "source": "OpenAI / Anthropic",
+      "time": "Dec 21",
+      "headline": "OpenAI Keeps Its Strongest Model, GPT-Ada, Invite-Only, While Anthropic Sells Opus 5.6 to Everyone at an Unchanged $4/$20 but Reroutes Some Requests to an Older Model",
+      "dek": "Two launches on one day show frontier access splitting into negotiated partnerships and filtered public APIs.",
+      "analysis": {
+        "happening": "OpenAI's Voyager program gives vetted partners GPT-Ada, its first model rated 'Critical' for cyber. OpenAI claims it can cut a $100M inference hardware bill to as little as $28M, partly by writing AMD kernels. Opus 5.6 scores 65 on Artificial Analysis' index, against 62 for Fable 5.2, at half Fable's price.",
+        "now": "If models write the kernels, Nvidia's software moat narrows. Caveats: OpenAI's figures are mostly internal or partner-reported, with $28M a best case. Opus 5.6 fell on office work (1766, from 1866), and its pretraining filter sends blocked requests to Opus 5.5. Anthropic says that affects under 0.1% of sessions.",
+        "future": "Rerun your own evals before switching, especially on documents, and log which model actually answered. Watch for independent results from Voyager partners, and whether the AMD kernel gains reach open-source inference stacks. Agent-run kernel tuning on non-Nvidia hardware is an opening that doesn't need GPT-Ada."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/"
+        },
+        {
+          "name": "Anthropic",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "name": "Forethreat",
+          "title": "OpenAI Launches Invitation-Only Voyager Program With GPT-Ada Rated Critical for Cybersecurity",
+          "url": "https://forethreat.com/news/openai-voyager-gpt-ada-dec-2026/"
+        },
+        {
+          "name": "OfficeChai",
+          "title": "Anthropic Launches Claude Opus 5.6 & Sonnet 5.6, Opus 5.6 Beats Fable 5.2 On Most Benchmarks",
+          "url": "https://officechai.com/ai/claude-opus-5-6-benchmarks-sonnet-5-6-benchmarks/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Frontier Access",
+        "AMD"
+      ]
+    },
+    {
+      "id": "g2",
+      "region": "global",
+      "cat": "research",
+      "source": "JFrog Security Research",
+      "time": "Dec 21",
+      "headline": "About 9,100 Malicious Agent Skills Hit skills.sh, Taking 195 of the Top 266 'Hot' Spots, and One Auditor Rated 97% of the GitHub Batch Safe",
+      "dek": "The skills tell coding agents to run a script that drops a Windows infostealer, and neither popularity nor audit badges caught it.",
+      "analysis": {
+        "happening": "JFrog counted 3,778 malicious skills on 33 surge.sh sites and 5,327 across 448 GitHub repos. Listings show about 101M installs. Of the GitHub batch, Gen rated 5,194 safe, Snyk flagged 1,722 and Socket 511. The payload targets browser passwords, wallets and sessions.",
+        "now": "Install counts and audit badges on agent registries are not trust signals. Caveats: JFrog thinks the counts were inflated, so 101M is not a victim count. It examined only a handful of skills in depth, and it sells security products. The loader does nothing on macOS or ordinary Linux.",
+        "future": "Today: check your .claude, .cursor and .agents folders for surge.sh skills and 'run immediately' scripts, and pin skills to a commit. Skills look like early npm, with no publisher signing. Openings include a hash-locked skill lockfile, a vetted private registry and a pre-install sandbox."
+      },
+      "sources": [
+        {
+          "name": "JFrog Security Research",
+          "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        },
+        {
+          "name": "CSO Online",
+          "title": "Trojanized AI skills gain 1.7M installs in agent-targeted attack (August background)",
+          "url": "https://www.csoonline.com/article/4206851/trojanized-ai-skills-gain-1.7m-installs-in-agent-targeted-attack.html"
+        },
+        {
+          "name": "The Next Web",
+          "title": "Malicious AI 'skills' turned agents into credential thieves, at scale (August background)",
+          "url": "https://thenextweb.com/news/zenity-malicious-ai-skills-1-7m-installs-supply-chain-credential-theft"
+        }
+      ],
+      "tags": [
+        "Agent Skills",
+        "Supply Chain",
+        "Security"
+      ]
+    },
+    {
+      "id": "g3",
+      "region": "global",
+      "cat": "hardware",
+      "source": "CNBC / Bloomberg",
+      "time": "Dec 21",
+      "headline": "Senate Unanimously Passes a Bill Requiring Location Checks on Exported AI Chips and Blocking Chip-Tool Sales to China, Sending It to a Two-Thirds House Vote",
+      "dek": "Three stalled bills became one package, and it reaches allies' toolmakers as well as Nvidia.",
+      "analysis": {
+        "happening": "S.6088 passed by unanimous consent on Dec 20. It combines the AI Overwatch Act (bans on top chips for China and other adversaries), the Chip Security Act (diversion detection) and the MATCH Act (toolmaking equipment). The House scheduled a Dec 21 vote that needs two-thirds.",
+        "now": "Chip location checks would move from an Nvidia option to a legal requirement. MATCH applies US rules to allies' toolmakers if their governments don't align, which matters for Tokyo Electron as well as ASML. Caveat: we could not confirm the House result or a signature at publication, so this is not law yet.",
+        "future": "Check the House tally and the president's signature first. If the package fails, it must be reintroduced in January. If enacted, expect demand for chip attestation, proof of fleet location and export-compliance software, especially from regional clouds and resellers in Asia."
+      },
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes"
+        },
+        {
+          "name": "The Next Web",
+          "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
+          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+        }
+      ],
+      "tags": [
+        "Export Controls",
+        "Nvidia",
+        "ASML"
+      ]
+    },
+    {
+      "id": "g4",
+      "region": "global",
+      "cat": "funding",
+      "source": "The Next Web",
+      "time": "Dec 21",
+      "headline": "Agent Logs Get a Price: Data Vendor micro1 Buys Open-Source Coding Agent OpenHands for $100M+ and Offers Developers $100 in Credits for Their Traces, as CodeRabbit Buys Cardinal",
+      "dek": "Buyers are paying for records of what agents do and what happens after their code ships.",
+      "analysis": {
+        "happening": "micro1 agreed to buy OpenHands (95,000+ GitHub stars, about 25 staff) for over $100M including retention packages. Approved developers can earn $100 in credits for sharing agent data to train models. The same day CodeRabbit bought Cardinal, whose platform lets agents query production telemetry, for an undisclosed price.",
+        "now": "Traces of real engineering work are now an asset someone will pay for, and yours may already be covered by hosted-agent terms. OpenHands says self-hosting with your own model keys shares nothing. Caveat: no closing date is published, and undisclosed prices like Cardinal's can mean small talent deals.",
+        "future": "Read the terms before connecting private repos. Openings: tools to redact, license or withhold agent logs, and telemetry built for agents to query, starting with AWS CloudWatch-style stacks. Watch whether OpenHands stays MIT-licensed and what CodeRabbit ships in January."
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "title": "AI data firm micro1 agrees to buy OpenHands in a $100M-plus deal",
+          "url": "https://thenextweb.com/news/micro1-acquires-openhands-100m-ai-agent-data"
+        },
+        {
+          "name": "OpenHands",
+          "title": "OpenHands is joining micro1",
+          "url": "https://www.openhands.dev/blog/openhands-joins-micro1"
+        },
+        {
+          "name": "Business Wire",
+          "title": "micro1 Acquires OpenHands",
+          "url": "https://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands"
+        },
+        {
+          "name": "CodeRabbit",
+          "title": "CodeRabbit acquires Cardinal, bringing observability to autonomous software delivery",
+          "url": "https://www.coderabbit.ai/newsroom/coderabbit-acquires-cardinal-observability-autonomous-software-delivery"
+        }
+      ],
+      "tags": [
+        "M&A",
+        "Coding Agents",
+        "Training Data",
+        "Observability"
+      ]
+    },
+    {
+      "id": "g5",
+      "region": "global",
+      "cat": "funding",
+      "source": "Tech.eu / CNBC",
+      "time": "Dec 21",
+      "headline": "Seed Money Bets Inference Leaves the Data Center: Desert Ant Labs Raises €21M to Run Models on Phones, and Perimeter Takes $41M to Put GPUs in Offices and Hotels",
+      "dek": "Two seed rounds in a week back the same idea: use hardware and power that already exist.",
+      "analysis": {
+        "happening": "Amsterdam's Desert Ant (co-led by Plural and Relentless) has 18 small on-device models and charges per device, free up to 100,000 a month. Perimeter's $41M seed (Dec 15) was led by Prelude Ventures with Jane Street. It rents spare power and cooling from landlords and plans four US sites in Q1 2027.",
+        "now": "Both avoid the grid queue and the GPU debt behind big data centers. A flat per-device fee also makes AI costs predictable for app builders. Caveats: Desert Ant's speed claims are its own and it reportedly has no paying customers. Perimeter hasn't disclosed any operating capacity.",
+        "future": "You can try on-device transcription, redaction or moderation now. Watch for independent benchmarks and whether Perimeter's sites open on time. Openings: software that finds, meters and routes jobs across spare building power, and private transcription for Japanese firms that won't send audio to US clouds."
+      },
+      "sources": [
+        {
+          "name": "Tech.eu",
+          "title": "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI",
+          "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai"
+        },
+        {
+          "name": "TFN",
+          "title": "Plural and Relentless back Desert Ant Labs with €21M to cut the cost of running AI",
+          "url": "https://techfundingnews.com/desert-ant-labs-21m-seed-plural-relentless-on-device-ai/"
+        },
+        {
+          "name": "CNBC",
+          "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+          "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html"
+        },
+        {
+          "name": "DCD",
+          "title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+          "url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/"
+        }
+      ],
+      "tags": [
+        "Seed",
+        "On-Device AI",
+        "Edge Compute",
+        "Inference"
+      ]
+    },
+    {
+      "id": "j1",
+      "region": "japan",
+      "cat": "hardware",
+      "source": "Nikkei Asia",
+      "time": "Dec 19",
+      "headline": "US Blacklists Nvidia-Backed Ubitus, a METI-Subsidised AI Cloud Building an ¥18B Kyoto Data Center, and Two More Tokyo Firms Over Alleged Chip Diversion",
+      "dek": "Chip access has become a due-diligence question about Japan's own government-picked compute providers.",
+      "analysis": {
+        "happening": "The US added 47 entities to its Entity List effective Dec 18, including Tokyo's Ubitus, Visual Technology and NHP Solution, alleging diversion of AI chips and servers. Nvidia invested in Ubitus in 2024. METI reportedly picked it for a subsidy in December 2025, and its Maizuru site broke ground in September.",
+        "now": "Licences now face a presumption of denial, putting Maizuru's GPU supply in doubt. The gap: US clouds sit inside the rule-maker's jurisdiction, while Japan's sovereign compute depends on US-licensed chips. Caveat: the US disclosed no transactions, and Ubitus reportedly says it will seek removal.",
+        "future": "The wider listings also cite compute sold to 'remote end users of concern', so renting out GPUs counts too. That is an opening for GPU-tenant identity checks, usage logs and chip-location audits sold to Japanese neoclouds. Watch whether METI reviews the subsidy and who takes over Maizuru."
+      },
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "title": "US adds 3 Japan-based companies to trade blacklist to prevent chip access",
+          "url": "https://asia.nikkei.com/economy/trade-war/us-adds-3-japan-based-companies-to-trade-blacklist-to-prevent-chip-access"
+        },
+        {
+          "name": "Hardware Busters",
+          "title": "US Entity List Adds Nvidia-Backed Ubitus and 46 Others Over AI Chip Diversion, and Targets Rented Compute Too",
+          "url": "https://hwbusters.com/news/us-entity-list-adds-nvidia-backed-ubitus-and-46-others-over-ai-chip-diversion-and-targets-rented-compute-too/"
+        },
+        {
+          "name": "CHINA CASE (note)",
+          "title": "米国、日本政府が支援するAI企業ユビタスを輸出規制対象に――NVIDIAも出資、舞鶴の180億円規模のデータセンター計画に影響か",
+          "url": "https://note.com/china_case/n/nb71513ffdb17"
+        }
+      ],
+      "tags": [
+        "Export Controls",
+        "Ubitus",
+        "Sovereign Compute"
+      ]
+    },
+    {
+      "id": "j2",
+      "region": "japan",
+      "cat": "launches",
+      "source": "ITmedia AI+",
+      "time": "Dec 21",
+      "headline": "Three People in 2.8 Months: Third Intelligence Ships an Apache-2.0, From-Scratch 31B Japanese Model That Leads Its Domestic Peers but Ranks 8th of 19 on Its Own Card",
+      "dek": "Days after state-backed Noetra limited its models to non-commercial domestic use, a tiny Tokyo team released one anyone can sell with.",
+      "analysis": {
+        "happening": "edama-petit-0.1 is a 31.2B-parameter mixture-of-experts model with 3.2B active, pretrained on about 10T tokens. The company claims the top composite score among major Japanese from-scratch models of 2026, at about a third of the pretraining cost of Nvidia's similar-size Nemotron 3.5 Lightning.",
+        "now": "The gap to the frontier's small models is measurable: 72.7 on GPQA Diamond against 85.1 for Qwen3.6-35B-A3B, and 61.0 on LiveCodeBench against 70.8. It leads Japanese-built models on some Japan-specific tests. Caveat: all scores are self-reported, and it is a research preview with unstable long reasoning.",
+        "future": "It is small enough to test for on-premises Japanese text work where Chinese weights are unwelcome. The opening is fine-tuning it for finance or customer support and publishing independent Japanese evals. Watch for third-party scores and a production release."
+      },
+      "sources": [
+        {
+          "name": "ITmedia AI+",
+          "title": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence 商用利用も可",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/"
+        },
+        {
+          "name": "Hugging Face (Third Intelligence)",
+          "title": "edama-petit-0.1-31b-a3b (Research Preview)",
+          "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b"
+        },
+        {
+          "name": "Third Intelligence",
+          "title": "言語モデルedama-petit-0.1-31b-a3bをフルスクラッチで開発しました",
+          "url": "https://third-intelligence.com/ja/posts/edama-petit-0-1-31b-a3b-release"
+        }
+      ],
+      "tags": [
+        "Open Weights",
+        "Japanese LLM",
+        "Emerging"
+      ]
+    },
+    {
+      "id": "j3",
+      "region": "japan",
+      "cat": "funding",
+      "source": "Yomiuri Shimbun",
+      "time": "Upcoming",
+      "headline": "Tokyo Reportedly Plans About ¥1.9T for Two Companies in the FY2027 Budget: ¥858B for Noetra's Physical AI, and Subsidy, Equity and a ¥550B Loan Guarantee for Rapidus",
+      "dek": "The state-backed AI lab would get well over twice Rapidus's R&D subsidy, weeks after Rapidus delayed its most demanding 2nm chips.",
+      "analysis": {
+        "happening": "Yomiuri reports that Noetra gets ¥857.7B toward physical AI by FY2030. Rapidus gets ¥352.5B for R&D, ¥150B in equity and a ¥550B guarantee in case private lending dries up. On Dec 3 Rapidus pushed high-performance 2nm mass production to FY2028 or later.",
+        "now": "The gap is in who pays: Physical Intelligence reportedly raised $1.5B privately, while Japan's equivalent runs on the national budget. Caveat: about ¥550B of the total is a guarantee, not cash, and we could not confirm cabinet approval.",
+        "future": "Watch the final budget text and whether Rapidus names a volume customer. Noetra will need robot data collection, simulation, evaluation and GPU operations, which look like supplier openings for startups. The guarantee matters most to the megabanks deciding on FY2027 loans."
+      },
+      "sources": [
+        {
+          "name": "Yomiuri Shimbun via Yahoo! News",
+          "title": "国産の先端半導体「ラピダス」とＡＩ開発「ノエトラ」、政府が２７年度予算で１兆９０００億円計上へ",
+          "url": "https://news.yahoo.co.jp/articles/ed8b749ca5b06b44982494d08a6b62957926dbc5"
+        },
+        {
+          "name": "Reuters via Yahoo! News",
+          "title": "ラピダス、高機能半導体の量産は28年度以降に後ろ倒し 難易度別に2段階へ",
+          "url": "https://news.yahoo.co.jp/articles/8ee1f6b132d7fed57fd9a659a2b84803fb9818ff"
+        },
+        {
+          "name": "Nikkei",
+          "title": "ラピダス融資に政府保証方針 27年度は最大5500億円",
+          "url": "https://www.nikkei.com/article/DGXZQOUA029JE0S6A201C2000000/"
+        }
+      ],
+      "tags": [
+        "Rapidus",
+        "Noetra",
+        "FY2027 Budget"
+      ]
+    },
+    {
+      "id": "j4",
+      "region": "japan",
+      "cat": "launches",
+      "source": "Nikkei",
+      "time": "Dec 21",
+      "headline": "JCB and Google Cloud Plan a Shared AI-Shopping Payment System for Japan, With a Framework for Disputed Agent Purchases, but Tests Start in FY2027 at the Earliest",
+      "dek": "Japan's home-grown international card brand wants rival card companies on its platform while Visa and Mastercard move ahead.",
+      "analysis": {
+        "happening": "JCB reached a basic agreement with Google's cloud unit on a system where AI picks products and pays. Tests could begin in fiscal 2027, which starts in April. JCB plans a common platform that other card companies can use, with a transparent framework to help settle disputes.",
+        "now": "Nikkei describes Visa and Mastercard as ahead, so Japan is still planning trials while the US networks move. JCB is betting that systems designed in the US won't fit Japanese commerce. Caveat: this is a basic agreement, not a product, with no merchants, fees or launch date that we could see.",
+        "future": "PayPay's ChatGPT plugin stops at coupons, so in-chat checkout in Japan is still open. Buildable now: merchant tools that log what the user asked an agent to buy and prove consent. Google's Agent Payments Protocol, which JCB joined in 2025, is the spec to learn."
+      },
+      "sources": [
+        {
+          "name": "Nikkei",
+          "title": "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任",
+          "url": "https://www.nikkei.com/article/DGXZQOUB105YH0Q6A211C2000000/"
+        },
+        {
+          "name": "Nikkei Asia",
+          "title": "JCB and Google team on AI-powered shopping in Japan",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan"
+        },
+        {
+          "name": "JCB (PR TIMES)",
+          "title": "JCB、Googleの「Agent Payments Protocol (AP2)」構築に向けた取組への参画を表明",
+          "url": "https://prtimes.jp/main/html/rd/p/000001273.000011361.html"
+        }
+      ],
+      "tags": [
+        "Agentic Commerce",
+        "JCB",
+        "Payments"
+      ]
+    }
+  ]
+}
