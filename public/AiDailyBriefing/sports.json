@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:04:45Z",
-  "dateLabel": "Tue · Dec 22 2026",
+  "generatedAt": "2026-12-22T20:10:00Z",
+  "dateLabel": "Wed · Dec 23 2026",
   "items": [
     {
       "id": "s1",
       "sport": "soccer",
-      "status": "upcoming",
+      "status": "live",
       "event": "Supercoppa Italiana final — Inter vs Lazio",
-      "line": "One-game final at San Siro. Inter won both Serie A and the Coppa Italia last season; Lazio are in as the beaten cup finalists, so this is a rematch of that final. Set the alarm for early Wednesday.",
+      "line": "Kicked off at San Siro just as this scan ran (0-0 in the opening minutes, about 05:05 JST), so check the live page for the result. Inter won both Serie A and the Coppa Italia last season; Lazio are in as the beaten cup finalists.",
       "whenJst": "Wed Dec 23 · 05:00 JST",
       "sources": [
         {
-          "name": "Inter",
-          "title": "Supercoppa Italiana: Inter vs. Lazio on 22 December at San Siro",
-          "url": "https://www.inter.it/en/news/supercoppa-italiana-inter-lazio-22-december-2026-san-siro"
+          "name": "Sky Sport Italia",
+          "title": "Inter Lazio, il risultato in diretta live della partita di Supercoppa italiana",
+          "url": "https://sport.sky.it/calcio/serie-a/2026/12/22/inter-lazio-supercoppa-risultato-gol"
         },
         {
-          "name": "Paramount+",
-          "title": "How To Watch Inter vs. Lazio In The 2026 Italian Supercup",
-          "url": "https://www.paramountplus.com/sneak-peak/how-to-watch-inter-vs-lazio-italian-supercup-2026/"
+          "name": "Football Italia",
+          "title": "Supercoppa Italiana 2026/27 Liveblog: Inter vs. Lazio",
+          "url": "https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio/"
         }
       ]
     },
@@ -28,7 +28,7 @@
       "sport": "soccer",
       "status": "upcoming",
       "event": "Premier League title race — Newcastle vs Man City, then Crystal Palace vs Arsenal",
-      "line": "Leaders Arsenal are six points clear of City after 16 games. City go first at Newcastle on Boxing Day and can halve the gap before Arsenal visit Palace (Mon Dec 28, 04:00 JST). Bottom club Man Utd host Nott'm Forest just before that, at 01:30 JST Monday.",
+      "line": "Leaders Arsenal have 37 points from 16 games, six clear of City. City go first and can halve the gap before Arsenal visit Palace (Mon Dec 28, 04:00 JST). Newcastle are in form, with 13 points from their last six. Bottom club Man Utd host Nott'm Forest at 01:30 JST Monday.",
       "whenJst": "Sun Dec 27 · 05:00 JST",
       "sources": [
         {
@@ -40,6 +40,11 @@
           "name": "Al Jazeera",
           "title": "Arsenal leave Man United bottom of the table for Christmas – key takeaways",
           "url": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino"
+        },
+        {
+          "name": "Sporting Life",
+          "title": "Boxing Day tips: Newcastle vs Man City predictions, best bets and Premier League preview",
+          "url": "https://www.sportinglife.com/football/news/boxing-day-tips-newcastle-vs-man-city-predictions-best-bets-and-premier-league-preview/236201"
         }
       ]
     },
@@ -48,7 +53,7 @@
       "sport": "tennis",
       "status": "upcoming",
       "event": "Six Kings Slam, Riyadh — Alcaraz, Djokovic, Zverev",
-      "line": "Exhibition on Netflix. Zverev-Fritz opens; Alcaraz plays the winner Tue Dec 29, 01:30 JST, with Djokovic's semi to follow. Final Thu Dec 31, not before 03:00 JST. Medvedev is listed in the sixth spot; Sinner is out after knee surgery and will also miss the Australian Open.",
+      "line": "New line-up for the Netflix exhibition: Musetti and Ruud replace Fritz and De Minaur. Medvedev-Musetti opens, then Zverev-Ruud. Alcaraz plays the first winner Tue Dec 29, 01:30 JST, with Djokovic's semi to follow. Final Thu Dec 31, not before 03:00 JST.",
       "whenJst": "Mon Dec 28 · 01:30 JST",
       "sources": [
         {
@@ -57,9 +62,9 @@
           "url": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"
         },
         {
-          "name": "Al Jazeera",
-          "title": "Jannik Sinner ruled out of 2027 Australian Open after knee surgery",
-          "url": "https://www.aljazeera.com/sports/2026/11/26/jannik-sinner-australian-open-2027-knee-injury-surgery-tennis"
+          "name": "Tennis Now",
+          "title": "Musetti and Ruud Replace Fritz and de Minaur in Six Kings Slam Field",
+          "url": "https://tennisnow.com/musetti-and-ruud-replace-fritz-and-de-minaur-in-six-kings-slam-field/"
         }
       ]
     },
@@ -68,38 +73,58 @@
       "sport": "tennis",
       "status": "upcoming",
       "event": "United Cup 2027 — Perth and Sydney",
-      "line": "The mixed-team season opener starts New Year's Day at Japan-friendly hours, with Coco Gauff, Holger Rune and Emma Raducanu among the names. Final in Sydney on Sun Jan 10, a week before the Australian Open begins on Jan 17.",
+      "line": "The mixed-team season opener starts New Year's Day in Perth, with Gauff and Shelton for the USA; Sydney joins on Jan 2 with Raducanu's Great Britain. The final is Sun Jan 10 at 15:30 JST, an easy afternoon watch from Japan.",
       "whenJst": "Fri Jan 1 – Sun Jan 10 · session times vary",
       "sources": [
+        {
+          "name": "United Cup",
+          "title": "Major champions Gauff, Noskova, Raducanu among blockbuster United Cup 2027 field",
+          "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-field-announced"
+        },
         {
           "name": "TSN",
           "title": "2027 United Cup Tennis Schedule",
           "url": "https://www.tsn.ca/tennis/article/2027-united-cup-tennis-schedule/"
-        },
-        {
-          "name": "Tennis Up To Date",
-          "title": "United Cup 2027 groups confirmed as Coco Gauff, Holger Rune and Emma Raducanu headline star-studded field",
-          "url": "https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field"
         }
       ]
     },
     {
       "id": "s5",
-      "sport": "soccer",
+      "sport": "golf",
       "status": "upcoming",
-      "event": "AFC Asian Cup — Japan vs Indonesia",
-      "line": "Japan open their Asian Cup in Jeddah, in a group with Thailand and defending champions Qatar. It is a prime-time evening kickoff in Japan, though ESPN still listed the time as TBD. The tournament starts Jan 7 in Saudi Arabia.",
-      "whenJst": "Mon Jan 11 · 19:30 JST (reported)",
+      "event": "Hero Dubai Desert Classic — McIlroy opens his 2027 season",
+      "line": "The next big golf week. McIlroy chases a record-extending fifth title at Emirates Golf Club, with Open champion Ryan Fox, Viktor Hovland and Tyrrell Hatton also confirmed. The PGA Tour season opens the same week with The American Express. Tee times are not out yet.",
+      "whenJst": "Thu Jan 21 – Sun Jan 24 · tee times TBC",
       "sources": [
         {
-          "name": "ESPN",
-          "title": "AFC Asian Cup: Japan drawn to face Qatar, Thailand, Indonesia; South Korea play Vietnam",
-          "url": "https://www.espn.com/soccer/story/_/id/48727844"
+          "name": "Gulf News",
+          "title": "Open champion Fox and 2022 winner Hovland join McIlroy in Dubai in January 2027",
+          "url": "https://gulfnews.com/sport/golf-in-uae/open-champion-fox-and-2022-winner-hovland-join-mcilroy-in-dubai-in-january-2027-1.500751910"
         },
         {
-          "name": "RRI",
-          "title": "Indonesia Faces Tough Group-Stage Tests at Asian Cup 2027",
-          "url": "https://rri.co.id/en/sport/2843681/indonesia-faces-tough-group-stage-tests-at-asian-cup-2027"
+          "name": "Heavy",
+          "title": "Rory McIlroy Announces Career News Ahead of 2027 PGA Tour Season",
+          "url": "https://heavy.com/sports/golf/rory-mcilroy-announces-career-news-2027-pgatour-season/"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "sport": "soccer",
+      "status": "upcoming",
+      "event": "Correction: AFC Asian Cup is postponed — no Japan vs Indonesia on Jan 11",
+      "line": "Yesterday's scan was wrong to list this match, so cancel that alarm. The AFC announced on Nov 3 that the tournament in Saudi Arabia is postponed over the regional situation. The new dates still needed FIFA approval when announced.",
+      "whenJst": "Now Dec 23 2027 – Jan 21 2028 · pending FIFA approval",
+      "sources": [
+        {
+          "name": "AFC",
+          "title": "Important update on AFC Asian Cup Saudi Arabia 2027™",
+          "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
+        },
+        {
+          "name": "Euronews",
+          "title": "Asian Cup in Saudi Arabia postponed to December over regional security",
+          "url": "https://www.euronews.com/2026/11/03/asian-cup-in-saudi-arabia-postponed-to-december-over-regional-security"
         }
       ]
     }
